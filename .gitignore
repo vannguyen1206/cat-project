@@ -1,0 +1,12 @@
+# secrets — real values live only on your machine; .env.example lists the names
+.env
+.env.*
+!.env.example
+# dependencies and build output
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+coverage/
+.DS_Store
