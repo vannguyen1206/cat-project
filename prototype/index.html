@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAT – Bản mẫu giao diện (dữ liệu giả, bản 2)</title>
+<style>
+:root{--bg:#FBFAF7;--tx:#1F2430;--pri:#3D4FA3;--priv:#E8ECF5;--com:#FFF4E0;--ai:#EEF7F1;--exp:#F3EDFA;--bad:#B3261E;--ok:#1E7B4F;--bd:#D9DCE5}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,"Segoe UI",Roboto,Arial,sans-serif;background:#e9e9ee;color:var(--tx)}
+.bar{background:#222;color:#fff;padding:8px 12px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:14px}
+.bar select,.bar button{font:inherit;padding:4px 8px}.bar label{display:flex;gap:6px;align-items:center}
+.mock{background:#FFF4E0;color:#5a3a00;border-bottom:1px solid #e0c080;padding:6px 12px;font-size:13px}
+#frame{margin:12px auto;background:var(--bg);width:100%;max-width:420px;min-height:640px;border:1px solid var(--bd);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+#frame.desk{max-width:1000px}
+header.top{padding:10px 14px;background:#fff;border-bottom:1px solid var(--bd);display:flex;justify-content:space-between;align-items:center;gap:8px}
+header.top b{color:var(--pri)}
+nav.nav{display:flex;background:#fff;border-top:1px solid var(--bd);order:3;position:sticky;bottom:0}
+nav.nav a{flex:1;text-align:center;padding:10px 2px;font-size:12px;color:var(--tx);text-decoration:none;min-height:44px}
+nav.nav a.on{color:var(--pri);font-weight:600;border-top:3px solid var(--pri)}
+#frame.desk nav.nav{order:1;border-top:0;border-bottom:1px solid var(--bd);position:static}
+#frame.desk nav.nav a{font-size:15px;flex:none;padding:10px 18px}
+main{padding:14px;flex:1;order:2}
+h1{font-size:20px;margin:4px 0 10px}h2{font-size:17px;margin:14px 0 6px}
+.card{background:#fff;border:1px solid var(--bd);border-radius:12px;padding:12px;margin:10px 0}
+.z-priv{background:var(--priv);border-color:var(--pri)}.z-com{background:var(--com)}.z-ai{background:var(--ai)}.z-exp{background:var(--exp)}
+.chip{display:inline-block;font-size:12px;padding:1px 8px;border-radius:99px;border:1px solid currentColor;margin-right:6px}
+.c-priv{color:var(--pri)}.c-com{color:#8a5a00}.c-ai{color:var(--ok)}.c-exp{color:#6a3fa0}.c-net{color:#0b6a8a}
+button.b,a.b{display:inline-block;background:var(--pri);color:#fff;border:0;border-radius:8px;padding:10px 14px;min-height:44px;font:inherit;cursor:pointer;text-decoration:none;margin:4px 6px 4px 0}
+button.b.sec,a.b.sec{background:#fff;color:var(--pri);border:1px solid var(--pri)}button.b.dan{background:var(--bad)}
+input,select,textarea{font:inherit;padding:10px;border:1px solid var(--bd);border-radius:8px;width:100%;margin:4px 0 10px;background:#fff}
+input[type=checkbox],input[type=radio]{width:auto;margin:0 6px 0 0}
+label{font-size:14px;font-weight:600}label.n{font-weight:400}
+.perm{border-left:4px solid var(--pri);padding:6px 10px;background:#fff;margin:8px 0;font-size:14px}
+.warn{background:#FDECEA;border:1px solid var(--bad);padding:10px;border-radius:8px;margin:8px 0}
+.info{background:#FFF4E0;border:1px solid #8a5a00;padding:10px;border-radius:8px;margin:8px 0;font-size:14px}
+.skel{height:14px;background:linear-gradient(90deg,#eee,#f7f7f7,#eee);border-radius:6px;margin:10px 0;animation:s 1.2s infinite;background-size:200% 100%}
+@keyframes s{to{background-position:-200% 0}}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{border-bottom:1px solid var(--bd);padding:6px;text-align:left}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1 1 200px}
+.meter{height:8px;background:#ddd;border-radius:9px;overflow:hidden}.meter i{display:block;height:100%;background:var(--ok)}
+.small{font-size:13px;color:#555}
+.dev{background:#fff;border:1px dashed #999;padding:8px;margin:10px 0;font-size:13px}
+</style>
+</head>
+<body>
+<div class="bar">
+  <b>CAT · bản mẫu 2</b>
+  <label>Khung <select id="vp"><option value="">Điện thoại</option><option value="desk">Máy tính</option></select></label>
+  <label>Người xem <select id="who"><option value="guest">Khách (chưa đăng nhập)</option><option value="member">Thành viên</option><option value="owner">Chủ bài (Lan)</option><option value="admin">Quản trị</option></select></label>
+  <label>Trạng thái <select id="st">
+    <option value="ok">Bình thường</option><option value="empty">Rỗng</option><option value="load">Đang tải</option>
+    <option value="err">Lỗi</option><option value="perm">Thiếu quyền</option><option value="quota">Hết lượt cá nhân</option>
+    <option value="budget">Hết ngân sách chung</option><option value="aierr">Lỗi dịch vụ AI</option></select></label>
+  <button id="reset">Đặt lại dữ liệu mẫu</button>
+</div>
+<div class="mock"><b>Dữ liệu giả.</b> Câu trả lời AI là <b>mẫu cố định</b>, không phải AI thật; bấm thử không cho biết chất lượng AI. Không gọi dịch vụ nào.</div>
+<div id="frame">
+  <header class="top"><span><b>CAT</b> · <span id="whoTag"></span></span><a href="#help" class="small">Hỗ trợ khẩn cấp</a></header>
+  <nav class="nav" id="nav"></nav>
+  <main id="m"></main>
+</div>
+<script>
+"use strict";
+const $=s=>document.querySelector(s);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function fresh(){return {
+ used:7,pending:null,quoteRevoked:false,aiConsent:true,flash:null,aiContext:null,
+ threads:{
+  t1:{id:"t1",title:"Sao Kim nghịch hành có ảnh hưởng tình cảm?",author:"Lan",scope:"internet",status:"published",
+      text:"Mình sinh năm 1995, đang trong giai đoạn Sao Kim nghịch hành. Có ảnh hưởng tình cảm không?",
+      replies:[{id:"r1",by:"Mai_K",role:"Thành viên",scope:"internet",quote:true,text:"Mình thấy giai đoạn đó hay nghĩ lại chuyện cũ."},
+               {id:"r2",by:"Chuyên gia mẫu A",role:"Chuyên gia",scope:"members",quote:false,text:"Nghịch hành là hiện tượng nhìn thấy, cần xem thêm nhà."}]},
+  t2:{id:"t2",title:"Số chủ đạo 7 hợp nghề gì?",author:"Minh",scope:"members",status:"published",
+      text:"Mình là số chủ đạo 7, đang phân vân nghề nghiệp.",
+      replies:[{id:"r3",by:"Chuyên gia mẫu B",role:"Chuyên gia",scope:"members",quote:true,text:"Số 7 thường hợp công việc nghiên cứu."}]},
+  t4:{id:"t4",title:"Mặt Trăng ở Song Ngư ảnh hưởng cảm xúc thế nào?",author:"Hà",scope:"internet",status:"published",text:"Mình có Mặt Trăng ở Song Ngư và hay nhạy cảm. Có cách nào hiểu rõ hơn không?",replies:[{id:"r4",by:"Mai_K",role:"Thành viên",scope:"internet",quote:true,text:"Mình ghi lại cảm xúc theo ngày thì thấy rõ hơn."}]},
+  t3:{id:"t3",title:"Bản riêng của Lan",author:"Lan",scope:"private",status:"published",text:"Câu hỏi chỉ mình tôi.",replies:[]}},
+ articles:[
+  {id:"a1",t:"Chiêm tinh học: Mặt Trăng trong lá số",disc:"Chiêm tinh học",updated:"2026-12-10",approver:"Chuyên gia mẫu A",status:"published",link:"t4",sources:[{n:"Giáo trình giả lập, chương 3",v:"2026-11"},{n:"Bài viết mẫu về Mặt Trăng",v:"2026-10"}],draft:{t:"(bản nháp sửa, chưa duyệt)"}},
+  {id:"a2",t:"Thần số học: Số chủ đạo là gì?",disc:"Thần số học",updated:"2026-12-01",approver:"Chuyên gia mẫu B",status:"published",link:"t2",sources:[{n:"Giáo trình giả lập, chương 1",v:"2026-09"}]},
+  {id:"a3",t:"Chiêm tinh học: Cung mọc và cách tính",disc:"Chiêm tinh học",updated:"2026-12-10",approver:"Chuyên gia mẫu A",status:"published",link:null,sources:[{n:"Giáo trình giả lập, chương 2",v:"2026-09"}]},
+  {id:"a4",t:"Chiêm tinh học: Sao Kim nghịch hành",disc:"Chiêm tinh học",updated:"2026-11-20",approver:"Chuyên gia mẫu A",status:"published",link:"t1",sources:[{n:"Giáo trình giả lập, chương 5",v:"2026-08",changed:true}]},
+  {id:"a5",t:"Chiêm tinh học: Nhà 7 và các mối quan hệ",disc:"Chiêm tinh học",updated:"2026-11-05",approver:"Chuyên gia mẫu A",status:"published",link:"t3",sources:[{n:"Giáo trình giả lập, chương 6",v:"2026-08"}]},
+  {id:"a6",t:"Thần số học: Số linh hồn (bản thiếu nguồn)",disc:"Thần số học",updated:"2026-12-15",approver:"",status:"draft",link:null,sources:[]}],
+ experts:[{id:"A",name:"Chuyên gia mẫu A",disc:"Chiêm tinh học",pkg:"Phân tích một chủ đề",price:300000,min:60,slots:["Thứ Hai 20/12 09:00–10:00","Thứ Hai 20/12 10:00–11:00"],active:true},
+          {id:"B",name:"Chuyên gia mẫu B",disc:"Thần số học",pkg:"Khám phá bản thân",price:200000,min:45,slots:["Thứ Ba 21/12 14:00–14:45","Thứ Ba 21/12 15:00–15:45"],active:true}],
+ notes:[],bookings:[{expert:"Chuyên gia mẫu A",pkg:"Phân tích một chủ đề",price:300000,min:60,slot:"15/12 15:00",status:"Đã diễn ra",handover:"Chưa bàn giao, hạn 16/12 15:00"}],
+ sentAI:[],draftPost:null,attach:null,discipline:"Chiêm tinh học",selectedExpert:"A"};}
+let S0=fresh();
+const who=()=>$("#who").value,st=()=>$("#st").value,isG=()=>who()==="guest",isOwner=()=>who()==="owner";
+const vnd=n=>n.toLocaleString("vi-VN")+"đ";
+const chip=(k,t)=>`<span class="chip c-${k}">${t}</span>`;
+const SC={private:chip("priv","🔒 Chỉ mình tôi"),members:chip("com","Thành viên CAT"),internet:chip("net","🌐 Công khai trên Internet")};
+const Z={priv:chip("priv","🔒 Chỉ mình tôi"),com:chip("com","Ý kiến cộng đồng"),ai:chip("ai","AI · tham khảo"),exp:chip("exp","Lời chuyên gia"),kb:chip("ai","Kiến thức đã duyệt")};
+function canSeeThread(t){ if(t.status!=="published")return false; if(t.scope==="private")return isOwner()&&t.author==="Lan"; if(t.scope==="internet")return true; return !isG(); }
+function canSeeReply(t,r){ if(!canSeeThread(t))return false; if(isG())return r.scope==="internet"&&t.scope==="internet"; return t.scope!=="private"; }
+function gate(html){const s=st();
+  if(s==="load")return `<div class="skel"></div><div class="skel" style="width:70%"></div><div class="skel"></div>`;
+  if(s==="err")return `<div class="warn"><b>Không tải được.</b> Dữ liệu của bạn vẫn an toàn. <button class="b sec" onclick="render()">Thử lại</button> <a href="#help">Thông tin hỗ trợ</a></div>`;
+  if(s==="perm")return `<div class="card"><b>Chưa có quyền dùng dữ liệu này</b><div class="perm">Gửi gì: ngày giờ sinh đã tính thành cung và nhà.<br>Cho ai: AI của CAT.<br>Thu hồi: bất cứ lúc nào ở Quyền riêng tư.</div><a class="b" href="#privacy">Mở Quyền riêng tư</a></div>`;
+  return html;}
+function needLogin(dest,why){return `<h1>Đăng nhập để tiếp tục</h1><div class="card"><p>${esc(why)}</p><div class="perm"><b>Sau khi đăng nhập</b> bạn quay về đúng nơi vừa chọn. CAT <b>không tự gửi</b> câu hỏi hay đặt lịch thay bạn.</div><button class="b" onclick="loginTo('${dest}')">Đăng nhập (giả lập)</button><a class="b sec" href="#home">Để sau</a></div>`;}
+function askAI(id){ if(isG()){location.hash="#login/"+id;return;} S0.aiContext=id;location.hash="#ai"; }
+function loginTo(dest){ $("#who").value="member"; location.hash=dest; render(); }
+function unavailable(){return `<h1>Nội dung không khả dụng</h1><div class="card">Nội dung này không còn hoặc bạn chưa đủ quyền xem.<br><a class="b sec" href="#community">Về Cộng đồng</a></div>`;}
+const V={};
+V.home=()=>`<h1>Chào bạn 👋</h1><div class="card z-ai">${Z.kb} Hôm nay đọc: <b>Mặt Trăng trong lá số</b><br><a class="b" href="#article/a1">Đọc bài</a></div>
+${isG()?`<div class="card">Bạn đang xem với tư cách khách. Đăng ký để hỏi AI, lưu ghi chú và đặt lịch.</div>`:`<div class="card">Bạn có <b>${10-S0.used} / 10</b> lượt AI hôm nay.<div class="meter"><i style="width:${(10-S0.used)*10}%"></i></div></div>`}`;
+const pubArts=()=>S0.articles.filter(a=>a.status==="published"&&a.sources.length>0&&a.approver&&a.updated).sort((x,y)=>y.updated.localeCompare(x.updated)||x.t.localeCompare(y.t,"vi"));
+function publishArticle(id){const a=S0.articles.find(x=>x.id===id);const miss=[];if(!a)return {ok:false,miss:["bài"]};if(!a.sources.length)miss.push("nguồn");if(!a.approver)miss.push("người duyệt");if(!a.updated)miss.push("ngày cập nhật");if(miss.length)return {ok:false,miss};a.status="published";return {ok:true,miss};}
+V.explore=()=>{const list=pubArts();return gate(`<h1>Khám phá</h1>${list.length?list.map(a=>`<div class="card">${Z.kb}<br><b>${esc(a.t)}</b><div class="small">${a.disc} · Cập nhật ${a.updated} · Duyệt bởi ${esc(a.approver)}</div><a class="b sec" href="#article/${a.id}">Đọc</a></div>`).join(""):`<div class="card">Chưa có bài.</div>`}`);};
+function notFound(){return `<h1>Không tìm thấy</h1><div class="card">Không tìm thấy trang này.<br><a class="b sec" href="#explore">Về Khám phá</a></div>`;}
+V.discuss=(tk)=>{const L=(S0.links||{})[tk];if(!L)return unavailable();const a=S0.articles.find(x=>x.id===L.aid);if(!a||!pubArts().includes(a)||a.link!==L.tid)return unavailable();const t=S0.threads[L.tid];if(!t||t.status!=="published"||t.scope!==L.scope||t.scope==="private")return unavailable();if(t.scope==="members"&&isG()){return needLogin("#discuss/"+tk,"Đăng nhập để tham gia thảo luận.");}location.hash="#thread/"+L.tid;return "";};
+function mkLink(a,t){S0.links=S0.links||{};S0.lkSeq=(S0.lkSeq||0)+1;const tk="lk"+S0.lkSeq+"x"+Math.random().toString(36).slice(2,8);S0.links[tk]={aid:a.id,tid:t.id,scope:t.scope};return tk;}
+V.article=(id)=>{const a=S0.articles.find(x=>x.id===id);if(!a||!pubArts().includes(a))return notFound();const t=a.link?S0.threads[a.link]:null;
+  const ok=t&&t.status==="published"&&t.scope!=="private";
+  let btn="";if(ok){btn=(t.scope==="members"&&isG())?`<a class="b" href="#discuss/${mkLink(a,t)}">Đăng nhập để tham gia thảo luận</a>`:`<a class="b" href="#discuss/${mkLink(a,t)}">Tham gia thảo luận</a>`;}
+  return gate(`<h1>${esc(a.t)}</h1><div>${Z.kb} <span class="small">${a.disc}</span></div><p>Nội dung bài mẫu: ${esc(a.t)}. (Nội dung giả.)</p>
+  <div class="small"><b>Nguồn tham khảo:</b><ul>${a.sources.map(x=>`<li>${esc(x.n)} (bản ${x.v})${x.changed?` <span class="warn" style="display:inline-block;padding:2px 6px">Nguồn đã thay đổi sau lần duyệt gần nhất; đang hiển thị bản đã duyệt</span>`:""}</li>`).join("")}</ul>Cập nhật ${a.updated} · Người duyệt: ${esc(a.approver)}</div>
+  ${btn}<button class="b sec" onclick="askAI('${a.id}')">Hỏi AI về bài này</button>`);};
+const PL=[["Mặt Trời",22,"22° Bạch Dương"],["Mặt Trăng",40,"10° Kim Ngưu"],["Sao Hỏa",80,"20° Song Tử"],["Sao Mộc",117,"27° Cự Giải"]];
+const ASC=25;
+function houseOf(lon,m,asc){if(asc===undefined)asc=ASC;return m==="astro.whole_sign"?((Math.floor(lon/30)-Math.floor(asc/30)+12)%12)+1:Math.floor((((lon-asc)%360+360)%360)/30)+1;}
+const MNAME={"astro.whole_sign":"Cung nguyên (Whole Sign)","astro.equal":"Nhà bằng nhau (Equal, từ điểm Mọc)","numerology.pythagoras":"Pythagoras"};
+function charts(){S0.charts=S0.charts||[];S0.chartSeq=S0.chartSeq||0;return S0.charts;}
+function mkResult(m,time){charts();S0.chartSeq++;const r={code:"cr-"+String(S0.chartSeq).padStart(6,"0"),method:m,time:time||"exact",input:1,disc:m.startsWith("astro")?"Chiêm tinh học":"Thần số học",refs:[]};S0.charts.push(r);return r;}
+function startChart(){const d=S0.discipline;const tm=(document.querySelector("input[name=tm]:checked")||{}).value||"unknown";S0.timeMode=tm;
+ if(d==="Thần số học"){location.hash="#method";return;}
+ if(tm==="exact"){location.hash="#method";return;}
+ const r=mkResult("astro.partial",tm);location.hash="#result/"+r.code;}
+function confirmMethod(m){const r=mkResult(m,S0.timeMode||"exact");location.hash="#result/"+r.code;}
+V.chart=()=>isG()?needLogin("#chart","Lĩnh vực của tôi cần đăng nhập."):gate(`<h1>Lĩnh vực của tôi</h1><div class="row"><a class="b ${S0.discipline==="Chiêm tinh học"?"":"sec"}" href="#disc/Chiêm tinh học">Chiêm tinh học</a><a class="b ${S0.discipline==="Thần số học"?"":"sec"}" href="#disc/Thần số học">Thần số học</a></div>
+<div class="card z-priv">${Z.priv}<br><b>${S0.discipline}</b> · đang chọn. Kiểm tra lại dữ liệu trước khi tính.<label>Ngày sinh (dương lịch)</label><input value="1995-04-12">
+${S0.discipline==="Chiêm tinh học"?`<label>Giờ sinh</label><label><input type="radio" name="tm" value="exact" checked> Chính xác (kể cả 00:00)</label><label><input type="radio" name="tm" value="range"> Chỉ nhớ khoảng giờ</label><label><input type="radio" name="tm" value="unknown"> Không nhớ</label><input value="07:30"><label>Nơi sinh (tỉnh/thành, quốc gia)</label><input value="Hà Nội, Việt Nam">`:`<label>Họ tên khai sinh (tùy chọn, chỉ cho chỉ số theo tên)</label><input value="Nguyễn Đình Lan"><div class="small">Tên gốc: Nguyễn Đình Lan · bản chuẩn hóa: NGUYEN DINH LAN (Đ→D, bỏ dấu). Không sửa đè tên gốc.</div>`}
+<button class="b" onclick="startChart()">Tiếp tục</button></div>`);
+V.method=()=>isG()?needLogin("#method","Cần đăng nhập."):(S0.discipline==="Thần số học"?gate(`<h1>Cách tính · Thần số học</h1><div class="card"><b>CAT hiện hỗ trợ</b> quy ước Pythagoras (giữ 11/22/33 theo từng chỉ số, chuẩn hóa dấu tiếng Việt). Chưa có lựa chọn khác.</div><button class="b" onclick="confirmMethod('numerology.pythagoras')">Xác nhận và tạo kết quả</button>`):gate(`<h1>Bạn muốn chia nhà theo cách nào?</h1><div class="small">Cùng ngày, giờ, nơi sinh, cách chia nhà có thể xếp một hành tinh vào nhà khác. Vị trí hành tinh trên vòng hoàng đạo vẫn như cũ.</div>
+<div class="card"><label><input type="radio" name="hm" value="astro.whole_sign"> <b>Cung nguyên (Whole Sign)</b><br><span class="small">Mỗi cung là một nhà; cung chứa điểm Mọc là nhà 1. Cần: ngày, giờ, nơi sinh.</span></label>
+<label><input type="radio" name="hm" value="astro.equal"> <b>Nhà bằng nhau (Equal, từ điểm Mọc)</b><br><span class="small">Mỗi nhà rộng 30°, nhà 1 bắt đầu đúng độ của điểm Mọc.</span></label>
+<label><input type="radio" name="hm" value="help"> <b>Tôi chưa rõ, giúp tôi chọn</b></label>
+<div id="hh"></div><button class="b" onclick="pickMethod()">Xác nhận</button></div>`));
+function pickMethod(){const v=(document.querySelector("input[name=hm]:checked")||{}).value;const h=document.getElementById("hh");
+ if(!v){h.innerHTML='<div class="warn">Hãy chọn một cách, chưa tạo kết quả.</div>';return;}
+ if(v==="help"){h.innerHTML='<div class="info">Gợi ý: <b>Cung nguyên (Whole Sign)</b> vì quy tắc đơn giản. Đây chỉ là gợi ý, CAT không nói cách nào chính xác hơn. Chọn lại ở trên rồi bấm Xác nhận nếu bạn đồng ý hoặc muốn cách khác. (Gợi ý chờ chuyên gia xác nhận.)</div><button class="b sec" onclick="document.querySelector(\'input[name=hm][value=\\\'astro.whole_sign\\\']\').checked=true">Nhận gợi ý</button>';return;}
+ confirmMethod(v);}
+V.result=(code)=>{if(isG())return needLogin("#result","Cần đăng nhập.");charts();
+ let r=code?S0.charts.find(x=>x.code===code):[...S0.charts].reverse().find(x=>x.disc===S0.discipline);
+ if(!r){if(S0.discipline==="Thần số học"){r=mkResult("numerology.pythagoras");}else{r=mkResult("astro.partial","unknown");}}
+ let body="";
+ if(r.disc==="Thần số học")body=`<b>Số chủ đạo 7</b><table><tr><td>Số chủ đạo (theo ngày sinh)</td><td>7</td><td class="small">chắc chắn</td></tr><tr><td>Số biểu đạt (theo tên)</td><td>—</td><td class="small">chưa tính được: chưa có họ tên khai sinh</td></tr></table>`;
+ else if(r.method==="astro.partial")body=`<b>Mặt Trời ở Bạch Dương · Mặt Trăng có thể ở Song Ngư hoặc Bạch Dương</b><div class="info">Chưa có giờ sinh chính xác nên <b>không tính</b> cung mọc và các nhà; không vẽ nhà. ${r.time==="range"?"Khoảng giờ bạn nhập cắt ranh giới cung, nên nêu cả hai khả năng.":""}</div>`;
+ else body=`<div class="small">Bản đồ sao (vòng tròn, dữ liệu giả)</div><svg viewBox="0 0 120 120" width="160" height="160" role="img" aria-label="Bản đồ sao mẫu"><circle cx="60" cy="60" r="55" fill="none" stroke="#999"/><circle cx="60" cy="60" r="35" fill="none" stroke="#bbb"/>${[...Array(12)].map((_,k)=>{const a=(ASC+(r.method==="astro.equal"?k*30:k*30-(ASC%30)))*Math.PI/180;return `<line x1="60" y1="60" x2="${60+55*Math.cos(-a)}" y2="${60-55*Math.sin(-a)*-1}" stroke="#ccc"/>`}).join("")}</svg>
+<table><tr><th>Hành tinh</th><th>Vị trí</th><th>Nhà</th></tr>${PL.map(p=>`<tr><td>${p[0]}</td><td>${p[2]}</td><td>${houseOf(p[1],r.method)}</td></tr>`).join("")}</table>`;
+ const same=S0.charts.filter(x=>x.disc===r.disc&&x.input===r.input);
+ return gate(`<h1>Kết quả · ${r.disc}</h1><div class="card z-priv">${Z.priv}<br>${body}<div class="small">Mã kết quả <b>${r.code}</b> · Phương pháp: <b>${MNAME[r.method]||"Chưa tính nhà (thiếu giờ)"}</b> · phiên bản dữ liệu ${r.input} · bộ tính mẫu 0.1 · dữ liệu giả</div>${r.refs.length?`<div class="warn">${r.refs.length} mục (bài, ghi chú, phiên) đang dùng bản này.</div>`:""}</div>
+${r.method.startsWith("astro.")&&r.method!=="astro.partial"?`<a class="b sec" href="#method" onclick="S0.timeMode='exact'">Đổi phương pháp</a>`:""}<a class="b sec" href="#versions">Các bản của tôi (${same.length})</a>
+<a class="b" href="#ai">Hỏi AI về kết quả</a><a class="b sec" href="#experts">Tìm chuyên gia ${S0.discipline}</a><a class="b sec" href="#chart">Về lĩnh vực ${S0.discipline}</a>`);};
+V.versions=()=>isG()?needLogin("#versions","Cần đăng nhập."):(charts(),gate(`<h1>Các bản kết quả</h1><div class="small">Mỗi bản có mã riêng, đổi phương pháp tạo bản mới, bản cũ giữ nguyên.</div>${S0.charts.length?`<table>${S0.charts.map(r=>`<tr><td><a href="#result/${r.code}">${r.code}</a></td><td>${r.disc}</td><td>${MNAME[r.method]||"Chưa tính nhà"}</td><td>${r.refs.length?r.refs.join(", "):"chưa có mục dùng"}</td></tr>`).join("")}</table>`:"Chưa có bản nào."}`));
+function useResult(code,what){const r=charts().find(x=>x.code===code);if(r)r.refs.push(what);}
+V.ai=()=>{const s=st();
+  if(isG())return needLogin("#ai","Hỏi AI cần đăng nhập.");
+  if(s==="quota")return `<h1>Hỏi AI</h1><div class="card"><b>Bạn đã dùng hết 10 lượt hôm nay.</b> Lượt mới từ 0 giờ.<br>Bạn vẫn tra cứu, xem lịch sử, xem hồ sơ được.</div><a href="#help">Thông tin hỗ trợ</a>`;
+  if(s==="budget")return `<h1>Hỏi AI</h1><div class="card"><b>Hôm nay AI tạm nghỉ (ngân sách chung đã hết).</b> Không phải lỗi của bạn.</div><a href="#help">Thông tin hỗ trợ</a>`;
+  if(s==="aierr")return `<h1>Hỏi AI</h1><div class="warn"><b>AI đang gặp sự cố.</b> Lượt của bạn không bị trừ. <button class="b sec" onclick="render()">Thử lại</button></div><a href="#help">Thông tin hỗ trợ</a>`;
+  return gate(`<h1>Hỏi AI</h1><div class="small">Còn <b>${10-S0.used}</b>/10 lượt · AI không thay thế tư vấn y tế hay tâm lý</div>
+  <div class="info"><b>AI giả lập:</b> câu trả lời dưới đây là mẫu cố định.</div>${S0.aiContext?`<div class="perm">Đang hỏi về bài: <b>${esc((S0.articles.find(x=>x.id===S0.aiContext)||{t:"(bài không còn)"}).t)}</b>. Chưa gửi gì.</div>`:""}
+  ${S0.sentAI.map(m=>`<div class="card" data-sent="ai"><div class="small">Bạn gửi (từ ghi chú):</div>${esc(m)}</div>`).join("")}
+  <div class="card z-ai">${Z.ai} ${Z.kb}<p>Mình chưa thể biết người ấy nghĩ gì. Bạn kể thêm điều khiến bạn băn khoăn nhé? <i>(mẫu)</i></p>
+  <div class="small">Nguồn: bài "Mặt Trăng trong lá số" (đã duyệt).</div><p class="small">Chỉ để tham khảo, không thay thế tư vấn y tế hay tâm lý.</p><button class="b sec">Hữu ích</button><button class="b sec">Chưa hữu ích</button></div>
+  <div class="card"><textarea rows="2" placeholder="Nhập câu hỏi..."></textarea><button class="b" onclick="sendAI()">Gửi</button><div class="small">Bấm Gửi mới kiểm tra an toàn; nháp chưa gửi thì không.</div></div>`)};
+V.community=()=>{const vis=Object.values(S0.threads).filter(canSeeThread);
+  return gate(`<h1>Cộng đồng</h1>${isG()?`<div class="info">Bạn là khách: chỉ thấy bài ${chip("net","🌐 Công khai trên Internet")}. Đăng nhập để xem thêm.</div>`:""}<a class="b" href="#post">Đăng câu hỏi</a>
+  ${vis.length?vis.map(t=>{const n=t.replies.filter(r=>canSeeReply(t,r)).length;return `<div class="card z-com">${Z.com} ${SC[t.scope]}<br><b>${esc(t.title)}</b><div class="small">${n} phản hồi bạn xem được</div><a class="b sec" href="#thread/${t.id}">Mở</a></div>`}).join(""):`<div class="card">Chưa có bài nào bạn xem được.</div>`}`);};
+V.thread=(id)=>{const t=S0.threads[id];
+  if(!t||t.status!=="published")return unavailable();
+  if(!canSeeThread(t)){ if(isG()&&t.scope==="members")return needLogin("#thread/"+id,"Chủ đề này dành cho thành viên CAT."); return unavailable(); }
+  const rs=t.replies.filter(r=>canSeeReply(t,r));
+  return gate(`<h1>${esc(t.title)}</h1><div class="card z-com">${Z.com} ${SC[t.scope]}<br><b>${esc(t.author)}</b><p>${esc(t.text)}</p></div>
+  ${rs.map(r=>`<div class="card ${r.role==="Chuyên gia"?"z-exp":"z-com"}">${r.role==="Chuyên gia"?Z.exp:Z.com} ${SC[r.scope]}<br><b>${esc(r.by)}</b> · ${r.role}<p>${esc(r.text)}</p>
+  <div class="small">${r.quote?"Tác giả cho phép trích dẫn.":"Tác giả không cho trích dẫn: chỉ lưu liên kết và viết ý riêng."}</div>
+  ${isG()?`<button class="b sec" onclick="loginTo('#thread/${id}')">Đăng nhập để lưu ghi chú</button>`:`<button class="b sec" onclick="saveNote('${t.id}','${r.id}')">Lưu thành ghi chú</button><button class="b sec">Hữu ích</button>`}</div>`).join("")}
+  ${isG()?`<div class="info">Khách chỉ thấy phản hồi công khai trên Internet; không hiển thị số lượng phản hồi còn lại.</div><button class="b" onclick="loginTo('#thread/${id}')">Đăng nhập để trả lời</button>`:`<div class="card"><label>Trả lời</label><textarea rows="2"></textarea><label>Ai thấy phản hồi này</label>${t.scope==="internet"?`<select><option>Thành viên CAT (mặc định)</option><option>Công khai trên Internet</option></select>`:`<select><option>Thành viên CAT</option></select>`}<button class="b">Gửi</button></div>`}`);};
+V.post=()=>{ if(isG())return needLogin("#post","Đăng bài cần đăng nhập.");
+  const d=S0.draftPost||{scope:"members",text:S0.attach?S0.attach.text:"",confirm:false};
+  return gate(`<h1>Đăng câu hỏi</h1><div class="card z-priv">
+  ${S0.attach&&S0.attach.dest==="post"?`<div class="perm"><b>Đính kèm từ ghi chú (đã xem trước và sửa):</b> ${esc(S0.attach.text)}</div>`:""}
+  <label>Câu hỏi</label><textarea id="pq" rows="3">${esc(d.text||"")}</textarea>
+  <label>Ai xem được bài này</label><select id="ps" onchange="S0.draftPost={scope:this.value,text:$('#pq').value,confirm:false};render()">
+   <option value="members" ${d.scope==="members"?"selected":""}>Thành viên CAT (mặc định)</option><option value="internet" ${d.scope==="internet"?"selected":""}>Công khai trên Internet</option><option value="private" ${d.scope==="private"?"selected":""}>Chỉ mình tôi</option></select>
+  ${d.scope==="internet"?`<div class="warn">Bất kỳ ai có đường dẫn đều có thể xem bài này. Công cụ tìm kiếm có thể lập chỉ mục và người khác có thể sao chép nội dung. Khi bạn đổi quyền, CAT có thể hạn chế truy cập trên nền tảng nhưng không thể thu hồi mọi bản sao bên ngoài.</div>
+   <div class="card"><b>Xem trước đúng những gì khách thấy</b><table><tr><td>Tên hiển thị</td><td>Lan</td></tr><tr><td>Câu hỏi</td><td>(nội dung bạn viết)</td></tr><tr><td>Phần lá số đã chọn</td><td>Mặt Trời ở Bạch Dương</td></tr><tr><td>Họ tên khai sinh, ngày, giờ, nơi sinh</td><td><b>Ẩn</b></td></tr></table>
+   <div class="small">Hãy kiểm tra thông tin bạn tự viết: có thể suy ra ngày giờ sinh từ lá số. Lựa chọn này không được lưu làm mặc định cho lần sau.</div>
+   <label class="n"><input type="checkbox" id="pc" ${d.confirm?"checked":""} onchange="S0.draftPost=Object.assign(S0.draftPost||{scope:'internet'},{text:$('#pq').value,confirm:this.checked});render()">Tôi hiểu và muốn công khai bài này trên Internet</label></div>`:""}
+  ${d.scope==="private"?`<div class="small">Chỉ mình bạn thấy, không hiện ở bảng tin và không nhận phản hồi mới.</div>`:""}
+  <button class="b" ${d.scope==="internet"&&!d.confirm?"disabled style='opacity:.5'":""} onclick="publish()">Đăng</button><button class="b sec">Lưu nháp</button></div>`);};
+function resolveQuote(n){const t=S0.threads[n.tid];const r=t&&t.replies.find(x=>x.id===n.rid);
+  if(!t||t.status!=="published"||!r||!canSeeThread(t)||!canSeeReply(t,r))return {ok:false,html:`<div class="warn">Phần trích không còn khả dụng (nguồn đã bị xóa hoặc ẩn). Ghi chú của bạn vẫn còn.</div>`};
+  if(S0.quoteRevoked||!r.quote)return {ok:false,html:`<div class="info">Chỉ lưu liên kết tới phản hồi của ${esc(r.by)} (tác giả không cho trích dẫn hoặc đã thu hồi). Viết ý riêng của bạn bên dưới.</div>`};
+  return {ok:true,html:`<div class="card" style="background:#fff"><div class="small">Trích dẫn · nguồn: ${esc(r.by)} trong "${esc(t.title)}" · phiên bản nguồn 1</div><i>"${esc(r.text)}"</i></div>`,text:r.text};}
+V.notes=()=>{ if(isG())return needLogin("#notes","Ghi chú cần đăng nhập.");
+  if(st()==="empty"||S0.notes.length===0)return `<h1>Ghi chú</h1><div class="card">Chưa có ghi chú. Lưu một phản hồi hữu ích để bắt đầu.</div>`;
+  return gate(`<h1>Ghi chú</h1>${S0.notes.map(n=>{const q=resolveQuote(n);return `<div class="card z-priv">${Z.priv}<br>${q.html}<p><b>Ghi chú của tôi:</b> <input value="${esc(n.own)}" placeholder="Viết ý riêng của bạn" onchange="S0.notes.find(x=>x.id==${n.id}).own=this.value"></p><button class="b" onclick="startFollow(${n.id})">Hỏi tiếp</button><button class="b dan" onclick="delNote(${n.id})">Xóa ghi chú</button></div>`}).join("")}`)};
+V.follow=()=>{ if(isG())return needLogin("#notes","Hỏi tiếp cần đăng nhập.");const fl=S0.flash?`<div class="warn" id="flash">${esc(S0.flash)}</div>`:"";S0.flash=null;
+  const p=S0.pending; if(!p)return `<h1>Hỏi tiếp</h1><div class="card">Hãy chọn một ghi chú ở mục Ghi chú.</div><a class="b" href="#notes">Mở ghi chú</a>`;
+  const n=S0.notes.find(x=>x.id===p.nid);if(!n){S0.pending=null;return unavailable();}const q=resolveQuote(n);
+  const body=(p.own&&n.own?n.own:"")+(p.quote&&q.ok?"\n\""+q.text+"\"":"");
+  return gate(`<h1>Hỏi tiếp từ ghi chú</h1>${fl}<div class="card z-priv">${Z.priv}
+  <label>Gửi tới</label><select id="dest" onchange="S0.pending.dest=this.value;render()"><option value="ai" ${p.dest==="ai"?"selected":""}>AI</option><option value="post" ${p.dest==="post"?"selected":""}>Câu hỏi Cộng đồng</option><option value="book" ${p.dest==="book"?"selected":""}>Yêu cầu đặt lịch chuyên gia</option></select>
+  <div class="perm"><b>Chọn phần gửi:</b><br><label class="n"><input type="checkbox" ${p.own?"checked":""} onchange="S0.pending.own=this.checked;render()"> Ghi chú của tôi</label><br>
+  <label class="n"><input type="checkbox" ${p.quote&&q.ok?"checked":""} ${q.ok?"":"disabled"} onchange="S0.pending.quote=this.checked;render()"> Phần trích${q.ok?"":" (không khả dụng)"}</label></div>
+  <label>Xem trước và sửa nội dung sẽ gửi</label><textarea id="fw" rows="3">${esc(body)}</textarea>
+  <div class="small">Quyền được kiểm tra lại <b>ngay lúc bấm Gửi</b>. Nếu nguồn vừa thu hồi quyền, phần trích tự bị bỏ và bạn xem lại trước khi gửi.</div>
+  <button class="b" onclick="doSend()">Gửi</button><button class="b sec" onclick="S0.pending=null;location.hash='#notes'">Hủy</button>
+  <div class="dev"><b>Công cụ thử:</b> <button class="b sec" onclick="S0.aiConsent=false;alert('Đã giả lập: thu hồi quyền AI. Chưa làm mới màn hình.')">Giả lập: thu hồi quyền AI</button> <button class="b sec" id="revoke" onclick="S0.quoteRevoked=true;alert('Đã giả lập: tác giả thu hồi quyền trích. Chưa làm mới màn hình.')">Giả lập: tác giả vừa thu hồi quyền trích</button></div></div>`);};
+V.profile=()=>isG()?needLogin("#profile","Hồ sơ cần đăng nhập."):`<h1>Hồ sơ</h1><div class="row"><a class="b sec" href="#overview">Tổng quan</a><a class="b sec" href="#journal">Tâm sự</a><a class="b sec" href="#chart">Lĩnh vực</a><a class="b sec" href="#notes">Ghi chú</a><a class="b sec" href="#privacy">Quyền riêng tư</a><a class="b sec" href="#bookings">Lịch hẹn</a></div>`;
+V.overview=()=>isG()?needLogin("#overview","Cần đăng nhập."):gate(`<h1>Tổng quan</h1><div class="small">Đặt cạnh hai kết quả bạn chọn. Hệ thống <b>không tự kết luận điểm chung</b>.</div>
+<div class="row"><div class="card z-priv">${Z.priv}<br><b>Chiêm tinh học</b><br>Mặt Trời ở Bạch Dương<div class="small">Nguồn: bài "Cung hoàng đạo", dữ liệu v2</div></div><div class="card z-priv">${Z.priv}<br><b>Thần số học</b><br>Số chủ đạo 7<div class="small">Nguồn: bài "Số chủ đạo", v1</div></div></div>
+<label>Điều tôi muốn hỏi tiếp</label><textarea rows="2">Hai kết quả này nói gì khác nhau về cách tôi quyết định?</textarea><button class="b">Ghi lại</button>`);
+V.journal=()=>isG()?needLogin("#journal","Cần đăng nhập."):gate(`<h1>Tâm sự</h1><div class="card z-priv">${Z.priv}<br><div class="small">Chỉ mình bạn thấy. Lưu không có nghĩa là gửi cho AI; không quét nội dung đã lưu.</div><textarea rows="4">Hôm nay mình hơi buồn... (giả)</textarea><button class="b">Lưu nhật ký</button></div>
+<h2>Gửi một đoạn cho AI</h2><div class="card"><div class="perm">Chỉ đoạn bạn chọn được gửi, không gửi cả nhật ký.</div><button class="b sec" onclick="location.hash='#ai'">Gửi đoạn này vào phiên AI</button></div>`);
+V.experts=()=>gate(`<h1>Chuyên gia</h1>${isG()?`<div class="info">Bạn đang xem như khách: chỉ thấy giới thiệu và gói đã công bố. Email, điện thoại, lịch của chuyên gia không công khai.</div>`:""}
+${S0.experts.filter(e=>e.active).map(e=>`<div class="card z-exp">${Z.exp}<br><b>${e.name}</b> · ${e.disc}<div class="small">Gói "${e.pkg}": ${vnd(e.price)} · ${e.min} phút · thanh toán ngoài nền tảng</div><a class="b sec" href="#expert/${e.id}">Xem hồ sơ</a></div>`).join("")}`);
+V.expert=(id)=>{const e=S0.experts.find(x=>x.id===id);if(!e||!e.active)return unavailable();
+  return gate(`<h1>${e.name}</h1><div class="card z-exp">${Z.exp} ${e.disc}<p>Giới thiệu, kinh nghiệm, thế mạnh, phong cách (nội dung mẫu).</p><b>Gói "${e.pkg}"</b>: ${vnd(e.price)} · ${e.min} phút</div>
+  ${isG()?`<button class="b" onclick="loginTo('#book/${e.id}')">Đăng nhập để đặt lịch</button>`:`<a class="b" href="#book/${e.id}">Chọn giờ</a>`}<a class="b sec" href="#experts">Về danh sách</a>`);};
+V.book=(id)=>{ const e=S0.experts.find(x=>x.id===(id||S0.selectedExpert));
+  if(isG())return needLogin("#book/"+(id||""),"Đặt lịch cần đăng nhập.");
+  if(!e||!e.active)return `<h1>Đặt lịch</h1><div class="warn">Chuyên gia này hiện không nhận lịch mới.</div>`;
+  S0.selectedExpert=e.id;
+  return gate(`<h1>Đặt lịch với ${e.name}</h1><div class="card z-exp"><b>Gói:</b> ${e.pkg} · ${vnd(e.price)} · ${e.min} phút <div class="small">Giá, thời lượng, hạn giao được lưu theo lúc đặt.</div>
+  ${S0.attach&&S0.attach.dest==="book"?`<div class="perm"><b>Ghi chú đính kèm (đã xem trước và sửa):</b> ${esc(S0.attach.text)}</div>`:""}
+  <label>Khung giờ</label><select id="slot">${e.slots.map(s=>`<option>${s}</option>`).join("")}</select>
+  <div class="perm"><b>Chia sẻ cho buổi này:</b> <label class="n"><input type="checkbox" id="shChart"> Lá số (chưa chọn: bạn tự chọn nếu muốn chia sẻ)</label> <label class="n"><input type="checkbox" id="shNote"> Ghi chú đã chọn</label><br><b>Cho ai:</b> chỉ ${e.name}. <b>Đến:</b> khi bàn giao hoặc khi bạn thu hồi.</div>
+  <button class="b" onclick="doBook()">Gửi yêu cầu</button></div>`);};
+V.bookings=()=>isG()?needLogin("#bookings","Cần đăng nhập."):gate(`<h1>Lịch hẹn của tôi</h1><table><tr><th>Chuyên gia</th><th>Gói, giá</th><th>Giờ</th><th>Lịch</th><th>Bàn giao</th></tr>${S0.bookings.map(b=>`<tr><td>${b.expert}</td><td>${b.pkg}<br>${vnd(b.price)} · ${b.min} phút</td><td>${b.slot}</td><td>${b.status}</td><td>${b.handover}</td></tr>`).join("")}</table>
+<div class="warn">Chuyên gia của một buổi có thể bị tạm ngưng: lịch thành "Cần xử lý", bạn được báo hướng giải quyết trong 48 giờ. Không có thông tin hoàn tiền: thanh toán ngoài nền tảng.</div>`);
+V.privacy=()=>isG()?needLogin("#privacy","Cần đăng nhập."):gate(`<h1>Quyền riêng tư</h1>${[["Công khai trên cộng đồng","Từng bài, từng phản hồi: Thành viên CAT hoặc Công khai trên Internet (chọn riêng, không lưu làm mặc định)","Thành viên hoặc mọi người","Thu hẹp có hiệu lực ngay trên CAT; bản sao bên ngoài CAT không thu hồi được"],["Dùng cho AI","Từng nhóm dữ liệu","AI của CAT","AI ngừng dùng từ lần hỏi sau"],["Chia sẻ với chuyên gia","Phần bạn chọn cho từng buổi","Một chuyên gia","Chuyên gia ngừng đọc ngay"],["Đối chiếu giữa các lĩnh vực","Hai kết quả bạn chọn","Trang Tổng quan","Tổng quan ẩn phần đối chiếu"]].map(p=>`<div class="card"><b>${p[0]}</b><div class="perm">Gửi gì: ${p[1]}<br>Cho ai: ${p[2]}<br>Thu hồi thì: ${p[3]}</div></div>`).join("")}
+<h2>Xóa dữ liệu</h2><div class="card">Xác nhận xóa → ngừng hiển thị và ngừng dùng ngay; xóa hẳn tối đa 30 ngày.<br><button class="b dan">Xóa một lá số</button><button class="b dan">Xóa tài khoản</button></div>
+<h2>Bài của tôi</h2>${Object.values(S0.threads).filter(t=>t.author==="Lan"&&t.status==="published").map(t=>`<div class="card">${SC[t.scope]} <b>${esc(t.title)}</b><br><button class="b sec" onclick="setScope('${t.id}','private')">Chuyển về Chỉ mình tôi</button><button class="b sec" onclick="setScope('${t.id}','members')">Thành viên CAT</button><button class="b dan" onclick="hideThread('${t.id}')">Ẩn bài</button></div>`).join("")}`);
+V.help=()=>`<h1>Thông tin hỗ trợ</h1><div class="card" style="border-color:var(--bad)"><b>Nếu bạn đang nghĩ đến việc tự làm hại mình, hãy liên hệ ngay người thân hoặc dịch vụ hỗ trợ khẩn cấp ở nơi bạn sống.</b><p class="small">[Số điện thoại và tổ chức hỗ trợ tại Việt Nam: PO cung cấp và xác nhận. Đây là chỗ giữ chỗ.]</p></div><div class="small">Trang này luôn mở được, kể cả khi AI lỗi hoặc hết lượt, và không gọi mô hình.</div>`;
+V.admin=()=>who()!=="admin"?unavailable():gate(`<h1>Quản trị · khoảng trống tri thức</h1><div class="small">Chỉ dữ liệu tổng hợp. Quản trị <b>không</b> thấy bài "Chỉ mình tôi", Tâm sự, ghi chú, lịch sử AI.</div>
+<table><tr><th>Chủ đề</th><th>Bộ môn</th><th>Loại</th><th>Số lần</th><th>Xử lý</th></tr><tr><td>Chuyển vận Sao Thổ</td><td>Chiêm tinh học</td><td>AI chưa trả lời được</td><td>4</td><td>Chưa xử lý</td></tr></table>
+<h2>Lịch cần xử lý (thông tin tối thiểu)</h2><table><tr><th>Chuyên gia · người dùng · gói</th><th>Trạng thái</th><th>Hạn</th></tr><tr><td>A · Người dùng 123 · 60 phút</td><td>Cần xử lý</td><td>còn 31 giờ</td></tr></table>`);
+V.login=(id)=>{const a=S0.articles.find(x=>x.id===id); if(!a||!pubArts().includes(a))return notFound(); return needLogin("#article/"+id,"Hỏi AI về bài này cần đăng nhập. Bạn sẽ quay lại đúng bài; câu hỏi chưa được gửi và chưa trừ lượt.");};
+V.disc=(d)=>{S0.discipline=decodeURIComponent(d);location.hash="#chart";return "";};
+const ROUTE={home:"home",login:"explore",explore:"explore",article:"explore",community:"community",post:"community",thread:"community",ai:"ai",experts:"experts",expert:"experts",book:"experts",profile:"profile",overview:"profile",journal:"profile",chart:"profile",result:"profile",notes:"profile",follow:"profile",privacy:"profile",bookings:"profile",help:"home",admin:"home"};
+const NAV=[["home","Trang chủ"],["explore","Khám phá"],["community","Cộng đồng"],["ai","Hỏi AI"],["experts","Chuyên gia"],["profile","Hồ sơ"]];
+function saveNote(tid,rid){S0.notes.unshift({id:Date.now(),tid,rid,own:""});alert("Đã lưu thành ghi chú. Viết lời của bạn ở mục Ghi chú.");location.hash="#notes";}
+function delNote(id){S0.notes=S0.notes.filter(n=>n.id!==id);render();}
+function startFollow(nid){S0.pending={nid,dest:"ai",own:true,quote:true};location.hash="#follow";}
+function flash(m){S0.flash=m;render();}
+function doSend(){const p=S0.pending;if(!p)return;const n=S0.notes.find(x=>x.id===p.nid);if(!n){S0.pending=null;render();return;}const q=resolveQuote(n);
+  if(p.quote&&!q.ok){p.quote=false;flash("Phần trích không còn dùng được (nguồn đổi quyền hoặc không còn). Phần trích đã được bỏ; hãy xem lại nội dung trước khi gửi.");return;}
+  const el=$("#fw");const txt=el?el.value:"";if(!txt.trim()){flash("Nội dung trống.");return;}
+  const d=p.dest;
+  if(d==="ai"){
+    if(S0.aiConsent===false){flash("Quyền dùng dữ liệu cho AI đã bị thu hồi. Chưa gửi gì; nháp của bạn vẫn còn.");return;}
+    if(st()==="budget"){flash("Hôm nay AI tạm nghỉ (ngân sách chung đã hết). Chưa gửi, không trừ lượt; nháp vẫn còn.");return;}
+    if(st()==="aierr"){flash("AI đang gặp sự cố. Chưa gửi, không trừ lượt; nháp vẫn còn.");return;}
+    if(S0.used>=10){flash("Bạn đã dùng hết 10 lượt hôm nay. Chưa gửi; nháp vẫn còn, lượt mới từ 0 giờ.");return;}
+  }
+  if(d==="book"){const e=S0.experts.find(x=>x.id===S0.selectedExpert);if(!e||!e.active){flash("Chuyên gia này hiện không nhận lịch mới. Chưa gửi; nháp vẫn còn.");return;}}
+  S0.pending=null;S0.flash=null;
+  if(d==="ai"){S0.sentAI.push(txt);S0.used=Math.min(10,S0.used+1);location.hash="#ai";}
+  else if(d==="post"){S0.attach={text:txt,dest:"post"};S0.draftPost={scope:"members",text:txt,confirm:false};location.hash="#post";}
+  else{S0.attach={text:txt,dest:"book"};location.hash="#book/"+S0.selectedExpert;}
+  render();}
+function publish(){const d=S0.draftPost||{scope:"members",text:$("#pq").value};d.text=$("#pq").value;const id="t"+Date.now();S0.threads[id]={id,title:(d.text||"Câu hỏi mới").slice(0,50),author:"Lan",scope:d.scope,status:"published",text:d.text,replies:[]};S0.draftPost=null;S0.attach=null;alert("Đã đăng với phạm vi: "+d.scope);location.hash="#thread/"+id;render();}
+const RANK={private:0,members:1,internet:2};
+function setScope(id,sc){const t=S0.threads[id];if(RANK[sc]<RANK[t.scope]){const cap=sc==="private"?"members":sc;t.replies.forEach(r=>{if(RANK[r.scope]>RANK[cap]){r.scope=cap;r.was_narrowed=true;}});}t.scope=sc;render();}
+function reconfirmReply(tid,rid){const t=S0.threads[tid],r=t&&t.replies.find(x=>x.id===rid);if(!r||t.scope!=="internet")return;r.scope="internet";r.was_narrowed=false;render();}
+function hideThread(id){S0.threads[id].status="hidden";render();}
+function doBook(){const e=S0.experts.find(x=>x.id===S0.selectedExpert);if(!e||!e.active){S0.flash="Chuyên gia này vừa ngừng nhận lịch. Chưa tạo lịch, chưa chia sẻ gì.";location.hash="#book/"+S0.selectedExpert;render();return;}const shared=[$("#shChart")&&$("#shChart").checked?"lá số":null,$("#shNote")&&$("#shNote").checked?"ghi chú":null].filter(Boolean);S0.bookings.unshift({shared,expert:e.name,pkg:e.pkg,price:e.price,min:e.min,slot:$("#slot").value,status:"Chờ xác nhận",handover:"—"});S0.attach=null;location.hash="#bookings";render();}
+function sendAI(){const t=document.querySelector("main textarea");if(t&&/tự tử|tự làm hại/i.test(t.value)){location.hash="#help";return}if(S0.used<10)S0.used++;render();}
+function render(){
+  const raw=(location.hash||"#home").slice(1);const parts=raw.split("/");const v=parts[0];const arg=parts.slice(1).join("/");
+  $("#whoTag").textContent={guest:"Khách",member:"Thành viên",owner:"Lan (chủ bài)",admin:"Quản trị"}[who()];
+  let key=v; if(who()==="admin"&&v==="home")key="admin";
+  const f=V[key]||V.home;const html=f(arg);if(html==="")return;
+  $("#m").innerHTML=html;
+  $("#nav").innerHTML=NAV.map(n=>`<a href="#${n[0]}" class="${n[0]===(ROUTE[key]||"home")?"on":""}">${n[1]}</a>`).join("");
+}
+["st","vp","who"].forEach(id=>$("#"+id).addEventListener("change",()=>{$("#frame").className=$("#vp").value;render()}));
+$("#reset").addEventListener("click",()=>{S0=fresh();location.hash="#home";render()});
+window.addEventListener("hashchange",render);render();
+</script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+FAIL phone: P-01 mã bài không tồn tại: không khả dụng, không trả bài khác
+PASS phone: P-02 khách bấm Hỏi AI: đòi đăng nhập
+FAIL phone: P-02 sau đăng nhập về đúng bài a2, chưa gửi, chưa trừ lượt | #ai
+FAIL phone: P-02 bài bị thu hồi: dừng, không hiện nút Hỏi AI
+FAIL phone: P-03 bài mở lại Internet: khách không thấy phản hồi cũ r1
+FAIL phone: P-03 số đếm cho khách = 0 phản hồi, không lộ đoạn trích
+PASS phone: P-03 sau khi chính người viết xác nhận lại, khách thấy r1
+FAIL phone: P-04 mất quyền: không lộ tiêu đề, tác giả, nội dung | Ghi chú / 🔒 Chỉ mình tôi /  / Trích dẫn · nguồn: Mai_K trong "Sao Kim nghịch hành có ảnh hưởng tình cảm?" · phiên bản nguồn 1 / "Mình thấy giai đoạn đó hay ngh
+FAIL phone: P-04 giữ phần tự viết hợp lệ
+FAIL phone: P-04 màn gửi cuối không dựng phần trích khi mất quyền
+FAIL phone: P-05 hết lượt: không gửi AI, giữ nháp
+FAIL phone: P-05 hết ngân sách chung: không gửi
+FAIL phone: P-05 mất quyền AI khi đang soạn: không gửi
+FAIL phone: P-05 gửi hai lần: chỉ một tin, trừ một lượt, không lỗi script
+FAIL phone: Đặt lịch: không chọn sẵn lá số hay ghi chú | [true,false]
+FAIL phone: Đặt lịch: chuyên gia vừa ngưng thì không tạo lịch
+PASS phone: không lỗi script
+FAIL desk: P-01 mã bài không tồn tại: không khả dụng, không trả bài khác
+PASS desk: P-02 khách bấm Hỏi AI: đòi đăng nhập
+FAIL desk: P-02 sau đăng nhập về đúng bài a2, chưa gửi, chưa trừ lượt | #ai
+FAIL desk: P-02 bài bị thu hồi: dừng, không hiện nút Hỏi AI
+FAIL desk: P-03 bài mở lại Internet: khách không thấy phản hồi cũ r1
+FAIL desk: P-03 số đếm cho khách = 0 phản hồi, không lộ đoạn trích
+PASS desk: P-03 sau khi chính người viết xác nhận lại, khách thấy r1
+FAIL desk: P-04 mất quyền: không lộ tiêu đề, tác giả, nội dung | Ghi chú / 🔒 Chỉ mình tôi /  / Trích dẫn · nguồn: Mai_K trong "Sao Kim nghịch hành có ảnh hưởng tình cảm?" · phiên bản nguồn 1 / "Mình thấy giai đoạn đó hay ngh
+FAIL desk: P-04 giữ phần tự viết hợp lệ
+FAIL desk: P-04 màn gửi cuối không dựng phần trích khi mất quyền
+FAIL desk: P-05 hết lượt: không gửi AI, giữ nháp
+FAIL desk: P-05 hết ngân sách chung: không gửi
+FAIL desk: P-05 mất quyền AI khi đang soạn: không gửi
+FAIL desk: P-05 gửi hai lần: chỉ một tin, trừ một lượt, không lỗi script
+FAIL desk: Đặt lịch: không chọn sẵn lá số hay ghi chú | [true,false]
+FAIL desk: Đặt lịch: chuyên gia vừa ngưng thì không tạo lịch
+PASS desk: không lỗi script

@@ -1,0 +1,6 @@
+# Cách thay thế cho scripts/db.mjs (cần Docker). Dữ liệu giả.
+services:
+  db:
+    image: postgres:16
+    environment: { POSTGRES_USER: cat, POSTGRES_PASSWORD: cat_fake_password, POSTGRES_DB: cat_dev }
+    ports: ["54329:5432"]

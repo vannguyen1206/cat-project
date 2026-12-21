@@ -1,0 +1,239 @@
+[
+  {
+    "id": "LS-01",
+    "reference": "LS-01",
+    "input": {
+      "date": "2000-02-29",
+      "time": "08:30",
+      "place": "Hà Nội, Việt Nam",
+      "zone": "Asia/Ho_Chi_Minh"
+    },
+    "expected": "Không yêu cầu tên. UTC 2000-02-29 01:30. Hỏi hệ nhà trước khi tạo.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-02",
+    "reference": "LS-02",
+    "input": {
+      "date": "2000-02-29",
+      "time": "08:30",
+      "place": "Hà Nội, Việt Nam",
+      "zone": "Asia/Ho_Chi_Minh",
+      "methods": [
+        "whole_sign",
+        "equal_asc"
+      ]
+    },
+    "expected": "Cùng đầu vào, hai mã kết quả khác nhau. Dùng house-vectors.json để thử riêng hàm chia nhà.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-03",
+    "reference": "LS-03",
+    "input": {
+      "date": "2000-02-29",
+      "time": null,
+      "place": "Hà Nội, Việt Nam",
+      "zone": "Asia/Ho_Chi_Minh"
+    },
+    "expected": "Không hỏi hệ nhà, không vẽ nhà, Cung Mọc hay MC.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-04",
+    "reference": "LS-03",
+    "input": {
+      "date": "2000-02-29",
+      "time": "00:00",
+      "place": "Hà Nội, Việt Nam",
+      "zone": "Asia/Ho_Chi_Minh"
+    },
+    "expected": "Giờ hợp lệ, UTC 2000-02-28 17:00.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-05",
+    "reference": "LS-03",
+    "input": {
+      "date": "2000-02-29",
+      "time": null,
+      "place": "Hà Nội, Việt Nam",
+      "zone": "Asia/Ho_Chi_Minh",
+      "interval": [
+        "08:00",
+        "10:00"
+      ]
+    },
+    "expected": "Bảo toàn khoảng giờ, không dùng 09:00 thay cho giờ thật.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-06",
+    "reference": "LS-04",
+    "input": {
+      "date": "2024-03-10",
+      "time": "02:30",
+      "zone": "America/New_York"
+    },
+    "expected": "Giờ không tồn tại. Yêu cầu sửa hoặc tính phần độc lập.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-07",
+    "reference": "LS-04",
+    "input": {
+      "date": "2024-11-03",
+      "time": "01:30",
+      "zone": "America/New_York"
+    },
+    "expected": "Hai mốc UTC 05:30 và 06:30 cùng ngày. Hỏi lại.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-08",
+    "reference": "LS-04",
+    "input": {
+      "date": "2001-02-29"
+    },
+    "expected": "Ngày không hợp lệ, không tự chuyển ngày.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-09",
+    "reference": "LS-04",
+    "input": {
+      "place": "Springfield",
+      "country": "US"
+    },
+    "expected": "Yêu cầu chọn đúng địa điểm trước khi suy ra múi giờ.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-10",
+    "reference": "LS-05",
+    "input": {
+      "date": "1999-12-31",
+      "discipline": "numerology"
+    },
+    "expected": "Chỉ tính phần theo ngày, không yêu cầu giờ, nơi sinh hay giả định tên.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-11",
+    "reference": "LS-05",
+    "input": {
+      "birthName": "  ĐẶNG   Thùy   Ý "
+    },
+    "expected": "Giữ bản gốc. Bản đối chiếu DANG THUY Y. Chỉ số theo tên chờ quy tắc Y được duyệt.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-12",
+    "reference": "LS-05",
+    "input": {
+      "birthName": "Đặng Thùy Ý"
+    },
+    "expected": "Cùng bản chuẩn hóa DANG THUY Y dù ký tự tổ hợp.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-13",
+    "reference": "LS-06",
+    "input": {
+      "date": "2000-02-29",
+      "time": "08:30",
+      "place": "Hà Nội, Việt Nam",
+      "zone": "Asia/Ho_Chi_Minh",
+      "choice": "help",
+      "confirmed": false
+    },
+    "expected": "Chỉ gợi ý, chưa tạo kết quả.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-14",
+    "reference": "LS-06",
+    "input": {
+      "date": "2000-02-29",
+      "time": "08:30",
+      "place": "Hà Nội, Việt Nam",
+      "zone": "Asia/Ho_Chi_Minh",
+      "choice": "Placidus"
+    },
+    "expected": "Báo chưa hỗ trợ, không tự đổi hệ nhà.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-15",
+    "reference": "LS-07",
+    "input": {
+      "postResult": "cr-1",
+      "consultResult": "cr-1",
+      "newResult": "cr-2"
+    },
+    "expected": "Bài và tổng kết vẫn trỏ cr-1. cr-2 riêng tư.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-16",
+    "reference": "LS-08",
+    "input": {
+      "result": "whole_sign",
+      "sourceOnly": "equal_asc"
+    },
+    "expected": "Nêu khác biệt, không áp nguồn không tương thích cho nhà.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-17",
+    "reference": "LS-09",
+    "input": {
+      "date": "2000-02-29",
+      "time": "08:30",
+      "place": "Hà Nội, Việt Nam",
+      "zone": "Asia/Ho_Chi_Minh",
+      "aiRemaining": 0,
+      "aiConsent": false,
+      "choice": "whole_sign",
+      "confirmed": true
+    },
+    "expected": "Vẫn lập lá số, không gọi AI.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-18",
+    "reference": "LS-10",
+    "input": {
+      "sameInput": [
+        "cr-1",
+        "cr-2"
+      ],
+      "delete": "cr-1"
+    },
+    "expected": "Ngừng dùng cr-1, giữ cr-2, không thay thế tham chiếu cũ.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-19",
+    "reference": "LS-11",
+    "input": {
+      "viewer": "guest",
+      "publicFields": [
+        "method"
+      ],
+      "privateMarker": "SYNTH_BIRTH_42"
+    },
+    "expected": "Không có SYNTH_BIRTH_42 trong HTML, SVG, API hoặc dữ liệu xem trước.",
+    "status": "NOT RUN"
+  },
+  {
+    "id": "LS-20",
+    "reference": "LS-12",
+    "input": {
+      "resultVersion": "v1",
+      "engineNow": "v2"
+    },
+    "expected": "Mở lại v1 nguyên trạng, không tự tính lại.",
+    "status": "NOT RUN"
+  }
+]

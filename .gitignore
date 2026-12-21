@@ -1,3 +1,6 @@
+git config user.name "vannguyen"
+git add docs/brief.md
+git commit -m "brief: approved"
 # secrets — real values live only on your machine; .env.example lists the names
 .env
 .env.*
@@ -10,3 +13,8 @@ build/
 __pycache__/
 coverage/
 .DS_Store
+.next/
+.local/
+test-results/
+playwright-report/
+*.log

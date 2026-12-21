@@ -1,0 +1,39 @@
+PASS phone: LS-01 form Chiêm tinh hỏi giờ, nơi sinh, không hỏi họ tên
+PASS phone: LS-06 đủ giờ: hỏi chia nhà, chưa tạo kết quả
+PASS phone: LS-06 chưa chọn mà bấm Xác nhận: không tạo
+PASS phone: LS-06 "giúp tôi chọn": có gợi ý và lý do, vẫn chưa tạo
+PASS phone: LS-02 bản 1 Whole Sign có mã cr-000001, bảng vị trí
+PASS phone: LS-02 bản 2 Equal có mã mới cr-000002, cùng dữ liệu đầu vào
+PASS phone: LS-02 hành tinh đổi nhà (Mặt Trăng 2→1) còn Sao Mộc giữ nhà 4, vị trí trên hoàng đạo giữ nguyên
+PASS phone: LS-07 bản mới riêng; bài cũ vẫn trỏ cr-000001, bản 2 chưa có mục dùng
+PASS phone: LS-12 mở lại bản cũ: đúng phương pháp đã dùng và cảnh báo có mục dùng
+PASS phone: S-11 danh sách hai bản, mỗi bản đúng phương pháp
+PASS phone: LS-03 không nhớ giờ: không hỏi hệ nhà, không vẽ nhà, nêu phần bất định
+PASS phone: LS-03 không có phương pháp nhà giả (ghi "Chưa tính nhà")
+PASS phone: LS-03 khoảng giờ cắt ranh giới: nêu cả hai khả năng, khác với "không nhớ"
+PASS phone: LS-03 00:00 là một mức "chính xác", nhãn riêng
+PASS phone: LS-05 Thần số học: không hỏi giờ/nơi sinh, hiện tên gốc và bản chuẩn hóa
+PASS phone: LS-06 một phương pháp: "CAT hiện hỗ trợ", không danh sách giả
+PASS phone: LS-05 có số theo ngày ngay; chỉ số theo tên báo chưa tính được
+PASS phone: LS-11 khách không xem được kết quả riêng, yêu cầu đăng nhập
+PASS phone: không lỗi script
+PASS desk: LS-01 form Chiêm tinh hỏi giờ, nơi sinh, không hỏi họ tên
+PASS desk: LS-06 đủ giờ: hỏi chia nhà, chưa tạo kết quả
+PASS desk: LS-06 chưa chọn mà bấm Xác nhận: không tạo
+PASS desk: LS-06 "giúp tôi chọn": có gợi ý và lý do, vẫn chưa tạo
+PASS desk: LS-02 bản 1 Whole Sign có mã cr-000001, bảng vị trí
+PASS desk: LS-02 bản 2 Equal có mã mới cr-000002, cùng dữ liệu đầu vào
+PASS desk: LS-02 hành tinh đổi nhà (Mặt Trăng 2→1) còn Sao Mộc giữ nhà 4, vị trí trên hoàng đạo giữ nguyên
+PASS desk: LS-07 bản mới riêng; bài cũ vẫn trỏ cr-000001, bản 2 chưa có mục dùng
+PASS desk: LS-12 mở lại bản cũ: đúng phương pháp đã dùng và cảnh báo có mục dùng
+PASS desk: S-11 danh sách hai bản, mỗi bản đúng phương pháp
+PASS desk: LS-03 không nhớ giờ: không hỏi hệ nhà, không vẽ nhà, nêu phần bất định
+PASS desk: LS-03 không có phương pháp nhà giả (ghi "Chưa tính nhà")
+PASS desk: LS-03 khoảng giờ cắt ranh giới: nêu cả hai khả năng, khác với "không nhớ"
+PASS desk: LS-03 00:00 là một mức "chính xác", nhãn riêng
+PASS desk: LS-05 Thần số học: không hỏi giờ/nơi sinh, hiện tên gốc và bản chuẩn hóa
+PASS desk: LS-06 một phương pháp: "CAT hiện hỗ trợ", không danh sách giả
+PASS desk: LS-05 có số theo ngày ngay; chỉ số theo tên báo chưa tính được
+PASS desk: LS-11 khách không xem được kết quả riêng, yêu cầu đăng nhập
+PASS desk: không lỗi script
+TẤT CẢ ĐẠT

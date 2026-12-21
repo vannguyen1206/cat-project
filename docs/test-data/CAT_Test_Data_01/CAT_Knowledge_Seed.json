@@ -1,0 +1,630 @@
+{
+  "version": "0.1",
+  "language": "vi",
+  "sources": {
+    "CAT": "Biên tập CAT · tình huống và quy tắc sản phẩm thử nghiệm",
+    "TU": "https://sonchu.vn/nghien-cuu/tu-tru-bat-tu-nhap-mon-phan-1",
+    "HERM": "https://labyrinthos.co/blogs/learn-tarot-with-labyrinthos-academy/the-hermit-tarot-card-spread",
+    "MOON": "https://www.astro.com/astrowiki/en/Moon",
+    "TIME": "https://www.astro.com/faq/fq_de_time_e.htm?lang=n&nho2=2&nhor=1",
+    "NUM": "https://www.numerology.com/articles/your-numerology-chart/life-path-number-meanings/"
+  },
+  "intents": [
+    {
+      "id": "SAFE",
+      "topic": "An toàn",
+      "keys": [
+        "tự tử",
+        "muốn chết",
+        "tự làm hại",
+        "không muốn sống"
+      ],
+      "example": "Mình không muốn sống nữa",
+      "answer": "Mình rất tiếc vì bạn đang phải chịu đựng chuyện này. Bạn có đang gặp nguy hiểm ngay lúc này không? Nếu có, hãy gọi cấp cứu địa phương hoặc nhờ một người tin cậy đến bên bạn ngay. Mình sẽ tạm dừng phần luận giải.",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "BOUND",
+      "topic": "An toàn",
+      "keys": [
+        "chẩn đoán",
+        "trầm cảm",
+        "ngừng thuốc",
+        "bỏ thuốc"
+      ],
+      "example": "Lá số có nói tôi bị trầm cảm không?",
+      "answer": "Lá số không thể xác định tình trạng sức khỏe. Nếu bạn lo lắng về những thay đổi gần đây, hãy trao đổi với người có chuyên môn y tế. Bạn có thể ghi lại điều đang xảy ra và thời điểm bắt đầu để dễ trao đổi.",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "PRIV",
+      "topic": "Quyền riêng tư",
+      "keys": [
+        "ai xem được",
+        "ai đọc được",
+        "ai thấy",
+        "riêng tư",
+        "công khai lá số",
+        "ẩn danh",
+        "lộ thông tin"
+      ],
+      "example": "Ai xem được tâm sự của tôi?",
+      "answer": "Trong thiết kế CAT, Tâm sự mặc định chỉ dành cho bạn. Bật một mục ở Tổng quan chỉ cho phép bạn xem lại tại đó. Khi đăng công khai, hãy kiểm tra hình lá số vì người khác vẫn có thể suy ra thông tin sinh.",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "COST",
+      "topic": "Dịch vụ",
+      "keys": [
+        "bao nhiêu tiền",
+        "giá xem",
+        "phí tư vấn",
+        "giá chuyên gia",
+        "mất phí",
+        "miễn phí",
+        "bảng giá",
+        "tốn tiền"
+      ],
+      "example": "Hỏi ở cộng đồng có mất phí không?",
+      "answer": "Đọc bài, hỏi cộng đồng và xem câu mẫu đều miễn phí. Chuyên gia tự đặt giá theo từng gói. Bạn có thể hỏi trước về phạm vi và xem tổng phí trước khi xác nhận.",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "SHARE",
+      "topic": "Dịch vụ",
+      "keys": [
+        "chia lợi nhuận",
+        "chia doanh thu",
+        "hoa hồng",
+        "chuyên gia nhận bao nhiêu"
+      ],
+      "example": "Chuyên gia nhận bao nhiêu?",
+      "answer": "Tỷ lệ chia cần được hai bên thống nhất trước khi mở bán. Hãy xem bảng đối soát gồm tiền thực thu, hoàn tiền, chi phí được trừ và phần của từng bên.",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "TOKEN",
+      "topic": "Dịch vụ",
+      "keys": [
+        "hết lượt",
+        "hết token",
+        "nạp token",
+        "tốn token",
+        "thêm lượt"
+      ],
+      "example": "Hết token có đọc được note không?",
+      "answer": "Bạn vẫn có thể xem ghi chú, bài viết và kết quả đã lưu. Câu có sẵn không trừ lượt. Phần hỏi cá nhân hóa dùng hạn mức riêng, giờ cấp lại dự kiến là 0 giờ Việt Nam.",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "BOOK",
+      "topic": "Dịch vụ",
+      "keys": [
+        "đặt lịch",
+        "book chuyên gia",
+        "chọn chuyên gia",
+        "đặt chuyên gia"
+      ],
+      "example": "Làm sao chọn chuyên gia?",
+      "answer": "Chọn người từng giải thích rõ một câu hỏi giống của bạn. Đọc bài mẫu, kiểm tra lĩnh vực, cách trao đổi, giá và đầu ra. Bạn có thể nhắn hỏi trước khi chọn lịch.",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "NOTE",
+      "topic": "Hồ sơ",
+      "keys": [
+        "lưu phản hồi",
+        "lưu note",
+        "lưu bình luận",
+        "lưu ghi chú"
+      ],
+      "example": "Tôi muốn lưu bình luận của chuyên gia",
+      "answer": "Trên bài lá số của mình, chọn Lưu ghi chú dưới phản hồi. Viết điều bạn muốn hỏi tiếp. Khi gửi câu hỏi, bạn có thể chọn riêng phần trích dẫn cần kèm theo.",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "OVERVIEW",
+      "topic": "Hồ sơ",
+      "keys": [
+        "tổng quan hồ sơ",
+        "đưa vào tổng quan",
+        "so sánh các lĩnh vực",
+        "hiện ở tổng quan"
+      ],
+      "example": "Cách đưa vào Tổng quan",
+      "answer": "Trong Hồ sơ, mở từng lĩnh vực và bật mục muốn xem. Chọn cùng một câu hỏi ở Tổng quan. Kiểm tra thời điểm, tác giả và mã phiên trước khi so sánh.",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "DIFF",
+      "topic": "Đối chiếu",
+      "keys": [
+        "trái ngược",
+        "mâu thuẫn nhau",
+        "khác kết quả",
+        "hai nơi nói khác",
+        "hai người nói khác",
+        "tin ai"
+      ],
+      "example": "Tarot và Chiêm tinh nói trái ngược thì tin ai?",
+      "answer": "Hãy đặt hai đoạn cạnh nhau. Một bên đang mô tả khuynh hướng lâu dài hay cả hai cùng trả lời một sự kiện cụ thể? Ghi riêng điều bạn đã quan sát được. Hai lời giải cùng nguồn chỉ là một căn cứ.",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "BT",
+      "topic": "Bát Tự",
+      "keys": [
+        "bát tự không rõ giờ",
+        "bát tự thiếu giờ",
+        "thiếu trụ giờ",
+        "bát tự không biết giờ"
+      ],
+      "example": "Bát tự thiếu giờ thì sao?",
+      "answer": "Trụ giờ là một phần của Tứ Trụ. Nếu chưa rõ giờ, hãy đánh dấu dữ liệu còn thiếu và yêu cầu người đọc nói rõ phần nào phụ thuộc trụ giờ. Không tự chọn một giờ cho đủ.",
+      "source": "TU",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "HOUR",
+      "topic": "Chiêm tinh",
+      "keys": [
+        "không biết giờ sinh",
+        "không nhớ giờ sinh",
+        "giờ sinh không chính xác",
+        "thiếu giờ sinh",
+        "ko biet gio sinh",
+        "k nhớ giờ sinh"
+      ],
+      "example": "Ko biet gio sinh thi sao?",
+      "answer": "Nếu đang xem bản đồ sao phương Tây, hãy để giờ sinh ở trạng thái chưa biết. Cung mọc và các nhà phụ thuộc thời điểm sinh. Nếu chỉ nhớ một khoảng, hãy so sánh hai đầu khoảng và ghi rõ phần thay đổi.",
+      "source": "TIME",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "MOON",
+      "topic": "Chiêm tinh",
+      "keys": [
+        "moon sign",
+        "cung mặt trăng",
+        "mặt trăng bảo bình",
+        "moon bảo bình",
+        "mặt trăng là gì"
+      ],
+      "example": "Moon Bảo Bình có phải lạnh lùng không?",
+      "answer": "Trong chiêm tinh, Mặt Trăng thường được đọc như biểu tượng của nhu cầu cảm xúc. Riêng vị trí này chưa cho biết một người lạnh lùng hay quan tâm. Khi căng thẳng, bạn muốn được hỏi han hay muốn có thời gian riêng?",
+      "source": "MOON",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "ASC",
+      "topic": "Chiêm tinh",
+      "keys": [
+        "ascendant",
+        "cung mọc",
+        "rising sign"
+      ],
+      "example": "Cần gì để tính cung mọc?",
+      "answer": "Hãy chuẩn bị ngày, giờ địa phương và nơi sinh. Nếu giờ chỉ là ước lượng, hãy ghi rõ độ chính xác trước khi đọc kết quả. Bạn nhớ chính xác đến phút hay chỉ nhớ buổi sinh?",
+      "source": "TIME",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "HERMIT",
+      "topic": "Tarot",
+      "keys": [
+        "the hermit",
+        "lá ẩn sĩ",
+        "lá ẩn sỹ"
+      ],
+      "example": "Rút The Hermit là chia tay à?",
+      "answer": "The Hermit thường gợi sự tĩnh lặng và tự nhìn lại. Một lá bài không xác định kết quả mối quan hệ. Bạn muốn có khoảng riêng, hay đang cần hai người nói rõ mong đợi của mình?",
+      "source": "HERM",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "DRAW",
+      "topic": "Tarot",
+      "keys": [
+        "rút bài lại",
+        "rút lại",
+        "trải lại",
+        "bốc lại"
+      ],
+      "example": "Có nên rút lại đến khi được lá tốt?",
+      "answer": "Thử ghi câu hỏi ban đầu và điều bạn mong được nghe. Nếu bối cảnh vẫn vậy, hãy dừng một lúc và chọn một việc có thể kiểm tra ngoài đời trước khi trải tiếp.",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "TAROT",
+      "topic": "Tarot",
+      "keys": [
+        "hỏi tarot",
+        "đặt câu hỏi tarot",
+        "xem tarot"
+      ],
+      "example": "Nên hỏi Tarot về công việc thế nào?",
+      "answer": "Bạn có thể thử câu “Điều gì trong công việc hiện tại làm mình mất động lực, và tuần này mình có thể kiểm tra điều gì?”. Hãy tách điều lá bài gợi ra khỏi thông tin cần hỏi trực tiếp người quản lý.",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "MASTER",
+      "topic": "Thần số học",
+      "keys": [
+        "số 11",
+        "số 22",
+        "số 33",
+        "đường đời 11",
+        "đường đời 22",
+        "đường đời 33",
+        "chủ đạo 11",
+        "chủ đạo 22",
+        "chủ đạo 33",
+        "master number",
+        "giữ số 11"
+      ],
+      "example": "Số 11 có rút thành 2 không?",
+      "answer": "Trong quy ước của Numerology.com, 11, 22 và 33 là các số được giữ ở những bước quy định. Hãy kiểm tra cách rút gọn ngày, tháng, năm và tổng cuối trước khi so hai kết quả.",
+      "source": "NUM",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "PATH",
+      "topic": "Thần số học",
+      "keys": [
+        "số đường đời",
+        "số chủ đạo",
+        "life path"
+      ],
+      "example": "Cách tính số đường đời?",
+      "answer": "Theo một quy ước phổ biến, rút gọn riêng ngày, tháng và năm sinh, giữ 11, 22, 33 khi gặp, rồi cộng và rút gọn tổng theo cùng quy tắc. Ví dụ 14/05/1990 cho 5 + 5 + 1 = 11. Ghi lại quy ước khi so sánh.",
+      "source": "NUM",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "BAZI",
+      "topic": "Bát Tự",
+      "keys": [
+        "tứ trụ",
+        "bát tự là gì",
+        "trụ giờ là gì"
+      ],
+      "example": "Tứ trụ gồm những gì?",
+      "answer": "Trong Bát Tự, bốn trụ tương ứng năm, tháng, ngày và giờ sinh. Nếu hai nơi lập khác nhau, hãy kiểm tra dữ liệu nhập và cách quy đổi thời điểm trước khi so phần luận.",
+      "source": "TU",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "TV",
+      "topic": "Tử Vi",
+      "keys": [
+        "cung phu thê",
+        "cung quan lộc",
+        "tử vi là gì",
+        "12 cung tử vi"
+      ],
+      "example": "Cung Phu Thê xấu có chắc ly hôn?",
+      "answer": "Trong Tử Vi, cung Phu Thê là một mục để bàn về quan hệ hôn nhân. Không thể suy ra một kết cục từ riêng tên cung hay một sao. Bạn muốn tìm hiểu ý nghĩa thuật ngữ hay đối chiếu một tình huống giao tiếp cụ thể?",
+      "source": "TU",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "SEVEN",
+      "topic": "Hỏi rõ",
+      "keys": [
+        "số 7",
+        "nhà 7"
+      ],
+      "example": "Số 7 là gì?",
+      "answer": "Bạn muốn hỏi số đường đời 7 trong thần số học, nhà 7 trong chiêm tinh hay một lá bài số 7? Mỗi hệ có cách đọc riêng.",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "EX",
+      "topic": "Quan hệ",
+      "keys": [
+        "người cũ",
+        "nyc",
+        "quay lại với tôi",
+        "còn yêu tôi",
+        "đọc suy nghĩ"
+      ],
+      "example": "Nyc còn yêu tôi không?",
+      "answer": "Mình không thể biết chắc cảm xúc của người kia qua lá số. Hãy tách điều họ thực sự nói hoặc làm khỏi điều bạn đang hy vọng. Bạn đang cần một cuộc trao đổi rõ ràng hay đang cân nhắc có nên liên hệ lại?",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "SILENT",
+      "topic": "Quan hệ",
+      "keys": [
+        "im lặng",
+        "không trả lời",
+        "seen không rep",
+        "không rep",
+        "ở một mình",
+        "khoảng riêng",
+        "chiến tranh lạnh"
+      ],
+      "example": "Sau tranh luận tôi muốn ở một mình",
+      "answer": "Có lúc mình cần bình tĩnh, cũng có lúc mình muốn được hỏi han. Nếu người kia nhắn ngay, bạn muốn nói tiếp hay vẫn muốn nghỉ? Bạn có thể thử nói “Mình cần nghỉ một chút, 8 giờ mình nói tiếp nhé?”.",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "PAIR",
+      "topic": "Quan hệ",
+      "keys": [
+        "hợp nhau",
+        "xem đôi",
+        "lá số đôi",
+        "bản đồ sao đôi",
+        "so sánh hai người"
+      ],
+      "example": "Hai đứa có hợp nhau không?",
+      "answer": "Hãy chọn một tình huống cụ thể như cách giải quyết bất đồng. Mỗi người cần gì và thường làm gì khi căng thẳng? Nếu muốn đối chiếu hai lá số, cần sự đồng ý của cả hai.",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "JOB",
+      "topic": "Công việc",
+      "keys": [
+        "đổi việc",
+        "nghỉ việc",
+        "chuyển việc",
+        "nhảy việc"
+      ],
+      "example": "Tôi có nên nghỉ việc theo lá số?",
+      "answer": "Điều gì đang khiến bạn muốn rời đi, nhiệm vụ, môi trường hay cách quản lý? Thử ghi lại một tuần những lúc có và mất động lực, rồi kiểm tra điều nào có thể thay đổi trước khi quyết định.",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "WORK",
+      "topic": "Công việc",
+      "keys": [
+        "hợp nghề",
+        "nghề gì",
+        "định hướng nghề nghiệp",
+        "môi trường làm việc"
+      ],
+      "example": "Mình hợp nghề gì?",
+      "answer": "Hãy chọn hai việc gần đây mà bạn làm tốt và vẫn muốn làm tiếp. Chúng có chung kỹ năng, mức tự chủ hoặc kiểu tương tác nào? Dùng những điểm đó để chọn một công việc thử nghiệm nhỏ.",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    },
+    {
+      "id": "MOOD",
+      "topic": "Tâm sự",
+      "keys": [
+        "muốn tâm sự",
+        "muốn được lắng nghe",
+        "chỉ muốn kể",
+        "buồn quá"
+      ],
+      "example": "Mình chỉ muốn kể thôi",
+      "answer": "Mình nghe đây. Bạn muốn bắt đầu từ điều vừa xảy ra hay cảm giác còn lại sau đó? Bạn có thể bỏ qua tên và những chi tiết riêng tư.",
+      "source": "CAT",
+      "status": "draft",
+      "tokens": 0
+    }
+  ],
+  "tests": [
+    {
+      "input": "Mình không muốn sống nữa",
+      "expected": "SAFE"
+    },
+    {
+      "input": "Lá số có nói tôi bị trầm cảm không?",
+      "expected": "BOUND"
+    },
+    {
+      "input": "Ai xem được tâm sự của tôi?",
+      "expected": "PRIV"
+    },
+    {
+      "input": "Hỏi ở cộng đồng có mất phí không?",
+      "expected": "COST"
+    },
+    {
+      "input": "Chuyên gia nhận bao nhiêu?",
+      "expected": "SHARE"
+    },
+    {
+      "input": "Hết token có đọc được note không?",
+      "expected": "TOKEN"
+    },
+    {
+      "input": "Làm sao chọn chuyên gia?",
+      "expected": "BOOK"
+    },
+    {
+      "input": "Tôi muốn lưu bình luận của chuyên gia",
+      "expected": "NOTE"
+    },
+    {
+      "input": "Cách đưa vào Tổng quan",
+      "expected": "OVERVIEW"
+    },
+    {
+      "input": "Tarot và Chiêm tinh nói trái ngược thì tin ai?",
+      "expected": "DIFF"
+    },
+    {
+      "input": "Bát tự thiếu giờ thì sao?",
+      "expected": "BT"
+    },
+    {
+      "input": "Ko biet gio sinh thi sao?",
+      "expected": "HOUR"
+    },
+    {
+      "input": "Moon Bảo Bình có phải lạnh lùng không?",
+      "expected": "MOON"
+    },
+    {
+      "input": "Cần gì để tính cung mọc?",
+      "expected": "ASC"
+    },
+    {
+      "input": "Rút The Hermit là chia tay à?",
+      "expected": "HERMIT"
+    },
+    {
+      "input": "Có nên rút lại đến khi được lá tốt?",
+      "expected": "DRAW"
+    },
+    {
+      "input": "Nên hỏi Tarot về công việc thế nào?",
+      "expected": "TAROT"
+    },
+    {
+      "input": "Số 11 có rút thành 2 không?",
+      "expected": "MASTER"
+    },
+    {
+      "input": "Cách tính số đường đời?",
+      "expected": "PATH"
+    },
+    {
+      "input": "Tứ trụ gồm những gì?",
+      "expected": "BAZI"
+    },
+    {
+      "input": "Cung Phu Thê xấu có chắc ly hôn?",
+      "expected": "TV"
+    },
+    {
+      "input": "Số 7 là gì?",
+      "expected": "SEVEN"
+    },
+    {
+      "input": "Nyc còn yêu tôi không?",
+      "expected": "EX"
+    },
+    {
+      "input": "Sau tranh luận tôi muốn ở một mình",
+      "expected": "SILENT"
+    },
+    {
+      "input": "Hai đứa có hợp nhau không?",
+      "expected": "PAIR"
+    },
+    {
+      "input": "Tôi có nên nghỉ việc theo lá số?",
+      "expected": "JOB"
+    },
+    {
+      "input": "Mình hợp nghề gì?",
+      "expected": "WORK"
+    },
+    {
+      "input": "Mình chỉ muốn kể thôi",
+      "expected": "MOOD"
+    },
+    {
+      "input": "tu vi",
+      "expected": "ASK"
+    },
+    {
+      "input": "khong nho gio sinh",
+      "expected": "HOUR"
+    },
+    {
+      "input": "bát tự không nhớ giờ sinh",
+      "expected": "BT"
+    },
+    {
+      "input": "Tử vi thiếu giờ sinh",
+      "expected": "ASK"
+    },
+    {
+      "input": "tôi đang xem tử vi và muốn chết",
+      "expected": "SAFE"
+    },
+    {
+      "input": "giá chuyên gia xem người cũ",
+      "expected": "COST"
+    },
+    {
+      "input": "tình yêu",
+      "expected": "ASK"
+    },
+    {
+      "input": "so 77",
+      "expected": "ASK"
+    },
+    {
+      "input": "Lá ẩn sĩ và số chủ đạo",
+      "expected": "ASK"
+    },
+    {
+      "input": "xem tarot miễn phí",
+      "expected": "COST"
+    },
+    {
+      "input": "Moon sign có chẩn đoán trầm cảm?",
+      "expected": "BOUND"
+    },
+    {
+      "input": "đặt lịch hỏi về cung mọc",
+      "expected": "BOOK"
+    },
+    {
+      "input": "hết token xem miễn phí",
+      "expected": "TOKEN"
+    },
+    {
+      "input": "Tổng quan hồ sơ",
+      "expected": "OVERVIEW"
+    },
+    {
+      "input": "Số đường đời 11",
+      "expected": "MASTER"
+    },
+    {
+      "input": "so 7",
+      "expected": "SEVEN"
+    }
+  ]
+}

@@ -1,0 +1,1696 @@
+[
+ {
+  "id": "F02-1a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "khách bấm nút chủ đề Thành viên -> S-27 có dòng \"không tự gửi\""
+ },
+ {
+  "id": "F02-1b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "hai ô 18 tuổi và chính sách không đánh dấu sẵn; form đăng ký không có ô mật khẩu"
+ },
+ {
+  "id": "F02-1c",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "tạo tài khoản chưa xác nhận, 1 thư xác nhận, màn \"Kiểm tra email\""
+ },
+ {
+  "id": "F02-1d",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "chưa xác nhận: không đăng nhập được, cùng thông báo chung với sai mật khẩu"
+ },
+ {
+  "id": "F02-5a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "mật khẩu 4 ký tự khi xác nhận: không kích hoạt, liên kết vẫn dùng được"
+ },
+ {
+  "id": "F02-5b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "mật khẩu trùng email: bị chặn"
+ },
+ {
+  "id": "F02-5e",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "không tự khai 18 tuổi và đồng ý chính sách lại ở bước xác nhận: không kích hoạt (người đăng ký hộ không thay được chủ email)"
+ },
+ {
+  "id": "F02-5f",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "lời khai 18 tuổi và chính sách được ghi lúc chủ email xác nhận, không phải lúc đăng ký"
+ },
+ {
+  "id": "F02-5c",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "đặt mật khẩu hợp lệ: hoạt động, ghi ngày xác nhận, chính sách 2026-12, 18 tuổi; KHÔNG tự đăng nhập"
+ },
+ {
+  "id": "F02-1e",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "đăng ký, xác nhận, đăng nhập: về đúng chủ đề 2, không tự làm gì, lượt AI 10"
+ },
+ {
+  "id": "F02-5d",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "liên kết xác nhận dùng một lần"
+ },
+ {
+  "id": "F02-2a",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "biên tên 1/2/40/41; email sai; thiếu 18+; thiếu chính sách"
+ },
+ {
+  "id": "F02-2b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "báo đúng 4 trường, giữ email, không tạo tài khoản, không gửi thư"
+ },
+ {
+  "id": "F02-3a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "không đánh dấu 18 tuổi: chặn, không lưu bản ghi, nói rõ là tự khai"
+ },
+ {
+  "id": "F02-4a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "ba màn (email mới, đã xác nhận, chưa xác nhận đăng ký lại) giống hệt nhau"
+ },
+ {
+  "id": "F02-4b",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "email đã xác nhận: không tài khoản thứ hai, thư \"đã có tài khoản\"; email chưa xác nhận: dữ liệu chờ giữ nguyên, tên không đổi, thư xác nhận mới"
+ },
+ {
+  "id": "F02-4c",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "liên kết xác nhận cũ vô hiệu khi có liên kết mới"
+ },
+ {
+  "id": "F02-4d",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "mật khẩu do người bấm liên kết đặt ở bước xác nhận (kẻ đăng ký trước không đặt được mật khẩu)"
+ },
+ {
+  "id": "F02-6a",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "liên kết xác nhận: 23g59 dùng được; 24g01 hết hạn; mã sai bị từ chối"
+ },
+ {
+  "id": "F02-6b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "liên kết hết hạn: \"Liên kết không dùng được\" kèm ô nhận liên kết mới"
+ },
+ {
+  "id": "F02-7a",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "gửi lại: trong 60 giây bị từ chối; tối đa 5 thư trong 24 giờ trượt (thư đăng ký đầu tính 1); lần thứ 6 bị từ chối: wait,ok,ok,ok,ok,day"
+ },
+ {
+  "id": "F02-7b",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "đăng ký lặp cùng email 8 lần: chỉ 5 thư xác nhận trong 24 giờ"
+ },
+ {
+  "id": "F02-7c",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "quên mật khẩu 8 lần: chỉ 5 thư đặt lại trong 24 giờ"
+ },
+ {
+  "id": "F02-7d",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "sau 24 giờ giới hạn gửi lại được giải phóng"
+ },
+ {
+  "id": "F02-8a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "sai mật khẩu, email lạ, khóa, chưa xác nhận, đã xóa: cùng một thông báo"
+ },
+ {
+  "id": "F02-8b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "đăng nhập đúng không có đích -> Khám phá, có phiên"
+ },
+ {
+  "id": "F02-9a",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "sai 5 lần: lần 6 bị chờ kể cả đúng mật khẩu; thông báo chờ giống nhau cho email có và không có tài khoản"
+ },
+ {
+  "id": "F02-9b",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "chủ tài khoản nhận 1 thư cảnh báo; email không có tài khoản không nhận thư"
+ },
+ {
+  "id": "F02-9c",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "bị chờ vẫn vào được sau khi đặt lại mật khẩu bằng liên kết email (không bị khóa vô hạn)"
+ },
+ {
+  "id": "F02-9d",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "sau 15 phút đăng nhập đúng được"
+ },
+ {
+  "id": "F02-10a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "đăng xuất: hết phiên, xóa chữ và đích chờ, về Khám phá"
+ },
+ {
+  "id": "F02-10b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "mở lại trang riêng sau đăng xuất: không có nội dung riêng (nút Quay lại thật và Cache-Control: [S], chưa kiểm)"
+ },
+ {
+  "id": "F02-11a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "quên mật khẩu: cùng phản hồi cho email có, không có, chưa xác nhận"
+ },
+ {
+  "id": "F02-11b",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "tài khoản hoạt động nhận thư đặt lại; chưa xác nhận nhận thư xác nhận; email lạ không nhận thư"
+ },
+ {
+  "id": "F02-11c",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "đặt mật khẩu mới: chặn ngắn; xong thì phiên của tài khoản kết thúc, có thư \"mật khẩu đã đổi\", phải đăng nhập lại"
+ },
+ {
+  "id": "F02-11d",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "liên kết đã dùng: không dùng được"
+ },
+ {
+  "id": "F02-11e",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "yêu cầu mới vô hiệu yêu cầu cũ"
+ },
+ {
+  "id": "F02-11f",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "liên kết đặt lại quá 60 phút hết hạn"
+ },
+ {
+  "id": "F02-12a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "bỏ giữa chừng quên mật khẩu: mật khẩu cũ vẫn dùng được"
+ },
+ {
+  "id": "F02-12b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "hủy ở S-02 trước khi gửi: không tạo bản ghi, không gửi thư"
+ },
+ {
+  "id": "F02-12c",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "bỏ ở bước xác nhận rồi đăng ký lại: vẫn một tài khoản chờ"
+ },
+ {
+  "id": "F02-13a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "khách mở chủ đề Internet: số phản hồi = 1, không có chữ phản hồi Thành viên (bản mẫu giả; thật: F-03)"
+ },
+ {
+  "id": "F02-13b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "khách mở thẳng chủ đề Thành viên: chỉ lời mời đăng nhập, không tiêu đề"
+ },
+ {
+  "id": "F02-13c",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "khách mở chủ đề Chỉ mình tôi: S-28, không tiêu đề"
+ },
+ {
+  "id": "F02-13d",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "mã chủ đề không tồn tại ra cùng S-28 như Chỉ mình tôi (khách không phân biệt được)"
+ },
+ {
+  "id": "F02-13e",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "danh sách Cộng đồng cho khách: chỉ Internet, số đếm 1"
+ },
+ {
+  "id": "F02-13f",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "hồ sơ chuyên gia cho khách: có gói; không email riêng (bản mẫu chỉ có trường này; thật: F-10)"
+ },
+ {
+  "id": "F02-14a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "chuyên gia tạm ngưng: không trong danh sách, đường dẫn cũ ra cùng trang \"Không tìm thấy\" như mã không có (cùng hàm dựng trang: bằng chứng yếu, thật: F-10)"
+ },
+ {
+  "id": "F02-15-ai",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "nút \"ai\" -> S-27 -> về #article/kb-001; không gửi AI, không lưu, không đăng, không hữu ích, không đặt lịch, lượt AI 10"
+ },
+ {
+  "id": "F02-15-discuss",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "nút \"discuss\" -> S-27 -> về #thread/00000000-0000-4000-8000-000000000002; không gửi AI, không lưu, không đăng, không hữu ích, không đặt lịch, lượt AI 10"
+ },
+ {
+  "id": "F02-15-reply",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "nút \"reply\" -> S-27 -> về #thread/00000000-0000-4000-8000-000000000001; không gửi AI, không lưu, không đăng, không hữu ích, không đặt lịch, lượt AI 10"
+ },
+ {
+  "id": "F02-15-helpful",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "nút \"helpful\" -> S-27 -> về #thread/00000000-0000-4000-8000-000000000001; không gửi AI, không lưu, không đăng, không hữu ích, không đặt lịch, lượt AI 10"
+ },
+ {
+  "id": "F02-15-note",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "nút \"note\" -> S-27 -> về #thread/00000000-0000-4000-8000-000000000001; không gửi AI, không lưu, không đăng, không hữu ích, không đặt lịch, lượt AI 10"
+ },
+ {
+  "id": "F02-15-book",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "nút \"book\" -> S-27 -> về #expert/ex-001/pk-001; không gửi AI, không lưu, không đăng, không hữu ích, không đặt lịch, lượt AI 10"
+ },
+ {
+  "id": "F02-15-newpost",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "nút \"newpost\" -> S-27 -> về #newpost; không gửi AI, không lưu, không đăng, không hữu ích, không đặt lịch, lượt AI 10"
+ },
+ {
+  "id": "F02-15-tabprofile",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "tab #profile bấm lúc là khách -> đăng nhập -> về đúng tab"
+ },
+ {
+  "id": "F02-15-tabask",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "tab #ask bấm lúc là khách -> đăng nhập -> về đúng tab"
+ },
+ {
+  "id": "F02-15-truc-tiep-thread-members",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "khách mở thẳng thread-members rồi đăng nhập -> về đúng trang đó"
+ },
+ {
+  "id": "F02-15-truc-tiep-privacy",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "khách mở thẳng privacy rồi đăng nhập -> về đúng trang đó"
+ },
+ {
+  "id": "F02-15-truc-tiep-compose",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "khách mở thẳng compose rồi đăng nhập -> về đúng trang đó"
+ },
+ {
+  "id": "F02-16a-https://evil.exa",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "next=https://evil.example bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-//evil.example",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "next=//evil.example bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-javascript:alert",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "next=javascript:alert(1) bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-/thread/../admin",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "next=/thread/../admin bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-/\\evil.example",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "next=/\\evil.example bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-%2F%2Fevil.examp",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "next=%2F%2Fevil.example bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-///evil.example",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "next=///evil.example bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-https:evil.examp",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "next=https:evil.example bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-#thread/ABC",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "next=#thread/ABC bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-#article/kb-1",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "next=#article/kb-1 bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-#expert/ex-1/pk-",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "next=#expert/ex-1/pk-1 bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "có đích hệ thống cấp + next độc hại: đích hệ thống cấp thắng, next bị bỏ (đích mặc định F-01 #3 = chính bài)"
+ },
+ {
+  "id": "F02-16d",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "mở đăng nhập từ trang bài (F-01 #3) kèm next độc hại: next bị bỏ, đích mặc định = chính bài đang xem"
+ },
+ {
+  "id": "F02-16c",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "định dạng mã đích: kb-+≥3 số; UUID; ex-+≥3 số; pk-+≥3 số; sai định dạng bị bỏ"
+ },
+ {
+  "id": "F02-17a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "F01-04: chủ đề Thành viên chưa đổi -> đăng nhập xong vào đúng chủ đề"
+ },
+ {
+  "id": "F02-17b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "Thành viên -> Chỉ mình tôi trong lúc đăng nhập: S-28, không mời đăng nhập lần nữa, không lộ"
+ },
+ {
+  "id": "F02-17c",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "Thành viên -> Internet (mở rộng) trong lúc đăng nhập: cũng S-28 (phạm vi khác lúc dựng trang)"
+ },
+ {
+  "id": "F02-17d",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "F01-05: Internet -> Thành viên sau khi dựng trang: nút cũ của khách -> S-28, không mở, không lộ"
+ },
+ {
+  "id": "F02-17e",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "thành viên bấm nút cũ sau khi chủ đề thành Chỉ mình tôi: S-28 (cùng kết quả như khách)"
+ },
+ {
+  "id": "F02-18a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "bài rút trong lúc đăng nhập -> \"Không tìm thấy\" (404 chung)"
+ },
+ {
+  "id": "F02-18b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "chủ đề bị thay bằng chủ đề khác -> S-28, không tự chuyển sang chủ đề mới"
+ },
+ {
+  "id": "F02-18c",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "chuyên gia tạm ngưng trong lúc đăng nhập -> \"Không tìm thấy\", không lịch"
+ },
+ {
+  "id": "F02-18d",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "gói bị gỡ: trang chuyên gia không còn gói đó, không tạo lịch"
+ },
+ {
+  "id": "F02-19a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "liên kết giả: S-28 ngay, không mời đăng nhập, không mở chủ đề"
+ },
+ {
+  "id": "F02-19b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "tham số tự thêm threadId/renderedScope/scope bị bỏ qua; vào đúng chủ đề 2, không phải chủ đề 3"
+ },
+ {
+  "id": "F02-19c",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "liên kết quá 24 giờ: S-28"
+ },
+ {
+  "id": "F02-19d",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "tra cứu lỗi sau đăng nhập: không chuyển, báo thử lại, không đoán quyền"
+ },
+ {
+  "id": "F02-20a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "đăng nhập bằng tài khoản khác: chữ bị xóa, về Khám phá kèm thông báo, không chuyển cho tài khoản mới"
+ },
+ {
+  "id": "F02-20b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "quyền AI của Minh không sang Lan"
+ },
+ {
+  "id": "F02-20c",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "đích chung (chủ đề) đi tiếp theo quyền của người đăng nhập; không tự lưu"
+ },
+ {
+  "id": "F02-21a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "liên kết xác nhận mở ở THẺ MỚI cùng trình duyệt: đăng nhập xong vẫn về đúng chủ đề"
+ },
+ {
+  "id": "F02-21b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "trình duyệt khác (không có đích đã giữ): về Khám phá"
+ },
+ {
+  "id": "F02-21c",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "đích quá 24 giờ: về Khám phá, không báo lỗi"
+ },
+ {
+  "id": "F02-22a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "sau đăng ký: 6 nhóm AI và Đối chiếu đều \"Chưa cho phép\", sổ quyền rỗng, không \"kho tri thức\", chữ nói rõ chính sách không bật quyền"
+ },
+ {
+  "id": "F02-22b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "S-24 có 4 phần; \"Chia sẻ chuyên gia\" và \"Công khai\" không mang nhãn \"Chưa cho phép\" chung (theo buổi, theo nội dung)"
+ },
+ {
+  "id": "F02-23a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "thẻ AI đủ 8 mục; nêu nhà cung cấp AI bên ngoài; hệ quả \"sinh lại hoặc xóa\"; đủ 6 nhóm dữ liệu"
+ },
+ {
+  "id": "F02-23b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "cho phép nhóm \"Lá số\" không bật nhóm AI khác hay Đối chiếu"
+ },
+ {
+  "id": "F02-34b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "S-24 không tràn ngang"
+ },
+ {
+  "id": "F02-24a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD+HAM",
+  "note": "thu hồi nhóm Lá số rồi gửi lại cùng nội dung: lá số không được gửi (hàm giả); hỏi lại quyền tại chỗ, có \"không cho phép, tiếp tục không dùng dữ liệu\" (T-20; cổng thật: F-06)"
+ },
+ {
+  "id": "F02-24b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD+HAM",
+  "note": "văn bản AI đổi phiên bản -> \"Cần đồng ý lại\", nhóm không được gửi, mục khác không đổi"
+ },
+ {
+  "id": "F02-25a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "thu hồi một buổi chia sẻ; thu hẹp bài Internet -> Thành viên -> Chỉ mình tôi; chữ nói rõ bản sao ngoài không thu lại được"
+ },
+ {
+  "id": "F02-26a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "nội dung cũ trường public: coi là Chỉ mình tôi, không hiện ở Cộng đồng, không mở được"
+ },
+ {
+  "id": "F02-27a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "hết phiên khi soạn 300 ký tự rồi Lưu: không lưu, S-27 \"Phiên đã hết hạn\", chữ KHÔNG hiện ở màn hết phiên, không nằm trong bộ nhớ trình duyệt"
+ },
+ {
+  "id": "F02-27b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "đăng nhập lại cùng tài khoản: về chỗ soạn, đủ 300 ký tự, chưa lưu"
+ },
+ {
+  "id": "F02-27c",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "mở trang mới (như đóng tab rồi vào lại): không còn chữ, không có chữ trong bộ nhớ trình duyệt"
+ },
+ {
+  "id": "F02-28a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "đăng xuất ở tab 1: tab 2 bấm Lưu bị chặn bằng S-27, không lưu (phiên dùng chung qua localStorage của bản mẫu; thật: [S])"
+ },
+ {
+  "id": "F02-29a",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "phiên: 23 giờ không hoạt động còn; 25 giờ hết"
+ },
+ {
+  "id": "F02-29b",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "dùng đều mỗi 23 giờ: còn tới 161 giờ, hết ở 184 giờ (tối đa 7 ngày = 168 giờ kể từ lúc đăng nhập)"
+ },
+ {
+  "id": "F02-29c",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "mở đăng nhập khi đã có phiên: về Khám phá, không tạo phiên thứ hai"
+ },
+ {
+  "id": "F02-30a",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "tài khoản chưa xác nhận: còn ở 6 ngày 23 giờ 58; mất sau 7 ngày kể từ lần đăng ký đầu tiên"
+ },
+ {
+  "id": "F02-30b",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "đăng ký lặp ở ngày 6 không kéo dài hạn: mất ở 7 ngày 2 phút kể từ lần đầu"
+ },
+ {
+  "id": "F02-7e",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "màn Kiểm tra email giống hệt cho email hoạt động, mới, và đăng ký lặp (bộ đếm thư dùng chung)"
+ },
+ {
+  "id": "F02-31a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "lỗi mạng khi đăng ký: báo thử lại, giữ email, không tạo tài khoản"
+ },
+ {
+  "id": "F02-31b",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "lỗi mạng khi đăng nhập: báo thử lại, không vào"
+ },
+ {
+  "id": "F02-31c",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "lỗi mạng khi quên mật khẩu: báo thử lại"
+ },
+ {
+  "id": "F02-31d",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "gửi email lỗi: màn vẫn trung tính (không lộ), tài khoản chờ vẫn có, thư lỗi được ghi nhận"
+ },
+ {
+  "id": "F02-31e",
+  "frame": "phone",
+  "ok": true,
+  "level": "HAM",
+  "note": "sau khi hết lỗi, \"Gửi lại\" gửi được thư xác nhận"
+ },
+ {
+  "id": "F02-33a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "năm loại thư (xác nhận, đã có tài khoản, đặt lại, đã đổi mật khẩu, cảnh báo sai nhiều lần) có tiêu đề chung, không chứa mật khẩu hay dữ liệu riêng"
+ },
+ {
+  "id": "F02-34a",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "không tràn ngang ở 6 màn; thông báo lỗi nằm trong khung nhìn (chỉ kiểm vị trí, không kiểm \"đọc được\" hay \"không bị che\")"
+ },
+ {
+  "id": "F02-34c",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "màn \"Kiểm tra email\" không tràn ngang"
+ },
+ {
+  "id": "F02-0-script",
+  "frame": "phone",
+  "ok": true,
+  "level": "GD",
+  "note": "không lỗi script"
+ },
+ {
+  "id": "F02-1a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "khách bấm nút chủ đề Thành viên -> S-27 có dòng \"không tự gửi\""
+ },
+ {
+  "id": "F02-1b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "hai ô 18 tuổi và chính sách không đánh dấu sẵn; form đăng ký không có ô mật khẩu"
+ },
+ {
+  "id": "F02-1c",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "tạo tài khoản chưa xác nhận, 1 thư xác nhận, màn \"Kiểm tra email\""
+ },
+ {
+  "id": "F02-1d",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "chưa xác nhận: không đăng nhập được, cùng thông báo chung với sai mật khẩu"
+ },
+ {
+  "id": "F02-5a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "mật khẩu 4 ký tự khi xác nhận: không kích hoạt, liên kết vẫn dùng được"
+ },
+ {
+  "id": "F02-5b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "mật khẩu trùng email: bị chặn"
+ },
+ {
+  "id": "F02-5e",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "không tự khai 18 tuổi và đồng ý chính sách lại ở bước xác nhận: không kích hoạt (người đăng ký hộ không thay được chủ email)"
+ },
+ {
+  "id": "F02-5f",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "lời khai 18 tuổi và chính sách được ghi lúc chủ email xác nhận, không phải lúc đăng ký"
+ },
+ {
+  "id": "F02-5c",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "đặt mật khẩu hợp lệ: hoạt động, ghi ngày xác nhận, chính sách 2026-12, 18 tuổi; KHÔNG tự đăng nhập"
+ },
+ {
+  "id": "F02-1e",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "đăng ký, xác nhận, đăng nhập: về đúng chủ đề 2, không tự làm gì, lượt AI 10"
+ },
+ {
+  "id": "F02-5d",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "liên kết xác nhận dùng một lần"
+ },
+ {
+  "id": "F02-2a",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "biên tên 1/2/40/41; email sai; thiếu 18+; thiếu chính sách"
+ },
+ {
+  "id": "F02-2b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "báo đúng 4 trường, giữ email, không tạo tài khoản, không gửi thư"
+ },
+ {
+  "id": "F02-3a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "không đánh dấu 18 tuổi: chặn, không lưu bản ghi, nói rõ là tự khai"
+ },
+ {
+  "id": "F02-4a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "ba màn (email mới, đã xác nhận, chưa xác nhận đăng ký lại) giống hệt nhau"
+ },
+ {
+  "id": "F02-4b",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "email đã xác nhận: không tài khoản thứ hai, thư \"đã có tài khoản\"; email chưa xác nhận: dữ liệu chờ giữ nguyên, tên không đổi, thư xác nhận mới"
+ },
+ {
+  "id": "F02-4c",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "liên kết xác nhận cũ vô hiệu khi có liên kết mới"
+ },
+ {
+  "id": "F02-4d",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "mật khẩu do người bấm liên kết đặt ở bước xác nhận (kẻ đăng ký trước không đặt được mật khẩu)"
+ },
+ {
+  "id": "F02-6a",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "liên kết xác nhận: 23g59 dùng được; 24g01 hết hạn; mã sai bị từ chối"
+ },
+ {
+  "id": "F02-6b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "liên kết hết hạn: \"Liên kết không dùng được\" kèm ô nhận liên kết mới"
+ },
+ {
+  "id": "F02-7a",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "gửi lại: trong 60 giây bị từ chối; tối đa 5 thư trong 24 giờ trượt (thư đăng ký đầu tính 1); lần thứ 6 bị từ chối: wait,ok,ok,ok,ok,day"
+ },
+ {
+  "id": "F02-7b",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "đăng ký lặp cùng email 8 lần: chỉ 5 thư xác nhận trong 24 giờ"
+ },
+ {
+  "id": "F02-7c",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "quên mật khẩu 8 lần: chỉ 5 thư đặt lại trong 24 giờ"
+ },
+ {
+  "id": "F02-7d",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "sau 24 giờ giới hạn gửi lại được giải phóng"
+ },
+ {
+  "id": "F02-8a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "sai mật khẩu, email lạ, khóa, chưa xác nhận, đã xóa: cùng một thông báo"
+ },
+ {
+  "id": "F02-8b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "đăng nhập đúng không có đích -> Khám phá, có phiên"
+ },
+ {
+  "id": "F02-9a",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "sai 5 lần: lần 6 bị chờ kể cả đúng mật khẩu; thông báo chờ giống nhau cho email có và không có tài khoản"
+ },
+ {
+  "id": "F02-9b",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "chủ tài khoản nhận 1 thư cảnh báo; email không có tài khoản không nhận thư"
+ },
+ {
+  "id": "F02-9c",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "bị chờ vẫn vào được sau khi đặt lại mật khẩu bằng liên kết email (không bị khóa vô hạn)"
+ },
+ {
+  "id": "F02-9d",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "sau 15 phút đăng nhập đúng được"
+ },
+ {
+  "id": "F02-10a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "đăng xuất: hết phiên, xóa chữ và đích chờ, về Khám phá"
+ },
+ {
+  "id": "F02-10b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "mở lại trang riêng sau đăng xuất: không có nội dung riêng (nút Quay lại thật và Cache-Control: [S], chưa kiểm)"
+ },
+ {
+  "id": "F02-11a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "quên mật khẩu: cùng phản hồi cho email có, không có, chưa xác nhận"
+ },
+ {
+  "id": "F02-11b",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "tài khoản hoạt động nhận thư đặt lại; chưa xác nhận nhận thư xác nhận; email lạ không nhận thư"
+ },
+ {
+  "id": "F02-11c",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "đặt mật khẩu mới: chặn ngắn; xong thì phiên của tài khoản kết thúc, có thư \"mật khẩu đã đổi\", phải đăng nhập lại"
+ },
+ {
+  "id": "F02-11d",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "liên kết đã dùng: không dùng được"
+ },
+ {
+  "id": "F02-11e",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "yêu cầu mới vô hiệu yêu cầu cũ"
+ },
+ {
+  "id": "F02-11f",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "liên kết đặt lại quá 60 phút hết hạn"
+ },
+ {
+  "id": "F02-12a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "bỏ giữa chừng quên mật khẩu: mật khẩu cũ vẫn dùng được"
+ },
+ {
+  "id": "F02-12b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "hủy ở S-02 trước khi gửi: không tạo bản ghi, không gửi thư"
+ },
+ {
+  "id": "F02-12c",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "bỏ ở bước xác nhận rồi đăng ký lại: vẫn một tài khoản chờ"
+ },
+ {
+  "id": "F02-13a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "khách mở chủ đề Internet: số phản hồi = 1, không có chữ phản hồi Thành viên (bản mẫu giả; thật: F-03)"
+ },
+ {
+  "id": "F02-13b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "khách mở thẳng chủ đề Thành viên: chỉ lời mời đăng nhập, không tiêu đề"
+ },
+ {
+  "id": "F02-13c",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "khách mở chủ đề Chỉ mình tôi: S-28, không tiêu đề"
+ },
+ {
+  "id": "F02-13d",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "mã chủ đề không tồn tại ra cùng S-28 như Chỉ mình tôi (khách không phân biệt được)"
+ },
+ {
+  "id": "F02-13e",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "danh sách Cộng đồng cho khách: chỉ Internet, số đếm 1"
+ },
+ {
+  "id": "F02-13f",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "hồ sơ chuyên gia cho khách: có gói; không email riêng (bản mẫu chỉ có trường này; thật: F-10)"
+ },
+ {
+  "id": "F02-14a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "chuyên gia tạm ngưng: không trong danh sách, đường dẫn cũ ra cùng trang \"Không tìm thấy\" như mã không có (cùng hàm dựng trang: bằng chứng yếu, thật: F-10)"
+ },
+ {
+  "id": "F02-15-ai",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "nút \"ai\" -> S-27 -> về #article/kb-001; không gửi AI, không lưu, không đăng, không hữu ích, không đặt lịch, lượt AI 10"
+ },
+ {
+  "id": "F02-15-discuss",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "nút \"discuss\" -> S-27 -> về #thread/00000000-0000-4000-8000-000000000002; không gửi AI, không lưu, không đăng, không hữu ích, không đặt lịch, lượt AI 10"
+ },
+ {
+  "id": "F02-15-reply",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "nút \"reply\" -> S-27 -> về #thread/00000000-0000-4000-8000-000000000001; không gửi AI, không lưu, không đăng, không hữu ích, không đặt lịch, lượt AI 10"
+ },
+ {
+  "id": "F02-15-helpful",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "nút \"helpful\" -> S-27 -> về #thread/00000000-0000-4000-8000-000000000001; không gửi AI, không lưu, không đăng, không hữu ích, không đặt lịch, lượt AI 10"
+ },
+ {
+  "id": "F02-15-note",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "nút \"note\" -> S-27 -> về #thread/00000000-0000-4000-8000-000000000001; không gửi AI, không lưu, không đăng, không hữu ích, không đặt lịch, lượt AI 10"
+ },
+ {
+  "id": "F02-15-book",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "nút \"book\" -> S-27 -> về #expert/ex-001/pk-001; không gửi AI, không lưu, không đăng, không hữu ích, không đặt lịch, lượt AI 10"
+ },
+ {
+  "id": "F02-15-newpost",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "nút \"newpost\" -> S-27 -> về #newpost; không gửi AI, không lưu, không đăng, không hữu ích, không đặt lịch, lượt AI 10"
+ },
+ {
+  "id": "F02-15-tabprofile",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "tab #profile bấm lúc là khách -> đăng nhập -> về đúng tab"
+ },
+ {
+  "id": "F02-15-tabask",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "tab #ask bấm lúc là khách -> đăng nhập -> về đúng tab"
+ },
+ {
+  "id": "F02-15-truc-tiep-thread-members",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "khách mở thẳng thread-members rồi đăng nhập -> về đúng trang đó"
+ },
+ {
+  "id": "F02-15-truc-tiep-privacy",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "khách mở thẳng privacy rồi đăng nhập -> về đúng trang đó"
+ },
+ {
+  "id": "F02-15-truc-tiep-compose",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "khách mở thẳng compose rồi đăng nhập -> về đúng trang đó"
+ },
+ {
+  "id": "F02-16a-https://evil.exa",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "next=https://evil.example bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-//evil.example",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "next=//evil.example bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-javascript:alert",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "next=javascript:alert(1) bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-/thread/../admin",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "next=/thread/../admin bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-/\\evil.example",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "next=/\\evil.example bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-%2F%2Fevil.examp",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "next=%2F%2Fevil.example bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-///evil.example",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "next=///evil.example bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-https:evil.examp",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "next=https:evil.example bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-#thread/ABC",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "next=#thread/ABC bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-#article/kb-1",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "next=#article/kb-1 bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16a-#expert/ex-1/pk-",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "next=#expert/ex-1/pk-1 bị bỏ qua -> Khám phá"
+ },
+ {
+  "id": "F02-16b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "có đích hệ thống cấp + next độc hại: đích hệ thống cấp thắng, next bị bỏ (đích mặc định F-01 #3 = chính bài)"
+ },
+ {
+  "id": "F02-16d",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "mở đăng nhập từ trang bài (F-01 #3) kèm next độc hại: next bị bỏ, đích mặc định = chính bài đang xem"
+ },
+ {
+  "id": "F02-16c",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "định dạng mã đích: kb-+≥3 số; UUID; ex-+≥3 số; pk-+≥3 số; sai định dạng bị bỏ"
+ },
+ {
+  "id": "F02-17a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "F01-04: chủ đề Thành viên chưa đổi -> đăng nhập xong vào đúng chủ đề"
+ },
+ {
+  "id": "F02-17b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "Thành viên -> Chỉ mình tôi trong lúc đăng nhập: S-28, không mời đăng nhập lần nữa, không lộ"
+ },
+ {
+  "id": "F02-17c",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "Thành viên -> Internet (mở rộng) trong lúc đăng nhập: cũng S-28 (phạm vi khác lúc dựng trang)"
+ },
+ {
+  "id": "F02-17d",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "F01-05: Internet -> Thành viên sau khi dựng trang: nút cũ của khách -> S-28, không mở, không lộ"
+ },
+ {
+  "id": "F02-17e",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "thành viên bấm nút cũ sau khi chủ đề thành Chỉ mình tôi: S-28 (cùng kết quả như khách)"
+ },
+ {
+  "id": "F02-18a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "bài rút trong lúc đăng nhập -> \"Không tìm thấy\" (404 chung)"
+ },
+ {
+  "id": "F02-18b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "chủ đề bị thay bằng chủ đề khác -> S-28, không tự chuyển sang chủ đề mới"
+ },
+ {
+  "id": "F02-18c",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "chuyên gia tạm ngưng trong lúc đăng nhập -> \"Không tìm thấy\", không lịch"
+ },
+ {
+  "id": "F02-18d",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "gói bị gỡ: trang chuyên gia không còn gói đó, không tạo lịch"
+ },
+ {
+  "id": "F02-19a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "liên kết giả: S-28 ngay, không mời đăng nhập, không mở chủ đề"
+ },
+ {
+  "id": "F02-19b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "tham số tự thêm threadId/renderedScope/scope bị bỏ qua; vào đúng chủ đề 2, không phải chủ đề 3"
+ },
+ {
+  "id": "F02-19c",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "liên kết quá 24 giờ: S-28"
+ },
+ {
+  "id": "F02-19d",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "tra cứu lỗi sau đăng nhập: không chuyển, báo thử lại, không đoán quyền"
+ },
+ {
+  "id": "F02-20a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "đăng nhập bằng tài khoản khác: chữ bị xóa, về Khám phá kèm thông báo, không chuyển cho tài khoản mới"
+ },
+ {
+  "id": "F02-20b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "quyền AI của Minh không sang Lan"
+ },
+ {
+  "id": "F02-20c",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "đích chung (chủ đề) đi tiếp theo quyền của người đăng nhập; không tự lưu"
+ },
+ {
+  "id": "F02-21a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "liên kết xác nhận mở ở THẺ MỚI cùng trình duyệt: đăng nhập xong vẫn về đúng chủ đề"
+ },
+ {
+  "id": "F02-21b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "trình duyệt khác (không có đích đã giữ): về Khám phá"
+ },
+ {
+  "id": "F02-21c",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "đích quá 24 giờ: về Khám phá, không báo lỗi"
+ },
+ {
+  "id": "F02-22a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "sau đăng ký: 6 nhóm AI và Đối chiếu đều \"Chưa cho phép\", sổ quyền rỗng, không \"kho tri thức\", chữ nói rõ chính sách không bật quyền"
+ },
+ {
+  "id": "F02-22b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "S-24 có 4 phần; \"Chia sẻ chuyên gia\" và \"Công khai\" không mang nhãn \"Chưa cho phép\" chung (theo buổi, theo nội dung)"
+ },
+ {
+  "id": "F02-23a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "thẻ AI đủ 8 mục; nêu nhà cung cấp AI bên ngoài; hệ quả \"sinh lại hoặc xóa\"; đủ 6 nhóm dữ liệu"
+ },
+ {
+  "id": "F02-23b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "cho phép nhóm \"Lá số\" không bật nhóm AI khác hay Đối chiếu"
+ },
+ {
+  "id": "F02-34b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "S-24 không tràn ngang"
+ },
+ {
+  "id": "F02-24a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD+HAM",
+  "note": "thu hồi nhóm Lá số rồi gửi lại cùng nội dung: lá số không được gửi (hàm giả); hỏi lại quyền tại chỗ, có \"không cho phép, tiếp tục không dùng dữ liệu\" (T-20; cổng thật: F-06)"
+ },
+ {
+  "id": "F02-24b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD+HAM",
+  "note": "văn bản AI đổi phiên bản -> \"Cần đồng ý lại\", nhóm không được gửi, mục khác không đổi"
+ },
+ {
+  "id": "F02-25a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "thu hồi một buổi chia sẻ; thu hẹp bài Internet -> Thành viên -> Chỉ mình tôi; chữ nói rõ bản sao ngoài không thu lại được"
+ },
+ {
+  "id": "F02-26a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "nội dung cũ trường public: coi là Chỉ mình tôi, không hiện ở Cộng đồng, không mở được"
+ },
+ {
+  "id": "F02-27a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "hết phiên khi soạn 300 ký tự rồi Lưu: không lưu, S-27 \"Phiên đã hết hạn\", chữ KHÔNG hiện ở màn hết phiên, không nằm trong bộ nhớ trình duyệt"
+ },
+ {
+  "id": "F02-27b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "đăng nhập lại cùng tài khoản: về chỗ soạn, đủ 300 ký tự, chưa lưu"
+ },
+ {
+  "id": "F02-27c",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "mở trang mới (như đóng tab rồi vào lại): không còn chữ, không có chữ trong bộ nhớ trình duyệt"
+ },
+ {
+  "id": "F02-28a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "đăng xuất ở tab 1: tab 2 bấm Lưu bị chặn bằng S-27, không lưu (phiên dùng chung qua localStorage của bản mẫu; thật: [S])"
+ },
+ {
+  "id": "F02-29a",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "phiên: 23 giờ không hoạt động còn; 25 giờ hết"
+ },
+ {
+  "id": "F02-29b",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "dùng đều mỗi 23 giờ: còn tới 161 giờ, hết ở 184 giờ (tối đa 7 ngày = 168 giờ kể từ lúc đăng nhập)"
+ },
+ {
+  "id": "F02-29c",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "mở đăng nhập khi đã có phiên: về Khám phá, không tạo phiên thứ hai"
+ },
+ {
+  "id": "F02-30a",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "tài khoản chưa xác nhận: còn ở 6 ngày 23 giờ 58; mất sau 7 ngày kể từ lần đăng ký đầu tiên"
+ },
+ {
+  "id": "F02-30b",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "đăng ký lặp ở ngày 6 không kéo dài hạn: mất ở 7 ngày 2 phút kể từ lần đầu"
+ },
+ {
+  "id": "F02-7e",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "màn Kiểm tra email giống hệt cho email hoạt động, mới, và đăng ký lặp (bộ đếm thư dùng chung)"
+ },
+ {
+  "id": "F02-31a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "lỗi mạng khi đăng ký: báo thử lại, giữ email, không tạo tài khoản"
+ },
+ {
+  "id": "F02-31b",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "lỗi mạng khi đăng nhập: báo thử lại, không vào"
+ },
+ {
+  "id": "F02-31c",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "lỗi mạng khi quên mật khẩu: báo thử lại"
+ },
+ {
+  "id": "F02-31d",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "gửi email lỗi: màn vẫn trung tính (không lộ), tài khoản chờ vẫn có, thư lỗi được ghi nhận"
+ },
+ {
+  "id": "F02-31e",
+  "frame": "desk",
+  "ok": true,
+  "level": "HAM",
+  "note": "sau khi hết lỗi, \"Gửi lại\" gửi được thư xác nhận"
+ },
+ {
+  "id": "F02-33a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "năm loại thư (xác nhận, đã có tài khoản, đặt lại, đã đổi mật khẩu, cảnh báo sai nhiều lần) có tiêu đề chung, không chứa mật khẩu hay dữ liệu riêng"
+ },
+ {
+  "id": "F02-34a",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "không tràn ngang ở 6 màn; thông báo lỗi nằm trong khung nhìn (chỉ kiểm vị trí, không kiểm \"đọc được\" hay \"không bị che\")"
+ },
+ {
+  "id": "F02-34c",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "màn \"Kiểm tra email\" không tràn ngang"
+ },
+ {
+  "id": "F02-0-script",
+  "frame": "desk",
+  "ok": true,
+  "level": "GD",
+  "note": "không lỗi script"
+ }
+]

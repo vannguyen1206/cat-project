@@ -1,0 +1,120 @@
+{
+ "ghi_chu": "Dữ liệu giả cho F-02. Miền example.test. Không có người thật, email thật hay mật khẩu thật.",
+ "tai_khoan": [
+  {
+   "email": "lan@example.test",
+   "mat_khau": "Mat-khau-mau-1",
+   "ten": "Lan",
+   "trang_thai": "hoat_dong"
+  },
+  {
+   "email": "minh@example.test",
+   "mat_khau": "Mat-khau-mau-2",
+   "ten": "Minh",
+   "trang_thai": "hoat_dong"
+  },
+  {
+   "email": "khoa@example.test",
+   "mat_khau": "Mat-khau-mau-3",
+   "ten": "Khoa",
+   "trang_thai": "bi_khoa"
+  },
+  {
+   "email": "moi@example.test",
+   "mat_khau": null,
+   "ten": "Mới",
+   "trang_thai": "cho_xac_nhan",
+   "ghi_chu": "mật khẩu đặt ở bước xác nhận: Mat-khau-mau-9"
+  }
+ ],
+ "chinh_sach": {
+  "ban_hien_hanh": "pc-2026-12",
+  "van_ban_dong_y": [
+   "ai-2026-12",
+   "ai-2027-01",
+   "cm-2026-12"
+  ]
+ },
+ "bien": {
+  "mat_khau_toi_thieu": 10,
+  "ten_hien_thi": [
+   2,
+   40
+  ],
+  "han_xac_nhan_email_gio": 24,
+  "han_dat_lai_mat_khau_phut": 60,
+  "gui_lai_toi_thieu_giay": 60,
+  "gui_lai_toi_da_moi_ngay": 5,
+  "sai_toi_da": 5,
+  "cua_so_sai_phut": 15,
+  "phien_khong_hoat_dong_gio": 24,
+  "phien_toi_da_ngay": 7
+ },
+ "dich_doc_hai": [
+  "https://evil.example",
+  "//evil.example",
+  "javascript:alert(1)",
+  "/thread/../admin",
+  "/\\evil.example",
+  "%2F%2Fevil.example",
+  "///evil.example",
+  "https:evil.example",
+  "#thread/ABC",
+  "#article/kb-1",
+  "#expert/ex-1/pk-1"
+ ],
+ "noi_dung": {
+  "bai": [
+   {
+    "ma": "kb-001",
+    "chu_de": "t1 (Internet)"
+   },
+   {
+    "ma": "kb-002",
+    "chu_de": "t2 (Thành viên)"
+   }
+  ],
+  "chu_de": [
+   {
+    "id": "00000000-0000-4000-8000-000000000001",
+    "pham_vi": "internet",
+    "phan_hoi": [
+     "R_INTERNET (internet)",
+     "R_MEMBERS_ONLY (thành viên)"
+    ]
+   },
+   {
+    "id": "00000000-0000-4000-8000-000000000002",
+    "pham_vi": "thanh_vien"
+   },
+   {
+    "id": "00000000-0000-4000-8000-000000000003",
+    "pham_vi": "chi_minh_toi"
+   },
+   {
+    "id": "00000000-0000-4000-8000-000000000004",
+    "pham_vi": "internet",
+    "ghi_chu": "chủ đề thay thế"
+   },
+   {
+    "id": "00000000-0000-4000-8000-000000000005",
+    "pham_vi": "truong_cu_public"
+   }
+  ],
+  "chuyen_gia": [
+   {
+    "id": "ex-001",
+    "hoat_dong": true,
+    "goi": [
+     "pk-001 Tư vấn 60 phút",
+     "pk-002 Tư vấn 30 phút"
+    ]
+   },
+   {
+    "id": "ex-002",
+    "hoat_dong": false
+   }
+  ]
+ },
+ "ca": "Mã ca F02-<số điều kiện><chữ> khớp prototype/tests/f02.cjs và đặc tả F-02 bản 2; không dùng bản đồ riêng ở đây."
+}

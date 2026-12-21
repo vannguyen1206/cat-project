@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAT · Bản mẫu F-02 bản 2 (dữ liệu giả)</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,sans-serif;color:#1d2433;background:#f4f5f8}
+header{background:#2b2f4a;color:#fff;padding:10px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+header b{font-size:18px}header a{color:#cfd6ff;text-decoration:none;margin-right:10px}
+.fake{background:#fff3c4;color:#5b4a00;padding:6px 14px;font-size:13px}
+main{max-width:760px;margin:0 auto;padding:14px}
+.card{background:#fff;border:1px solid #d9dce6;border-radius:10px;padding:14px;margin:12px 0}
+label{display:block;margin:10px 0 4px;font-weight:600}input[type=text],input[type=password],input[type=email],textarea{width:100%;padding:10px;border:1px solid #9aa0b4;border-radius:8px;font:inherit}
+.chk{display:flex;gap:8px;align-items:flex-start;margin:10px 0;font-weight:400}.chk input{margin-top:5px;width:20px;height:20px}
+button,a.b{display:inline-block;background:#3b4cca;color:#fff;border:0;border-radius:8px;padding:10px 14px;font:inherit;cursor:pointer;text-decoration:none;margin:4px 6px 4px 0}
+button.s,a.s{background:#e6e8f2;color:#1d2433}button.d{background:#a32c2c}
+.err{color:#a32c2c;font-size:14px;margin:4px 0}.ok{color:#176b3a}.note{background:#eef3ff;border-left:4px solid #3b4cca;padding:8px 10px;margin:10px 0;font-size:14px}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:10px;background:#e6e8f2;margin-right:6px}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #d9dce6;padding:6px;text-align:left;font-size:14px;vertical-align:top;word-break:break-word}
+#panel{background:#fff;border:2px dashed #8a8fa8;margin:14px;padding:10px;font-size:13px}#panel button{font-size:12px;padding:6px 8px}
+@media(min-width:900px){body{font-size:17px}}
+</style></head><body>
+<header><b>CAT</b><span id="nav"></span><span id="who" style="margin-left:auto"></span></header>
+<div class="fake">Bản mẫu giao diện, dữ liệu giả, không có máy chủ thật, không gửi email thật. Chỉ để xem cách hoạt động.</div>
+<main id="m"></main>
+<div id="panel"><b>Bảng thử (chỉ bản mẫu):</b> <span id="clock"></span><br>
+<button class="s" onclick="P.adv(61*60e3)">+61 phút</button><button class="s" onclick="P.adv(25*36e5)">+25 giờ</button><button class="s" onclick="P.expire()">Hết phiên ngay</button>
+<button class="s" onclick="P.narrow()">Thu hẹp chủ đề 2 → Chỉ mình tôi</button><button class="s" onclick="P.withdraw()">Rút bài kb-002</button><button class="s" onclick="P.replace()">Đổi liên kết bài kb-002 sang chủ đề 4</button>
+<button class="s" onclick="P.suspend()">Tạm ngưng chuyên gia 1</button><button class="s" onclick="P.dropPkg()">Gỡ gói 1</button><button class="s" onclick="P.newText()">Đổi văn bản đồng ý AI</button>
+<button class="s" onclick="P.net()">Bật/tắt lỗi mạng</button><button class="s" onclick="P.mailFail()">Bật/tắt lỗi gửi email</button><button class="s" onclick="P.lookup()">Bật/tắt lỗi tra cứu liên kết</button></div>
+<script>
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const H=36e5,MIN=6e4,DAY=24*H;
+const U=n=>'00000000-0000-4000-8000-00000000000'+n;
+const S={now:Date.parse('2026-12-20T09:00:00+07:00'),accounts:{},mails:[],fails:{},resends:{},tokens:{},intent:null,consent:{},aiTextV:'ai-2026-12',
+ draft:null,lastUser:null,msg:'',net:true,mailOk:true,lookupOk:true,sentAI:[],notes:[],replies:[],helpful:[],bookings:[],quota:10,grants:{},posts:{},
+ articles:{'kb-001':{id:'kb-001',t:'Chiêm tinh học: Mặt Trăng trong lá số',status:'published',link:U(1)},'kb-002':{id:'kb-002',t:'Thần số học: Số chủ đạo là gì?',status:'published',link:U(2)}},
+ threads:{[U(1)]:{id:U(1),title:'Mặt Trăng ở Song Ngư ảnh hưởng cảm xúc thế nào?',scope:'internet',status:'ok',replies:[{id:'r1',scope:'internet',text:'R_INTERNET: tôi thấy cảm xúc nhạy hơn.'},{id:'r2',scope:'members',text:'R_MEMBERS_ONLY: chuyện riêng của tôi.'}]},
+  [U(2)]:{id:U(2),title:'Số chủ đạo trong quan hệ',scope:'members',status:'ok',replies:[{id:'r3',scope:'members',text:'R_MEMBERS_T2: số 7 hay cô độc.'}]},
+  [U(3)]:{id:U(3),title:'Nhật ký riêng của Lan',scope:'private',status:'ok',replies:[]},
+  [U(4)]:{id:U(4),title:'Chủ đề thay thế (Internet)',scope:'internet',status:'ok',replies:[]},
+  [U(5)]:{id:U(5),title:'Bài cũ trường public',scope:'legacy_public',status:'ok',replies:[]}},
+ experts:{'ex-001':{id:'ex-001',name:'Chuyên gia mẫu A',active:true,bio:'Chiêm tinh 8 năm kinh nghiệm',email:'secret-a@example.test',pkgs:{'pk-001':{id:'pk-001',name:'Tư vấn 60 phút',price:'500.000đ',on:true},'pk-002':{id:'pk-002',name:'Tư vấn 30 phút',price:'300.000đ',on:true}}},
+  'ex-002':{id:'ex-002',name:'Chuyên gia mẫu B',active:false,bio:'Đang tạm ngưng',email:'secret-b@example.test',pkgs:{}}}};
+const GROUPS=[['birth','Ngày giờ sinh'],['name','Họ tên khai sinh'],['chart','Lá số'],['notes','Ghi chú'],['history','Lịch sử trao đổi AI'],['confide','Tâm sự']];
+const EFF={ai:{data:'Từng nhóm bạn bật riêng: ngày giờ sinh, họ tên khai sinh, lá số, ghi chú, lịch sử trao đổi AI, Tâm sự',who:'Nhà cung cấp AI bên ngoài, qua cổng AI của CAT (có thể xử lý ở nước ngoài; điều khoản lưu của họ nêu trong văn bản đồng ý)',why:'Để AI diễn giải dựa trên dữ liệu của bạn',dur:'Đến khi bạn thu hồi',rev:'Thu hồi từng nhóm ở đây, hiệu lực từ lần hỏi kế tiếp',eff:'Từ lần gọi sau, nhóm đó không được đưa cho AI; tóm tắt phiên có chứa nhóm đó bị sinh lại hoặc xóa; lượt đã gửi ra ngoài không thu lại được; dữ liệu của bạn không bị xóa',no:'Vẫn hỏi AI được, nhưng AI không đọc nhóm dữ liệu đó'},
+ cross:{data:'Hai kết quả bạn chọn mỗi lần đặt cạnh',who:'Chỉ bạn (và AI nếu bạn cũng cho phép AI nhóm liên quan)',why:'Để đặt cạnh Chiêm tinh và Thần số học',dur:'Đến khi bạn thu hồi',rev:'Thu hồi ở đây',eff:'Phần đối chiếu ẩn; kết quả gốc giữ nguyên',no:'Không dùng được màn đặt cạnh'}};
+const P={adv(ms){S.now+=ms;save();render()},expire(){const s=getSess();if(s){s.last=S.now-25*H;setSess(s)}nav()},
+ narrow(){S.threads[U(2)].scope='private'},withdraw(){S.articles['kb-002'].status='withdrawn'},replace(){S.articles['kb-002'].link=U(4)},
+ suspend(){S.experts['ex-001'].active=false},dropPkg(){S.experts['ex-001'].pkgs['pk-001'].on=false},newText(){S.aiTextV='ai-2027-01';render()},
+ net(){S.net=!S.net},mailFail(){S.mailOk=!S.mailOk},lookup(){S.lookupOk=!S.lookupOk}};
+// ---- lưu giả lập "máy chủ" để nhiều thẻ dùng chung
+function save(){try{localStorage.setItem('cat_db',JSON.stringify({accounts:S.accounts,mails:S.mails,tokens:S.tokens,fails:S.fails,resends:S.resends,consent:S.consent,now:S.now,intent:S.intent,grants:S.grants,posts:S.posts}))}catch(e){}}
+(function load(){try{const d=JSON.parse(localStorage.getItem('cat_db')||'null');if(d)Object.assign(S,d)}catch(e){}})();
+function getSess(){try{return JSON.parse(localStorage.getItem('cat_sess')||'null')}catch(e){return null}}
+function setSess(s){if(s)localStorage.setItem('cat_sess',JSON.stringify(s));else localStorage.removeItem('cat_sess')}
+function sess(){const s=getSess();if(!s)return null;if(S.now-s.last>DAY||S.now-s.started>7*DAY)return null;return s}
+function me(){const s=sess();return s?s.email:null}
+// ---- tài khoản
+const emailOk=e=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e);
+function pwErr(pw,em){return (pw||'').length<10||(pw||'').toLowerCase()===(em||'').toLowerCase()}
+function validate(f){const e={};if(!emailOk(f.email))e.email='Email chưa đúng dạng';const n=(f.name||'').trim().length;if(n<2||n>40)e.name='Tên hiển thị từ 2 đến 40 ký tự';
+ if(!f.age)e.age='CAT chỉ dành cho người từ 18 tuổi trở lên. Đây là tự khai, CAT chưa xác minh tuổi.';if(!f.policy)e.policy='Cần đồng ý Chính sách quyền riêng tư để tạo tài khoản';return e}
+function canSend(key){const r=(S.resends[key]=(S.resends[key]||[]).filter(t=>S.now-t<DAY));if(r.length&&S.now-r[r.length-1]<MIN)return'wait';if(r.length>=5)return'day';return'ok'}
+function sendMail(to,kind,key){const tk=['confirm','reset'].includes(kind)?'tk'+Math.random().toString(36).slice(2,10):null;
+ if(tk){Object.values(S.tokens).forEach(t=>{if(t.email===to&&t.kind===kind&&!t.used)t.used=true});S.tokens[tk]={kind,email:to,exp:S.now+(kind==='confirm'?DAY:60*MIN),used:false}}
+ const SUB={confirm:'Xác nhận email CAT',reset:'Đặt lại mật khẩu CAT',exists:'Email này đã có tài khoản CAT',pwchanged:'Mật khẩu CAT của bạn vừa được đổi',lockwarn:'Có nhiều lần đăng nhập sai vào tài khoản CAT'};
+ if(key)(S.resends[key]=S.resends[key]||[]).push(S.now);
+ if(!S.mailOk){S.mails.push({to,kind,failed:true,at:S.now});return null}
+ S.mails.push({to,kind,tk,subject:SUB[kind],at:S.now});return tk}
+function purge(){Object.keys(S.accounts).forEach(e=>{const a=S.accounts[e];if(a.status==='unconfirmed'&&S.now-a.created>7*DAY)delete S.accounts[e]})}
+function register(f){if(!S.net)return{neterr:true};const e=validate(f);if(Object.keys(e).length)return{errors:e};purge();const em=f.email.toLowerCase();const a=S.accounts[em];
+ if(a&&a.status!=='unconfirmed'){if(canSend(em)==='ok')sendMail(em,'exists',em);return{neutral:true}}
+ if(a){}else S.accounts[em]={name:f.name.trim(),status:'unconfirmed',policy:'2026-12',age18:true,created:S.now,pw:null};
+ if(canSend(em)==='ok')sendMail(em,'confirm',em);return{neutral:true}}
+function resend(em){const c=canSend(em);if(c!=='ok')return c;const a=S.accounts[em];if(a&&a.status==='unconfirmed')sendMail(em,'confirm',em);else if(a&&a.status==='active')sendMail(em,'exists',em);else (S.resends[em]=S.resends[em]||[]).push(S.now);return'ok'}
+function tkOk(tk,kind){const t=S.tokens[tk];return !!t&&t.kind===kind&&!t.used&&S.now<=t.exp}
+function confirmWith(tk,pw,age,pol,name){if(!tkOk(tk,'confirm'))return'bad';const t=S.tokens[tk];const a=S.accounts[t.email];if(!a)return'bad';if(pwErr(pw,t.email))return'weak';if(!age||!pol)return'consent';const n=(name||'').trim().length;if(n<2||n>40)return'name';t.used=true;a.pw=pw;a.name=name.trim();a.status='active';a.confirmedAt=S.now;a.age18=true;a.age18At=S.now;a.policy='2026-12';a.policyAt=S.now;a.declaredBy='owner';return'ok'}
+function failsOf(em){return(S.fails[em]=(S.fails[em]||[]).filter(t=>S.now-t<15*MIN))}
+const WRONG='Email hoặc mật khẩu chưa đúng. Nếu bạn vừa đăng ký, hãy mở email xác nhận.';
+function login(em,pw){if(!S.net)return{neterr:true};em=(em||'').toLowerCase();const f=failsOf(em);
+ if(f.length>=5)return{err:'Đăng nhập tạm thời bị chờ 15 phút. Bạn có thể đặt lại mật khẩu bằng "Quên mật khẩu".'};
+ const a=S.accounts[em];if(!a||a.status!=='active'||a.pw!==pw){f.push(S.now);if(f.length===5&&a&&a.status==='active')sendMail(em,'lockwarn');return{err:WRONG}}
+ S.fails[em]=[];if(!sess())setSess({email:em,started:S.now,last:S.now});return{ok:true}}
+function doForgotFn(em){if(!S.net)return false;em=(em||'').toLowerCase();const a=S.accounts[em];const k=(a&&a.status==='unconfirmed')?em:em+':reset';if(canSend(k)!=='ok')return true;
+ if(a&&a.status==='active')sendMail(em,'reset',k);else if(a&&a.status==='unconfirmed')sendMail(em,'confirm',k);else (S.resends[k]=S.resends[k]||[]).push(S.now);return true}
+function resetTk(tk,pw){if(!tkOk(tk,'reset'))return'bad';const t=S.tokens[tk];if(pwErr(pw,t.email))return'weak';t.used=true;S.accounts[t.email].pw=pw;S.fails[t.email]=[];
+ const s=getSess();if(s&&s.email===t.email)setSess(null);sendMail(t.email,'pwchanged');return'ok'}
+// ---- đích quay lại: chỉ đích do hệ thống cấp, đúng định dạng
+const UUID='[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}';
+const ALLOW=[/^#discuss\/tk[a-z0-9]{8}$/,/^#article\/kb-\d{3,}$/,new RegExp('^#thread\\/'+UUID+'$'),/^#expert\/ex-\d{3,}(\/pk-\d{3,})?$/,/^#profile$/,/^#ask$/,/^#newpost$/,/^#privacy$/,/^#compose$/];
+function safeNext(x){return typeof x==='string'&&ALLOW.some(r=>r.test(x))?x:null}
+function intentOk(){const i=S.intent;return !!i&&S.now-i.at<DAY}
+function startIntent(kind,target,extra){S.intent=Object.assign({kind,target,at:S.now,owner:null},extra||{});save();location.hash='#continue'}
+function rememberPage(){const h=location.hash;if(safeNext(h)&&!intentOk()){S.intent={kind:'page',target:h,at:S.now,owner:null};save()}}
+function gate(kind,target){if(!me()){S.intent={kind,target,at:S.now,owner:null};save();return true}return false}
+function pubArt(c){const a=S.articles[c];return a&&a.status==='published'?a:null}
+// ---- F-01: liên kết thảo luận
+function prepare(code,viewer){const a=pubArt(code);if(!a)return{state:'none'};const t=S.threads[a.link];if(!t||t.status!=='ok'||!['internet','members'].includes(t.scope))return{state:'none'};
+ const tk='tk'+Math.random().toString(36).slice(2,10);S.tokens[tk]={kind:'link',code,thread:t.id,scope:t.scope,exp:S.now+DAY};return{state:t.scope==='internet'?'open':(viewer?'open':'login'),linkToken:tk}}
+function resolve(tk,viewer){if(!S.lookupOk)return{state:'error'};const k=S.tokens[tk];if(!k||k.kind!=='link'||S.now>k.exp)return{state:'unavailable'};const a=pubArt(k.code),t=S.threads[k.thread];
+ if(!a||a.link!==k.thread||!t||t.status!=='ok'||t.scope!==k.scope)return{state:'unavailable'};
+ if(t.scope==='internet')return{state:'open',thread:t.id};if(t.scope==='members')return viewer?{state:'open',thread:t.id}:{state:'login',thread:t.id};return{state:'unavailable'}}
+// ---- quyền theo mục đích
+function ledger(em){const c=(S.consent[em]=S.consent[em]||{});c.ai=c.ai||{};c.cross=c.cross||{state:'none'};return c}
+function gstate(em,g){const x=ledger(em).ai[g];if(!x||x.state==='none')return'none';if(x.state==='revoked')return'revoked';return x.v!==S.aiTextV?'renew':'granted'}
+function sendAI(text,groups){const em=me();if(!em)return{blocked:true};const inc=(groups||[]).filter(g=>gstate(em,g)==='granted');S.sentAI.push({by:em,text,groups:inc});S.quota--;return{sent:true,groups:inc}}
+function grantG(g){const em=me();if(!em)return;ledger(em).ai[g]={state:'granted',v:S.aiTextV,at:S.now};save()}
+function revokeG(g){const em=me();ledger(em).ai[g]={state:'revoked',at:S.now};save()}
+function grantC(){const em=me();ledger(em).cross={state:'granted',v:'cm-2026-12',at:S.now};save()}
+function revokeC(){const em=me();ledger(em).cross={state:'revoked',at:S.now};save()}
+function narrowPost(id){const em=me();const p=(S.posts[em]||[]).find(x=>x.id===id);if(p)p.scope=p.scope==='internet'?'members':'private';save();render()}
+function revokeGrant(id){const em=me();const g=(S.grants[em]||[]).find(x=>x.id===id);if(g)g.state='closed';save();render()}
+// ---- giao diện
+const $=id=>document.getElementById(id);
+function route(){const raw=location.hash||'#explore';const i=raw.indexOf('?');return{h:i<0?raw:raw.slice(0,i),q:new URLSearchParams(i<0?'':raw.slice(i+1))}}
+function nav(){const em=me();$('nav').innerHTML='<a href="#explore">Khám phá</a><a href="#community">Cộng đồng</a><a href="#experts">Chuyên gia</a><a href="#profile">Hồ sơ</a><a href="#ask">Hỏi AI</a>'+(em?'<a href="#privacy">Quyền riêng tư</a><a href="#compose">Ghi chú</a>':'')+'<a href="#inbox">Hộp thư giả</a>';
+ $('who').innerHTML=em?'<span id="whoami">'+esc(S.accounts[em]?S.accounts[em].name:em)+'</span> <button class="s" id="btnlogout" onclick="doLogout()">Đăng xuất</button>':'<span id="whoami">Khách</span> <a class="b s" id="btnlogin" href="#login" onclick="rememberPage()">Đăng nhập</a><a class="b" href="#register">Tạo tài khoản</a>';
+ $('clock').textContent=new Date(S.now).toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'})}
+function doLogout(){setSess(null);S.draft=null;S.intent=null;S.lastUser=null;S.msg='Bạn đã đăng xuất.';save();location.hash='#explore';render()}
+function nf(){return '<div class="card" id="nf"><h2>Không tìm thấy</h2><p>Trang này không có hoặc không còn.</p></div>'}
+function s28(){return '<div class="card" id="s28"><h2>Nội dung không khả dụng</h2><p>Bạn không xem được nội dung này lúc này.</p></div>'}
+function msgBox(){const m=S.msg;S.msg='';return m?'<div class="note" id="msg">'+esc(m)+'</div>':''}
+const V={};
+V.explore=()=>msgBox()+'<h2>Khám phá</h2>'+Object.values(S.articles).filter(a=>a.status==='published').map(a=>'<div class="card"><a href="#article/'+a.id+'">'+esc(a.t)+'</a></div>').join('');
+V.article=(code)=>{const a=pubArt(code);if(!a)return nf();const p=prepare(code,!!me());let btn='';
+ if(p.state==='open')btn='<a class="b" id="btn-discuss" href="#discuss/'+p.linkToken+'">Tham gia thảo luận</a>';else if(p.state==='login')btn='<a class="b" id="btn-discuss" href="#discuss/'+p.linkToken+'">Đăng nhập để tham gia thảo luận</a>';
+ return '<div class="card"><h2>'+esc(a.t)+'</h2><span class="tag">Kiến thức đã duyệt</span><p>Nội dung bài (giả lập).</p>'+btn+'<button class="s" id="btn-ai" onclick="askAI(\''+code+'\')">Hỏi AI về bài này</button></div>'}
+function askAI(code){if(!me()){startIntent('ai','#article/'+code);return}location.hash='#askai/'+code}
+V.askai=(code)=>{const em=me();if(!em)return V.continue();if(!pubArt(code))return nf();const st=gstate(em,'chart');return '<div class="card"><h2>Hỏi AI về: '+esc(pubArt(code).t)+'</h2><textarea id="q" rows="3"></textarea><label class="chk"><input type="checkbox" id="chart"> Đính kèm lá số của tôi</label>'+
+ (st!=='granted'?'<div class="note" id="aiask">Để AI đọc lá số, hãy cho phép nhóm "Lá số" ở mục đích "Dùng cho AI". <button id="aiyes" onclick="grantG(\'chart\');render()">Cho phép</button><button class="s" id="aino" onclick="document.getElementById(\'chart\').checked=false">Không cho phép, tiếp tục không dùng dữ liệu cá nhân</button></div>':'')+
+ '<button id="send" onclick="doSendAI()">Gửi</button><div id="aires"></div></div>'}
+function doSendAI(){const r=sendAI($('q').value,$('chart').checked?['chart']:[]);$('aires').textContent=r.blocked?'Cần đăng nhập':'Đã gửi'+(r.groups.includes('chart')?' kèm lá số':' không kèm lá số')}
+V.discuss=(tk)=>{const em=me();const r=resolve(tk,!!em);
+ if(r.state==='error')return '<div class="card" id="lookuperr"><h2>Không kiểm tra được lúc này, hãy thử lại</h2><button onclick="render()">Thử lại</button></div>';
+ if(r.state==='unavailable')return s28();if(r.state==='login'){S.intent={kind:'discuss',target:'#discuss/'+tk,at:S.now,owner:null};save();return loginForm('Đăng nhập để tham gia thảo luận',true)}location.replace('#thread/'+r.thread);return ''}
+function visibleReplies(t,em){return t.replies.filter(r=>r.scope==='internet'||(em&&['members','internet'].includes(r.scope)))}
+V.thread=(id)=>{const t=S.threads[id];const em=me();if(!t||t.status!=='ok')return s28();
+ if(t.scope==='members'&&!em){gate('direct','#thread/'+id);return loginForm('Đăng nhập để xem chủ đề này',true)}
+ if(t.scope!=='internet'&&t.scope!=='members')return s28();
+ const rs=visibleReplies(t,em);return '<div class="card"><h2>'+esc(t.title)+'</h2><span class="tag">'+(t.scope==='internet'?'Công khai trên Internet':'Thành viên CAT')+'</span><p id="count">'+rs.length+' phản hồi</p>'+
+ rs.map(r=>'<div class="card" data-r="'+r.id+'">'+esc(r.text)+'<br><button class="s" data-act="helpful" onclick="doHelpful(\''+id+'\',\''+r.id+'\')">Hữu ích</button><button class="s" data-act="note" onclick="saveNote(\''+id+'\',\''+r.id+'\')">Lưu thành ghi chú</button></div>').join('')+
+ '<button id="btn-reply" onclick="doReply(\''+id+'\')">Trả lời</button></div>'}
+function doReply(id){if(!me()){startIntent('reply','#thread/'+id);return}location.hash='#compose'}
+function doHelpful(id,rid){if(!me()){startIntent('helpful','#thread/'+id,{ref:rid});return}S.helpful.push({by:me(),thread:id,ref:rid})}
+function saveNote(id,rid){if(!me()){startIntent('note','#thread/'+id,{ref:rid});return}S.notes.push({by:me(),thread:id,ref:rid})}
+V.community=()=>{const em=me();return '<h2>Cộng đồng</h2>'+Object.values(S.threads).filter(t=>t.status==='ok'&&(t.scope==='internet'||(em&&t.scope==='members'))).map(t=>'<div class="card"><a href="#thread/'+t.id+'">'+esc(t.title)+'</a> <span class="tag">'+visibleReplies(t,em).length+' phản hồi</span></div>').join('')+
+ (em?'':'<div class="note" id="guestnote">Có thêm nội dung dành cho thành viên. Đăng nhập để xem.</div>')+'<a class="b" id="btn-newpost" href="#newpost">Đăng bài mới</a>'}
+V.newpost=()=>{if(gate('newpost','#newpost'))return loginForm('Đăng nhập để tiếp tục',true);return '<div class="card" id="newpost"><h2>Đăng bài mới</h2><textarea rows="3"></textarea><p>Mặc định phạm vi Thành viên CAT; không tự đăng.</p></div>'}
+V.profile=()=>{if(gate('profile','#profile'))return loginForm('Đăng nhập để tiếp tục',true);return '<div class="card" id="profile"><h2>Hồ sơ (giả lập)</h2></div>'}
+V.ask=()=>{if(gate('ask','#ask'))return loginForm('Đăng nhập để tiếp tục',true);return '<div class="card" id="askpage"><h2>Hỏi AI (giả lập)</h2></div>'}
+V.experts=()=>'<h2>Chuyên gia</h2>'+Object.values(S.experts).filter(e=>e.active).map(e=>'<div class="card"><a href="#expert/'+e.id+'">'+esc(e.name)+'</a></div>').join('')
+V.expert=(id,pk)=>{const e=S.experts[id];if(!e||!e.active)return nf();const pkgs=Object.values(e.pkgs).filter(p=>p.on);
+ return '<div class="card"><h2>'+esc(e.name)+'</h2><p>'+esc(e.bio)+'</p>'+pkgs.map(p=>'<div class="card" data-pk="'+p.id+'">'+esc(p.name)+' · '+esc(p.price)+' <button onclick="book(\''+id+'\',\''+p.id+'\')">Đặt lịch</button></div>').join('')+'</div>'}
+function book(id,pk){if(!me()){startIntent('book','#expert/'+id+'/'+pk);return}S.bookings.push({by:me(),id,pk})}
+V.continue=()=>{const i=S.intent;if(me()&&!(i&&i.expired)){afterLogin(me());return ''}return loginForm(i&&i.expired?'Phiên đã hết hạn':'Đăng nhập để tiếp tục',true)}
+function loginForm(title,withIntent,err,em){return '<div class="card" id="s27"><h2>'+esc(title)+'</h2>'+(withIntent?'<div class="note" id="noauto">Sau khi đăng nhập bạn sẽ quay lại đúng chỗ đang làm. <b>CAT sẽ không tự gửi, tự lưu hay đặt lịch thay bạn.</b></div>':'')+
+ (err?'<div class="err" id="lerr">'+esc(err)+'</div>':'')+'<label for="em">Email</label><input id="em" type="email" value="'+esc(em||'')+'"><label for="pw">Mật khẩu</label><input id="pw" type="password">'+
+ '<button id="dologin" onclick="submitLogin()">Đăng nhập</button><a class="b s" id="toreg" href="#register">Tạo tài khoản</a><a class="b s" href="#forgot">Quên mật khẩu</a></div>'}
+V.login=()=>{if(me()){goto('#explore');return ''}return loginForm('Đăng nhập',intentOk())}
+function paint(h){$('m').innerHTML=h}
+function submitLogin(){const em=$('em').value,pw=$('pw').value;const r=login(em,pw);save();
+ if(r.neterr)return paint(loginForm('Đăng nhập',intentOk(),'Chưa gửi được, hãy thử lại',em));
+ if(r.err)return paint(loginForm('Đăng nhập',intentOk(),r.err,em));afterLogin(em.toLowerCase())}
+function goto(h){if(location.hash===h)render();else location.hash=h}
+function afterLogin(em){const i=intentOk()?S.intent:null;S.intent=null;save();
+ if(i&&i.owner&&i.owner!==em){S.draft=null;S.msg='Bạn đã đăng nhập bằng tài khoản khác, nội dung đang soạn không được chuyển.';goto('#explore');return}
+ if(i&&i.kind==='draft'){goto('#compose');return}const t=i&&safeNext(i.target);goto(t||'#explore')}
+V.register=()=>regForm({},{})
+function regForm(f,e){const E=k=>e[k]?'<div class="err" data-err="'+k+'">'+esc(e[k])+'</div>':'';return '<div class="card" id="reg"><h2>Tạo tài khoản</h2>'+(intentOk()?'<div class="note">Bạn sẽ quay lại đúng chỗ đang làm sau khi đăng nhập. CAT sẽ không tự gửi gì.</div>':'')+(e.net?'<div class="err" id="neterr">'+esc(e.net)+'</div>':'')+
+ '<label for="r-em">Email</label><input id="r-em" type="email" value="'+esc(f.email||'')+'">'+E('email')+'<label for="r-name">Tên hiển thị</label><input id="r-name" type="text" value="'+esc(f.name||'')+'">'+E('name')+
+ '<label class="chk"><input type="checkbox" id="r-age"'+(f.age?' checked':'')+'> Tôi tự khai đủ 18 tuổi (CAT chưa xác minh tuổi)</label>'+E('age')+
+ '<label class="chk"><input type="checkbox" id="r-pol"'+(f.policy?' checked':'')+'> Tôi đồng ý Chính sách quyền riêng tư (bản 2026-12)</label>'+E('policy')+
+ '<p class="note">Bạn sẽ đặt mật khẩu ở bước xác nhận email.</p><button id="dreg" onclick="submitReg()">Tạo tài khoản</button><a class="b s" href="#login">Đã có tài khoản</a></div>'}
+function submitReg(){const f={email:$('r-em').value.trim(),name:$('r-name').value,age:$('r-age').checked,policy:$('r-pol').checked};const r=register(f);save();
+ if(r.neterr)return paint(regForm(f,{net:'Chưa gửi được, hãy thử lại'}));if(r.errors)return paint(regForm(f,r.errors));
+ paint('<div class="card" id="checkmail"><h2>Kiểm tra email</h2><p>Nếu email này dùng được, chúng tôi đã gửi hướng dẫn.</p><button class="s" id="resend" onclick="doResend(\''+esc(f.email.toLowerCase())+'\')">Gửi lại</button><div id="rmsg"></div><a class="b s" href="#inbox">Mở hộp thư giả</a></div>')}
+function doResend(em){const r=resend(em);save();$('rmsg').textContent=r==='ok'?'Nếu email dùng được, chúng tôi đã gửi hướng dẫn':r==='wait'?'Hãy chờ 60 giây rồi gửi lại':'Đã quá 5 lần trong 24 giờ, hãy thử lại sau'}
+V.confirm=(tk)=>tkOk(tk,'confirm')?'<div class="card" id="setpw"><h2>Đặt mật khẩu để hoàn tất</h2><label for="cn">Tên hiển thị</label><input id="cn" type="text" value="'+esc((S.accounts[S.tokens[tk].email]||{}).name||'')+'"><label for="cp">Mật khẩu (ít nhất 10 ký tự, khác email)</label><input id="cp" type="password"><label class="chk"><input type="checkbox" id="c-age"> Tôi tự khai đủ 18 tuổi</label><label class="chk"><input type="checkbox" id="c-pol"> Tôi đồng ý Chính sách quyền riêng tư (bản 2026-12)</label><button id="docp" onclick="doConfirm(\''+tk+'\')">Hoàn tất</button><div id="cpmsg" class="err"></div></div>':'<div class="card" id="badlink"><h2>Liên kết không dùng được</h2><p>Nhập email để nhận liên kết mới.</p><input id="em2" type="email"><button id="dobad" onclick="doResend($(\'em2\').value.toLowerCase())">Gửi liên kết mới</button><div id="rmsg"></div></div>'
+function doConfirm(tk){const r=confirmWith(tk,$('cp').value,$('c-age').checked,$('c-pol').checked,$('cn').value);save();if(r==='ok')paint('<div class="card" id="confirmed"><h2>Email đã được xác nhận</h2><p>Hãy đăng nhập để tiếp tục.</p><a class="b" id="goin" href="#login">Đăng nhập</a></div>');else if(r==='weak')$('cpmsg').textContent='Mật khẩu cần ít nhất 10 ký tự và khác email';else if(r==='consent')$('cpmsg').textContent='Cần tự khai đủ 18 tuổi và đồng ý chính sách để hoàn tất';else if(r==='name')$('cpmsg').textContent='Tên hiển thị từ 2 đến 40 ký tự';else paint(V.confirm(tk))}
+V.forgot=()=>'<div class="card" id="forgot"><h2>Quên mật khẩu</h2><div id="ferr" class="err"></div><label for="fe">Email</label><input id="fe" type="email"><button id="dof" onclick="doForgot()">Gửi liên kết</button><div id="fmsg"></div></div>'
+function doForgot(){const ok=doForgotFn($('fe').value);save();if(!ok){$('ferr').textContent='Chưa gửi được, hãy thử lại';return}$('fmsg').textContent='Nếu email có tài khoản, chúng tôi đã gửi liên kết'}
+V.reset=(tk)=>{if(!tkOk(tk,'reset'))return '<div class="card" id="badlink"><h2>Liên kết không dùng được</h2><a class="b" href="#forgot">Yêu cầu lại</a></div>';return '<div class="card" id="resetform"><h2>Đặt mật khẩu mới</h2><label for="np">Mật khẩu mới</label><input id="np" type="password"><button id="doreset" onclick="doReset(\''+tk+'\')">Đặt mật khẩu</button><div id="rsmsg" class="err"></div></div>'}
+function doReset(tk){const r=resetTk(tk,$('np').value);save();if(r==='ok'){S.msg='Đã đặt mật khẩu mới. Hãy đăng nhập lại.';location.hash='#login'}else if(r==='weak')$('rsmsg').textContent='Mật khẩu cần ít nhất 10 ký tự và khác email';else paint(V.reset(tk))}
+V.inbox=()=>'<h2>Hộp thư giả</h2>'+(S.mails.length?S.mails.map(m=>'<div class="card" data-mail="'+m.kind+'"><b>'+esc(m.to)+'</b> · '+esc(m.subject||m.kind)+(m.failed?' (gửi lỗi)':'')+(m.tk?' <a href="#'+(m.kind==='confirm'?'confirm':'reset')+'/'+m.tk+'">Mở liên kết</a>':'')+'</div>').join(''):'<p>Chưa có thư.</p>')
+V.compose=()=>{const em=me();if(!em){gate('compose','#compose');return loginForm('Đăng nhập để tiếp tục',true)}const d=S.draft&&S.draft.owner===em?S.draft.text:'';return '<div class="card" id="composer"><h2>Ghi chú riêng</h2><textarea id="note" rows="5">'+esc(d)+'</textarea><button id="savenote" onclick="saveDraft()">Lưu</button><div id="nmsg" class="err"></div></div>'}
+function saveDraft(){const t=$('note').value;const em=me();
+ if(!em){S.draft={owner:S.lastUser||null,text:t};S.intent={kind:'draft',target:'#compose',owner:S.lastUser||null,expired:true,at:S.now};save();location.hash='#continue';return}
+ S.notes.push({by:em,text:t});S.draft=null;$('nmsg').className='ok';$('nmsg').textContent='Đã lưu ghi chú'}
+V.privacy=()=>{const em=me();if(!em){gate('privacy','#privacy');return loginForm('Đăng nhập để tiếp tục',true)}const L=ledger(em);const lab={none:'Chưa cho phép',granted:'Đang cho phép',revoked:'Chưa cho phép (đã thu hồi)',renew:'Cần đồng ý lại'};
+ const rows=k=>['Dữ liệu nào|data','Ai nhận|who','Dùng để làm gì|why','Trong bao lâu|dur','Thu hồi thế nào|rev','Thu hồi thì sao|eff','Nếu từ chối|no'].map(x=>{const [a,b]=x.split('|');return '<tr><th>'+a+'</th><td>'+esc(EFF[k][b])+'</td></tr>'}).join('')+'<tr><th>Văn bản</th><td>'+(k==='ai'?S.aiTextV:'cm-2026-12')+'</td></tr>';
+ const cst=L.cross.state==='granted'?'granted':L.cross.state==='revoked'?'revoked':'none';
+ const grants=(S.grants[em]||[]).filter(g=>g.state==='active');const posts=(S.posts[em]||[]).filter(p=>p.scope!=='private');
+ const legacy=Object.values(S.threads).filter(t=>t.scope==='legacy_public');
+ return '<h2>Quyền riêng tư</h2><div class="note">Bạn đã đồng ý Chính sách bản '+esc(S.accounts[em].policy)+'. Việc này không cho phép dùng dữ liệu của bạn cho bất kỳ mục đích nào dưới đây.</div>'+
+ '<div class="card" data-p="ai"><h3>Dùng cho AI</h3><table>'+rows('ai')+'</table><table>'+GROUPS.map(([g,n])=>{const st=gstate(em,g);return '<tr data-g="'+g+'"><td>'+n+'</td><td><span class="tag" data-st="ai-'+g+'">'+lab[st]+'</span></td><td>'+(st==='granted'?'<button class="d" data-act="revoke-ai-'+g+'" onclick="revokeG(\''+g+'\');render()">Thu hồi</button>':'<button data-act="grant-ai-'+g+'" onclick="grantG(\''+g+'\');render()">'+(st==='renew'?'Đồng ý lại':'Cho phép')+'</button>')+'</td></tr>'}).join('')+'</table></div>'+
+ '<div class="card" data-p="cross"><h3>Đối chiếu giữa các lĩnh vực <span class="tag" data-st="cross">'+lab[cst]+'</span></h3><table>'+rows('cross')+'</table>'+(cst==='granted'?'<button class="d" data-act="revoke-cross" onclick="revokeC();render()">Thu hồi</button>':'<button data-act="grant-cross" onclick="grantC();render()">Cho phép</button>')+'</div>'+
+ '<div class="card" data-p="expert"><h3>Chia sẻ với chuyên gia (theo từng buổi)</h3><p>Bạn chọn phần chia sẻ khi đặt lịch, cho một buổi và một chuyên gia. Quyền đóng khi buổi được bàn giao hoặc khi bạn thu hồi; chưa bàn giao thì chỉ giao phần còn đủ căn cứ; có thể kết thúc không bàn giao.</p>'+(grants.length?grants.map(g=>'<div data-grant="'+g.id+'">'+esc(g.label)+' <button class="d" data-act="revoke-grant-'+g.id+'" onclick="revokeGrant(\''+g.id+'\')">Thu hồi</button></div>').join(''):'<p data-empty="expert">Chưa có buổi nào đang chia sẻ dữ liệu.</p>')+'</div>'+
+ '<div class="card" data-p="community"><h3>Công khai Cộng đồng (theo từng nội dung)</h3><p>Không có mặc định: mỗi bài hoặc phản hồi bạn chọn phạm vi riêng khi đăng. Đăng ở Thành viên CAT không cần cấp quyền trước. Thu hẹp: nội dung về phạm vi hẹp hơn, người không đủ quyền không xem được, phần người khác đã trích ngừng dùng; bản đã sao chép ngoài Internet không thu lại được.</p>'+
+ (posts.length?posts.map(p=>'<div data-post="'+p.id+'">'+esc(p.title)+' <span class="tag" data-scope="'+p.id+'">'+(p.scope==='internet'?'Công khai trên Internet':'Thành viên CAT')+'</span><button class="d" data-act="narrow-'+p.id+'" onclick="narrowPost(\''+p.id+'\')">Thu hẹp</button></div>').join(''):'<p data-empty="community">Chưa có nội dung nào đang công khai.</p>')+'</div>'+
+ '<div class="card" data-legacy="1"><h3>Dữ liệu cũ chưa rõ quyền</h3>'+(legacy.length?legacy.map(t=>'<p data-legacy-item="'+t.id+'">'+esc(t.title)+': <b>Chỉ mình tôi</b> (trường cũ <code>public</code> không phải công khai Internet; giữ nguyên cho tới khi bạn chọn lại)</p>').join(''):'<p>Không có.</p>')+'</div>'}
+function render(){purge();nav();const {h}=route();const [name,...a]=h.slice(1).split('/');const f=V[name]||V.explore;
+ if(sess()){S.lastUser=me();const s=getSess();s.last=S.now;setSess(s)}
+ else if(getSess()&&S.lastUser&&!S.intent&&['compose','privacy','askai'].includes(name)){S.intent={kind:'draft',target:'#'+name,owner:S.lastUser,expired:true,at:S.now}}
+ let out;try{out=f(...a)}catch(e){out='<div class="card err">Lỗi: '+esc(e.message)+'</div>'}
+ if(out!==undefined&&out!=='')paint(out);save()}
+window.addEventListener('hashchange',render);render();
+</script></body></html>

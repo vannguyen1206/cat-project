@@ -1,0 +1,98 @@
+[
+  {
+    "id": "H-01",
+    "ascDeg": 15,
+    "pointDeg": 5,
+    "wholeSign": 1,
+    "equalFromAsc": 12,
+    "status": "NOT RUN"
+  },
+  {
+    "id": "H-02",
+    "ascDeg": 15,
+    "pointDeg": 15,
+    "wholeSign": 1,
+    "equalFromAsc": 1,
+    "status": "NOT RUN"
+  },
+  {
+    "id": "H-03",
+    "ascDeg": 15,
+    "pointDeg": 29.99,
+    "wholeSign": 1,
+    "equalFromAsc": 1,
+    "status": "NOT RUN"
+  },
+  {
+    "id": "H-04",
+    "ascDeg": 15,
+    "pointDeg": 30,
+    "wholeSign": 2,
+    "equalFromAsc": 1,
+    "status": "NOT RUN"
+  },
+  {
+    "id": "H-05",
+    "ascDeg": 15,
+    "pointDeg": 44.99,
+    "wholeSign": 2,
+    "equalFromAsc": 1,
+    "status": "NOT RUN"
+  },
+  {
+    "id": "H-06",
+    "ascDeg": 15,
+    "pointDeg": 45,
+    "wholeSign": 2,
+    "equalFromAsc": 2,
+    "status": "NOT RUN"
+  },
+  {
+    "id": "H-07",
+    "ascDeg": 15,
+    "pointDeg": 359.99,
+    "wholeSign": 12,
+    "equalFromAsc": 12,
+    "status": "NOT RUN"
+  },
+  {
+    "id": "H-08",
+    "ascDeg": 355,
+    "pointDeg": 0,
+    "wholeSign": 2,
+    "equalFromAsc": 1,
+    "status": "NOT RUN"
+  },
+  {
+    "id": "H-09",
+    "ascDeg": 355,
+    "pointDeg": 25,
+    "wholeSign": 2,
+    "equalFromAsc": 2,
+    "status": "NOT RUN"
+  },
+  {
+    "id": "H-10",
+    "ascDeg": 355,
+    "pointDeg": 354.99,
+    "wholeSign": 1,
+    "equalFromAsc": 12,
+    "status": "NOT RUN"
+  },
+  {
+    "id": "H-11",
+    "ascDeg": 0,
+    "pointDeg": 0,
+    "wholeSign": 1,
+    "equalFromAsc": 1,
+    "status": "NOT RUN"
+  },
+  {
+    "id": "H-12",
+    "ascDeg": 0,
+    "pointDeg": 330,
+    "wholeSign": 12,
+    "equalFromAsc": 12,
+    "status": "NOT RUN"
+  }
+]

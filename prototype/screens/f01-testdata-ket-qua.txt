@@ -1,0 +1,37 @@
+PASS TESTDATA/F01-01 [phone]  khách thấy đúng 5 bài đã duyệt, không thấy nháp/thu hồi/ngừng
+PASS TESTDATA/F01-02 [phone]  tiêu đề, người duyệt, ngày, hai nguồn
+PASS TESTDATA/F01-03 [phone]  khách vào chủ đề 1 chỉ thấy R_PUBLIC_1 (không kiểm API/số đếm thật)
+PASS TESTDATA/F01-04 [phone]  khách + chủ đề Thành viên không đổi -> lời mời đăng nhập, không lộ, không tự gửi
+PASS TESTDATA/F01-04b [phone]  đăng nhập từ chính nút đó -> vào đúng chủ đề 2 (khách→thành viên, không cần phiếu), không tự gửi
+PASS TESTDATA/F01-05 [phone]  khách bấm nút cũ sau thu hẹp -> S-28, không mời đăng nhập
+PASS TESTDATA/F01-06 [phone]  thành viên bấm nút cũ sau thu hẹp -> S-28 dù có thể đọc sau tải lại
+PASS TESTDATA/F01-07 [phone]  bài đổi liên kết sau khi hiển thị -> S-28, không chuyển sang chủ đề thay thế
+PASS TESTDATA/F01-05+x [phone]  mã liên kết giả hoặc thiếu -> an toàn (S-28), không cấp quyền (ca bổ sung của Agent, không thuộc bộ dữ liệu)
+PASS TESTDATA/F01-05+y [phone]  mã liên kết rỗng -> an toàn (ca bổ sung của Agent)
+PASS TESTDATA/F01-05+z [phone]  người xem đổi khách→thành viên, chủ đề không đổi -> vào chủ đề theo quyền hiện hành (không cần phiếu; ca bổ sung của Agent, #17)
+PASS TESTDATA/F01-08 [phone]  không nút thảo luận ở kb-003, 004, 005
+PASS TESTDATA/F01-09 [phone]  bốn đường dẫn cùng một trang "Không tìm thấy" (chưa kiểm mã HTTP 404 thật)
+PASS TESTDATA/F01-10 [phone]  khách hỏi AI -> đăng nhập, không tự gửi (bản mẫu luôn hiện nút; chưa kiểm đích /article/kb-002 ở lớp thật)
+PASS TESTDATA/F01-11 [phone]  danh sách rỗng -> "Chưa có bài"
+PASS TESTDATA/F01-14 [phone]  xuất bản thiếu nguồn bị từ chối, không vào danh sách (bản mẫu publishArticle, không phải lệnh kb:import)
+PASS TESTDATA/F01-16 [phone]  đăng nhập xong mà chủ đề đã Chỉ mình tôi -> chặn, không lộ (thành viên khác)
+PASS TESTDATA/no-script-error [phone]  không lỗi script
+PASS TESTDATA/F01-01 [desk]  khách thấy đúng 5 bài đã duyệt, không thấy nháp/thu hồi/ngừng
+PASS TESTDATA/F01-02 [desk]  tiêu đề, người duyệt, ngày, hai nguồn
+PASS TESTDATA/F01-03 [desk]  khách vào chủ đề 1 chỉ thấy R_PUBLIC_1 (không kiểm API/số đếm thật)
+PASS TESTDATA/F01-04 [desk]  khách + chủ đề Thành viên không đổi -> lời mời đăng nhập, không lộ, không tự gửi
+PASS TESTDATA/F01-04b [desk]  đăng nhập từ chính nút đó -> vào đúng chủ đề 2 (khách→thành viên, không cần phiếu), không tự gửi
+PASS TESTDATA/F01-05 [desk]  khách bấm nút cũ sau thu hẹp -> S-28, không mời đăng nhập
+PASS TESTDATA/F01-06 [desk]  thành viên bấm nút cũ sau thu hẹp -> S-28 dù có thể đọc sau tải lại
+PASS TESTDATA/F01-07 [desk]  bài đổi liên kết sau khi hiển thị -> S-28, không chuyển sang chủ đề thay thế
+PASS TESTDATA/F01-05+x [desk]  mã liên kết giả hoặc thiếu -> an toàn (S-28), không cấp quyền (ca bổ sung của Agent, không thuộc bộ dữ liệu)
+PASS TESTDATA/F01-05+y [desk]  mã liên kết rỗng -> an toàn (ca bổ sung của Agent)
+PASS TESTDATA/F01-05+z [desk]  người xem đổi khách→thành viên, chủ đề không đổi -> vào chủ đề theo quyền hiện hành (không cần phiếu; ca bổ sung của Agent, #17)
+PASS TESTDATA/F01-08 [desk]  không nút thảo luận ở kb-003, 004, 005
+PASS TESTDATA/F01-09 [desk]  bốn đường dẫn cùng một trang "Không tìm thấy" (chưa kiểm mã HTTP 404 thật)
+PASS TESTDATA/F01-10 [desk]  khách hỏi AI -> đăng nhập, không tự gửi (bản mẫu luôn hiện nút; chưa kiểm đích /article/kb-002 ở lớp thật)
+PASS TESTDATA/F01-11 [desk]  danh sách rỗng -> "Chưa có bài"
+PASS TESTDATA/F01-14 [desk]  xuất bản thiếu nguồn bị từ chối, không vào danh sách (bản mẫu publishArticle, không phải lệnh kb:import)
+PASS TESTDATA/F01-16 [desk]  đăng nhập xong mà chủ đề đã Chỉ mình tôi -> chặn, không lộ (thành viên khác)
+PASS TESTDATA/no-script-error [desk]  không lỗi script
+TẤT CẢ ĐẠT

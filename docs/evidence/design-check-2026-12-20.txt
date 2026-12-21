@@ -1,0 +1,28 @@
+ĐẠT | REQ định nghĩa = REQ có dòng truy vết | 51 / 51
+ĐẠT | Mọi CON có trong design.md | 17 CON; thiếu: không
+ĐẠT | Mã màn hình dùng đều được định nghĩa | 45 màn hình; lạ: không
+THÔNG TIN | Màn hình chưa xuất hiện ở truy vết: S-20, S-31, S-32, S-40, S-42
+THÔNG TIN | Ca Phụ lục B định nghĩa: 32
+ĐẠT | Mã ca kiểm tra dùng ở truy vết đều có định nghĩa | chưa định nghĩa: không
+ĐẠT | Danh sách mô-đun design.md = thư mục src/modules | design: 13, mã: 13
+ĐẠT | Truy vết không dùng tên mô-đun cũ (consent, notes, journal độc lập)
+ĐẠT | Không còn câu cũ: "sổ xóa" làm nguồn khôi phục
+ĐẠT | Không còn câu cũ: cache 60 giây không kèm "không cache"
+ĐẠT | Không còn câu cũ: 404 hoặc 410 / 404/410
+ĐẠT | Không còn câu cũ: mã phát hiện F-07..F-29 (dễ lẫn mã tính năng)
+ĐẠT | Không còn câu cũ: tìm kiếm cộng đồng được liệt kê như chức năng
+ĐẠT | Không còn câu cũ: N+7 làm hạn bản sao cuối
+ĐẠT | Không còn câu cũ: 42/22 màn hình, 25 ca Phụ lục B
+ĐẠT | design.md có trạng thái Bản nháp (chưa duyệt) kèm "Quyết định giới hạn"
+ĐẠT | CH-01 không ghi Design đã duyệt
+ĐẠT | requirements.md không ghi PO đã đọc toàn văn 3.2
+ĐẠT | Bảng nhóm công trong delivery.md (đọc từ tài liệu) cộng đúng 111 | 13 nhóm, tổng 111
+ĐẠT | delivery.md nêu 128 ngày công
+ĐẠT | delivery.md nêu 160 sau dự phòng
+ĐẠT | delivery.md nêu 10,67 tuần
+ĐẠT | delivery.md nêu 125 và 10,42 (Swiss)
+ĐẠT | delivery.md nêu N+23
+ĐẠT | Phép tính công sức (hằng số công bố) đúng
+THÔNG TIN | R-01 còn ghi "Chưa đóng" hoặc "Đóng một phần": 16 lần (xem báo cáo, không tự tính verdict)
+
+TỔNG: tất cả kiểm tra ĐẠT

@@ -1,0 +1,13 @@
+PASS TESTDATA/H-01 asc=15 điểm=5 Whole 1/1 Equal 12/12
+PASS TESTDATA/H-02 asc=15 điểm=15 Whole 1/1 Equal 1/1
+PASS TESTDATA/H-03 asc=15 điểm=29.99 Whole 1/1 Equal 1/1
+PASS TESTDATA/H-04 asc=15 điểm=30 Whole 2/2 Equal 1/1
+PASS TESTDATA/H-05 asc=15 điểm=44.99 Whole 2/2 Equal 1/1
+PASS TESTDATA/H-06 asc=15 điểm=45 Whole 2/2 Equal 2/2
+PASS TESTDATA/H-07 asc=15 điểm=359.99 Whole 12/12 Equal 12/12
+PASS TESTDATA/H-08 asc=355 điểm=0 Whole 2/2 Equal 1/1
+PASS TESTDATA/H-09 asc=355 điểm=25 Whole 2/2 Equal 2/2
+PASS TESTDATA/H-10 asc=355 điểm=354.99 Whole 1/1 Equal 12/12
+PASS TESTDATA/H-11 asc=0 điểm=0 Whole 1/1 Equal 1/1
+PASS TESTDATA/H-12 asc=0 điểm=330 Whole 12/12 Equal 12/12
+TẤT CẢ ĐẠT

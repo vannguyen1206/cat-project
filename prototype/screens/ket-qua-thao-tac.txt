@@ -1,0 +1,48 @@
+PASS desktop: a4 -> t1 (Sao Kim)
+PASS desktop: guest sees internet reply r1
+PASS desktop: guest does not see members reply r2
+PASS desktop: a2 guest asked to log in for members thread
+PASS desktop: guest direct t2 -> login
+PASS desktop: guest t3 private unavailable
+PASS desktop: guest list only internet
+PASS desktop: login returns to t2, nothing auto-sent
+PASS desktop: member a2 -> t2 different content
+PASS desktop: member sees r1+r2
+PASS desktop: note saved with quote r1
+PASS desktop: follow preview contains quote
+PASS desktop: cancel sends nothing
+INFO desktop: after revoke, sentAI=[] hash=#follow
+PASS desktop: revoked quote not in AI message
+PASS desktop: revoke: nothing sent without user review (expected pause) | sent=0
+PASS desktop: book page B
+PASS desktop: bookings list has B 200.000 45
+PASS desktop: result Thần số học
+PASS desktop: back to chart discipline
+PASS desktop: mock AI label
+PASS desktop: no page errors
+PASS phone: a4 -> t1 (Sao Kim)
+PASS phone: guest sees internet reply r1
+PASS phone: guest does not see members reply r2
+PASS phone: a2 guest asked to log in for members thread
+PASS phone: guest direct t2 -> login
+PASS phone: guest t3 private unavailable
+PASS phone: guest list only internet
+PASS phone: login returns to t2, nothing auto-sent
+PASS phone: member a2 -> t2 different content
+PASS phone: member sees r1+r2
+PASS phone: note saved with quote r1
+PASS phone: follow preview contains quote
+PASS phone: cancel sends nothing
+INFO phone: after revoke, sentAI=[] hash=#follow
+PASS phone: revoked quote not in AI message
+PASS phone: revoke: nothing sent without user review (expected pause) | sent=0
+PASS phone: book page B
+PASS phone: bookings list has B 200.000 45
+PASS phone: result Thần số học
+PASS phone: back to chart discipline
+PASS phone: mock AI label
+PASS phone: no page errors
+PASS post dest opens post form with edited text | #post
+PASS book dest opens booking with attached note | #book/A
+INFO after revoke send: hash=#follow sentAI=[]
+INFO text: Hỏi tiếp từ ghi chú / Phần trích không còn dùng được (nguồn đổi quyền hoặc không còn). Phần trích đã được bỏ; hãy xem lại nội dung trước khi gửi. / 🔒 Chỉ mình tôi Gửi tới / AI / Câu hỏi Cộng đồng / Yêu cầu đặt lịch chuyên gia / Chọn phần gửi: /  Ghi chú của tôi /  Phần trích (không khả dụng) / Xem trước và sửa nội d

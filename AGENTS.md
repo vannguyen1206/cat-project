@@ -59,12 +59,12 @@ Templates are in `docs/_templates/`.
 Filled by step 4 (`/spec-skeleton`) and proven from a clean copy. Always use these; never invent other ways.
 | Name | Command | What it does |
 |---|---|---|
-| SETUP | `<not set yet>` | Install everything from a clean copy (dependencies, local config from `.env.example`) |
-| RUN | `<not set yet>` | Start the app locally, in the background. Open at: `<url>` |
-| TEST | `<not set yet>` | Run all automatic tests |
-| BUILD | `<if the stack has a build step>` | Production build; catches errors RUN and TEST miss |
-| CHECK | `<optional>` | Lint / format / type checks |
-| STOP | `<required if RUN keeps running>` | Stop what RUN started (a command, not a keyboard shortcut) |
+| SETUP | `npm run setup` (cần Node 22+, npm 10+, PostgreSQL 16 trong PATH hoặc đặt `PG_BIN`; hoặc `docker compose up -d db`) | Install everything from a clean copy (dependencies, local config from `.env.example`) |
+| RUN | `npm run run:bg` | Start the app locally, in the background. Open at: `http://127.0.0.1:3100` (kiểm tra `http://127.0.0.1:3100/api/health`) |
+| TEST | `npm test` (khởi động PostgreSQL cục bộ rồi chạy Vitest; trình duyệt: `npm run test:e2e`, đặt `CHROME_PATH` nếu không tải được Chromium) | Run all automatic tests |
+| BUILD | `npm run build` | Production build; catches errors RUN and TEST miss |
+| CHECK | `npm run check` (tsc) | Lint / format / type checks |
+| STOP | `npm run stop` | Stop what RUN started (a command, not a keyboard shortcut) |
 | DEPLOY | `<when hosting is set up>` | Put the current version where users reach it |
 
 - TEST must pass in a clean copy with only the fake values from `.env.example`: tests replace outside services
@@ -72,7 +72,7 @@ Filled by step 4 (`/spec-skeleton`) and proven from a clean copy. Always use the
   using RUN with the owner's real `.env` (copied in by hand, never committed).
 - SETUP installs everything TEST needs, test tools included (for example browsers for browser tests).
 
-**Proven:** `<date — SETUP, TEST, BUILD, RUN (URL responded), STOP: PASS/FAIL with short results; written by /spec-skeleton, updated whenever a command changes>`
+**Proven:** 2026-12-20, container Linux (Node 22.23, npm 10, PostgreSQL 16, Chrome hệ thống `CHROME_PATH=/usr/bin/google-chrome` có sẵn trong môi trường), từ bản sao sạch (không node_modules/.next/.local/.env), `.env.example` giả. Chạy đúng lệnh chuẩn `npm run setup` nguyên khối: PASS (exit 0; với CHROME_PATH hợp lệ thì bỏ qua tải Chromium). Cũng đã chạy `node scripts/setup-browser.mjs` khi bỏ CHROME_PATH: **FAIL có báo lỗi rõ** (mạng container chặn cdn.playwright.dev, HTTP 403), nên đường tự tải Chromium **chưa được chứng minh**. TEST: PASS 4 tệp/9 kiểm thử. E2E: PASS 1/1 (CHROME_PATH). CHECK (tsc): PASS. CHECK DOCS (`npm run check:docs`): PASS. BUILD: PASS. RUN: PASS, `/api/health` trả `{ok:true,config,db,sink}`, trang chủ có tiêu đề. STOP: PASS (cổng 3100 đóng). Bằng chứng: `docs/evidence/clean-run-2026-12-20.txt`. **Chưa chứng minh trên Windows của PO.** Không commit, không cài toàn hệ thống, không tạo tài khoản.
 
 ## Git
 - Commit locally after each finished document (approved, decided or recorded) and each Done task, with a short message

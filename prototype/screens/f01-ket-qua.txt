@@ -1,0 +1,56 @@
+PASS phone: #1 chỉ bài đã duyệt đủ dữ liệu (không có bản nháp a6) | 5 bài
+PASS phone: #1 thứ tự: ngày giảm dần, trùng ngày theo tiêu đề
+PASS phone: #1 mỗi bài có ngày cập nhật và người duyệt
+PASS phone: #1 bản nháp sửa sau không làm bài đang công bố biến mất
+PASS phone: #2 bài Mặt Trăng -> chủ đề Mặt Trăng ở Song Ngư
+PASS phone: #2 bài khác -> chủ đề khác (Sao Kim)
+PASS phone: #4 bài không liên kết: không có nút thảo luận
+PASS phone: #4 chủ đề riêng: không có nút, không lộ tiêu đề
+PASS phone: #4 chủ đề bị ẩn: không có nút
+PASS phone: #4 chủ đề đã xóa/mất liên kết: không có nút
+PASS phone: #12 không có ô bình luận ở bài Khám phá
+PASS phone: #3 truy cập mới bài nối chủ đề Thành viên: lời mời đăng nhập
+PASS phone: #3 khách bấm: màn đăng nhập, chưa lộ nội dung
+PASS phone: #3 sau đăng nhập: đúng chủ đề Số chủ đạo 7, không tự gửi gì
+PASS phone: #5(a) sau khi chủ đề thu hẹp, nút cũ cho khách: Nội dung không khả dụng, KHÔNG có lời mời đăng nhập, không lộ tiêu đề hay phản hồi
+PASS phone: #6 404 chung cho "zzz"
+PASS phone: #6 404 chung cho "a6"
+PASS phone: #6 hai trang "không tồn tại" và "bản nháp" giống hệt nhau (không phân biệt được)
+PASS phone: #6 bài thu hồi: 404 "Không tìm thấy" (không dùng S-28)
+PASS phone: #8 danh sách rỗng: "Chưa có bài", không nút chết
+PASS phone: #10 lỗi tải: báo lỗi và nút Thử lại
+PASS phone: #10 thử lại thành công hiện danh sách
+PASS phone: #11 trang bài có tiêu đề, bộ môn, nhãn duyệt, ít nhất một nguồn, ngày, người duyệt
+PASS phone: #11 nhiều nguồn hiện đủ
+PASS phone: #11 nguồn đã thay đổi: có cảnh báo
+PASS phone: #11 không tự xuất bản bản thiếu nguồn/người duyệt
+PASS phone: thành viên cũng thấy nguồn và nút thảo luận
+PASS phone: không lỗi script
+PASS desk: #1 chỉ bài đã duyệt đủ dữ liệu (không có bản nháp a6) | 5 bài
+PASS desk: #1 thứ tự: ngày giảm dần, trùng ngày theo tiêu đề
+PASS desk: #1 mỗi bài có ngày cập nhật và người duyệt
+PASS desk: #1 bản nháp sửa sau không làm bài đang công bố biến mất
+PASS desk: #2 bài Mặt Trăng -> chủ đề Mặt Trăng ở Song Ngư
+PASS desk: #2 bài khác -> chủ đề khác (Sao Kim)
+PASS desk: #4 bài không liên kết: không có nút thảo luận
+PASS desk: #4 chủ đề riêng: không có nút, không lộ tiêu đề
+PASS desk: #4 chủ đề bị ẩn: không có nút
+PASS desk: #4 chủ đề đã xóa/mất liên kết: không có nút
+PASS desk: #12 không có ô bình luận ở bài Khám phá
+PASS desk: #3 truy cập mới bài nối chủ đề Thành viên: lời mời đăng nhập
+PASS desk: #3 khách bấm: màn đăng nhập, chưa lộ nội dung
+PASS desk: #3 sau đăng nhập: đúng chủ đề Số chủ đạo 7, không tự gửi gì
+PASS desk: #5(a) sau khi chủ đề thu hẹp, nút cũ cho khách: Nội dung không khả dụng, KHÔNG có lời mời đăng nhập, không lộ tiêu đề hay phản hồi
+PASS desk: #6 404 chung cho "zzz"
+PASS desk: #6 404 chung cho "a6"
+PASS desk: #6 hai trang "không tồn tại" và "bản nháp" giống hệt nhau (không phân biệt được)
+PASS desk: #6 bài thu hồi: 404 "Không tìm thấy" (không dùng S-28)
+PASS desk: #8 danh sách rỗng: "Chưa có bài", không nút chết
+PASS desk: #10 lỗi tải: báo lỗi và nút Thử lại
+PASS desk: #10 thử lại thành công hiện danh sách
+PASS desk: #11 trang bài có tiêu đề, bộ môn, nhãn duyệt, ít nhất một nguồn, ngày, người duyệt
+PASS desk: #11 nhiều nguồn hiện đủ
+PASS desk: #11 nguồn đã thay đổi: có cảnh báo
+PASS desk: #11 không tự xuất bản bản thiếu nguồn/người duyệt
+PASS desk: thành viên cũng thấy nguồn và nút thảo luận
+PASS desk: không lỗi script

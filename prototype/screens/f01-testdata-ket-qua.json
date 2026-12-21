@@ -1,0 +1,182 @@
+[
+ {
+  "id": "F01-01 [phone] ",
+  "ok": true,
+  "note": "khách thấy đúng 5 bài đã duyệt, không thấy nháp/thu hồi/ngừng"
+ },
+ {
+  "id": "F01-02 [phone] ",
+  "ok": true,
+  "note": "tiêu đề, người duyệt, ngày, hai nguồn"
+ },
+ {
+  "id": "F01-03 [phone] ",
+  "ok": true,
+  "note": "khách vào chủ đề 1 chỉ thấy R_PUBLIC_1 (không kiểm API/số đếm thật)"
+ },
+ {
+  "id": "F01-04 [phone] ",
+  "ok": true,
+  "note": "khách + chủ đề Thành viên không đổi -> lời mời đăng nhập, không lộ, không tự gửi"
+ },
+ {
+  "id": "F01-04b [phone] ",
+  "ok": true,
+  "note": "đăng nhập từ chính nút đó -> vào đúng chủ đề 2 (khách→thành viên, không cần phiếu), không tự gửi"
+ },
+ {
+  "id": "F01-05 [phone] ",
+  "ok": true,
+  "note": "khách bấm nút cũ sau thu hẹp -> S-28, không mời đăng nhập"
+ },
+ {
+  "id": "F01-06 [phone] ",
+  "ok": true,
+  "note": "thành viên bấm nút cũ sau thu hẹp -> S-28 dù có thể đọc sau tải lại"
+ },
+ {
+  "id": "F01-07 [phone] ",
+  "ok": true,
+  "note": "bài đổi liên kết sau khi hiển thị -> S-28, không chuyển sang chủ đề thay thế"
+ },
+ {
+  "id": "F01-05+x [phone] ",
+  "ok": true,
+  "note": "mã liên kết giả hoặc thiếu -> an toàn (S-28), không cấp quyền (ca bổ sung của Agent, không thuộc bộ dữ liệu)"
+ },
+ {
+  "id": "F01-05+y [phone] ",
+  "ok": true,
+  "note": "mã liên kết rỗng -> an toàn (ca bổ sung của Agent)"
+ },
+ {
+  "id": "F01-05+z [phone] ",
+  "ok": true,
+  "note": "người xem đổi khách→thành viên, chủ đề không đổi -> vào chủ đề theo quyền hiện hành (không cần phiếu; ca bổ sung của Agent, #17)"
+ },
+ {
+  "id": "F01-08 [phone] ",
+  "ok": true,
+  "note": "không nút thảo luận ở kb-003, 004, 005"
+ },
+ {
+  "id": "F01-09 [phone] ",
+  "ok": true,
+  "note": "bốn đường dẫn cùng một trang \"Không tìm thấy\" (chưa kiểm mã HTTP 404 thật)"
+ },
+ {
+  "id": "F01-10 [phone] ",
+  "ok": true,
+  "note": "khách hỏi AI -> đăng nhập, không tự gửi (bản mẫu luôn hiện nút; chưa kiểm đích /article/kb-002 ở lớp thật)"
+ },
+ {
+  "id": "F01-11 [phone] ",
+  "ok": true,
+  "note": "danh sách rỗng -> \"Chưa có bài\""
+ },
+ {
+  "id": "F01-14 [phone] ",
+  "ok": true,
+  "note": "xuất bản thiếu nguồn bị từ chối, không vào danh sách (bản mẫu publishArticle, không phải lệnh kb:import)"
+ },
+ {
+  "id": "F01-16 [phone] ",
+  "ok": true,
+  "note": "đăng nhập xong mà chủ đề đã Chỉ mình tôi -> chặn, không lộ (thành viên khác)"
+ },
+ {
+  "id": "no-script-error [phone] ",
+  "ok": true,
+  "note": "không lỗi script"
+ },
+ {
+  "id": "F01-01 [desk] ",
+  "ok": true,
+  "note": "khách thấy đúng 5 bài đã duyệt, không thấy nháp/thu hồi/ngừng"
+ },
+ {
+  "id": "F01-02 [desk] ",
+  "ok": true,
+  "note": "tiêu đề, người duyệt, ngày, hai nguồn"
+ },
+ {
+  "id": "F01-03 [desk] ",
+  "ok": true,
+  "note": "khách vào chủ đề 1 chỉ thấy R_PUBLIC_1 (không kiểm API/số đếm thật)"
+ },
+ {
+  "id": "F01-04 [desk] ",
+  "ok": true,
+  "note": "khách + chủ đề Thành viên không đổi -> lời mời đăng nhập, không lộ, không tự gửi"
+ },
+ {
+  "id": "F01-04b [desk] ",
+  "ok": true,
+  "note": "đăng nhập từ chính nút đó -> vào đúng chủ đề 2 (khách→thành viên, không cần phiếu), không tự gửi"
+ },
+ {
+  "id": "F01-05 [desk] ",
+  "ok": true,
+  "note": "khách bấm nút cũ sau thu hẹp -> S-28, không mời đăng nhập"
+ },
+ {
+  "id": "F01-06 [desk] ",
+  "ok": true,
+  "note": "thành viên bấm nút cũ sau thu hẹp -> S-28 dù có thể đọc sau tải lại"
+ },
+ {
+  "id": "F01-07 [desk] ",
+  "ok": true,
+  "note": "bài đổi liên kết sau khi hiển thị -> S-28, không chuyển sang chủ đề thay thế"
+ },
+ {
+  "id": "F01-05+x [desk] ",
+  "ok": true,
+  "note": "mã liên kết giả hoặc thiếu -> an toàn (S-28), không cấp quyền (ca bổ sung của Agent, không thuộc bộ dữ liệu)"
+ },
+ {
+  "id": "F01-05+y [desk] ",
+  "ok": true,
+  "note": "mã liên kết rỗng -> an toàn (ca bổ sung của Agent)"
+ },
+ {
+  "id": "F01-05+z [desk] ",
+  "ok": true,
+  "note": "người xem đổi khách→thành viên, chủ đề không đổi -> vào chủ đề theo quyền hiện hành (không cần phiếu; ca bổ sung của Agent, #17)"
+ },
+ {
+  "id": "F01-08 [desk] ",
+  "ok": true,
+  "note": "không nút thảo luận ở kb-003, 004, 005"
+ },
+ {
+  "id": "F01-09 [desk] ",
+  "ok": true,
+  "note": "bốn đường dẫn cùng một trang \"Không tìm thấy\" (chưa kiểm mã HTTP 404 thật)"
+ },
+ {
+  "id": "F01-10 [desk] ",
+  "ok": true,
+  "note": "khách hỏi AI -> đăng nhập, không tự gửi (bản mẫu luôn hiện nút; chưa kiểm đích /article/kb-002 ở lớp thật)"
+ },
+ {
+  "id": "F01-11 [desk] ",
+  "ok": true,
+  "note": "danh sách rỗng -> \"Chưa có bài\""
+ },
+ {
+  "id": "F01-14 [desk] ",
+  "ok": true,
+  "note": "xuất bản thiếu nguồn bị từ chối, không vào danh sách (bản mẫu publishArticle, không phải lệnh kb:import)"
+ },
+ {
+  "id": "F01-16 [desk] ",
+  "ok": true,
+  "note": "đăng nhập xong mà chủ đề đã Chỉ mình tôi -> chặn, không lộ (thành viên khác)"
+ },
+ {
+  "id": "no-script-error [desk] ",
+  "ok": true,
+  "note": "không lỗi script"
+ }
+]

@@ -1,0 +1,13 @@
+Thử âm bản mẫu F-02 (2026-12-20): cố ý phá bản mẫu bằng 10 lỗi, chạy lại cùng bộ ca kiểm. Ca đỏ chứng tỏ ca kiểm có thể phát hiện lỗi đó.
+Đây là kiểm chứng bản mẫu, không phải phần mềm thật.
+
+Lỗi 1: bỏ kiểm định dạng đích (bản mẫu vốn đã bỏ qua `next`; lỗi này chỉ chứng minh ca kiểm định dạng mã) -> ca đỏ: F02-16c
+Lỗi 2: bỏ kiểm phạm vi chủ đề đổi giữa chừng (F-01 #5) -> ca đỏ: F02-17c, F02-17d
+Lỗi 3: tự gửi AI/tự lưu ghi chú sau đăng nhập -> ca đỏ: F02-15-ai, F02-15-note, F02-20c
+Lỗi 4: bỏ kiểm đổi tài khoản (đích riêng) -> ca đỏ: F02-20a
+Lỗi 5: gửi cả nhóm dữ liệu đã thu hồi -> ca đỏ: F02-24a, F02-24b
+Lỗi 6: báo "email đã có tài khoản" ở màn hình -> ca đỏ: F02-33a, F02-4a, F02-4b
+Lỗi 7: thông báo khác cho tài khoản khóa -> ca đỏ: F02-8a
+Lỗi 8: không vô hiệu liên kết cũ khi có liên kết mới -> ca đỏ: F02-11e, F02-4c
+Lỗi 9: không giữ đích giữa các thẻ -> ca đỏ: F02-21a
+Lỗi 10: bỏ giới hạn 5 lần sai -> ca đỏ: F02-9a

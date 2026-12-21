@@ -1,0 +1,201 @@
+{
+  "synthetic": true,
+  "sources": [
+    {
+      "id": "s1",
+      "name": "Tài liệu giả lập 1",
+      "locator": "trang 1",
+      "version": "v1"
+    },
+    {
+      "id": "s2",
+      "name": "Tài liệu giả lập 2",
+      "locator": "trang 2",
+      "version": "v1"
+    }
+  ],
+  "threads": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "scope": "internet",
+      "status": "published",
+      "title": "Quan sát cảm xúc khi đọc về Mặt Trăng",
+      "replies": [
+        {
+          "scope": "members",
+          "text": "R_MEMBER_ONLY_1"
+        },
+        {
+          "scope": "internet",
+          "text": "R_PUBLIC_1"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "scope": "members",
+      "status": "published",
+      "title": "T_MEMBER_ONLY_2",
+      "replies": [
+        {
+          "scope": "members",
+          "text": "R_MEMBER_ONLY_2"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "scope": "private",
+      "status": "published",
+      "title": "T_PRIVATE_3",
+      "replies": [
+        {
+          "scope": "members",
+          "text": "R_MEMBER_ONLY_3"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "scope": "internet",
+      "status": "hidden",
+      "title": "T_HIDDEN_4",
+      "replies": [
+        {
+          "scope": "members",
+          "text": "R_MEMBER_ONLY_4"
+        }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "code": "kb-001",
+      "version": 1,
+      "title": "Mặt Trăng và cảm xúc",
+      "discipline": "Chiêm tinh học",
+      "body": "Nội dung thử Mặt Trăng và cảm xúc",
+      "status": "approved",
+      "updated": "2026-12-18",
+      "reviewer": "Người duyệt giả lập",
+      "sources": [
+        "s1",
+        "s2"
+      ],
+      "thread": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "code": "kb-002",
+      "version": 1,
+      "title": "Số chủ đạo là gì?",
+      "discipline": "Thần số học",
+      "body": "Nội dung thử Số chủ đạo là gì?",
+      "status": "approved",
+      "updated": "2026-12-17",
+      "reviewer": "Người duyệt giả lập",
+      "sources": [
+        "s1"
+      ],
+      "thread": "00000000-0000-4000-8000-000000000002"
+    },
+    {
+      "code": "kb-003",
+      "version": 1,
+      "title": "Cung Mọc",
+      "discipline": "Chiêm tinh học",
+      "body": "Nội dung thử Cung Mọc",
+      "status": "approved",
+      "updated": "2026-12-16",
+      "reviewer": "Người duyệt giả lập",
+      "sources": [
+        "s1"
+      ],
+      "thread": "00000000-0000-4000-8000-000000000003"
+    },
+    {
+      "code": "kb-004",
+      "version": 1,
+      "title": "Hệ nhà",
+      "discipline": "Chiêm tinh học",
+      "body": "Nội dung thử Hệ nhà",
+      "status": "approved",
+      "updated": "2026-12-15",
+      "reviewer": "Người duyệt giả lập",
+      "sources": [
+        "s1"
+      ],
+      "thread": "00000000-0000-4000-8000-000000000004"
+    },
+    {
+      "code": "kb-005",
+      "version": 1,
+      "title": "Một câu hỏi tự quan sát",
+      "discipline": "Chiêm tinh học",
+      "body": "Nội dung thử Một câu hỏi tự quan sát",
+      "status": "approved",
+      "updated": "2026-12-14",
+      "reviewer": "Người duyệt giả lập",
+      "sources": [
+        "s1"
+      ],
+      "thread": null
+    },
+    {
+      "code": "kb-006",
+      "version": 1,
+      "title": "DRAFT_ONLY",
+      "discipline": "Chiêm tinh học",
+      "body": "Nội dung thử DRAFT_ONLY",
+      "status": "draft",
+      "updated": "2026-12-13",
+      "reviewer": null,
+      "sources": [
+        "s1"
+      ],
+      "thread": null
+    },
+    {
+      "code": "kb-007",
+      "version": 1,
+      "title": "REVOKED_ONLY",
+      "discipline": "Chiêm tinh học",
+      "body": "Nội dung thử REVOKED_ONLY",
+      "status": "revoked",
+      "updated": "2026-12-12",
+      "reviewer": "Người duyệt giả lập",
+      "sources": [
+        "s1"
+      ],
+      "thread": null
+    },
+    {
+      "code": "kb-008",
+      "version": 1,
+      "title": "INACTIVE_ONLY",
+      "discipline": "Chiêm tinh học",
+      "body": "Nội dung thử INACTIVE_ONLY",
+      "status": "inactive",
+      "updated": "2026-12-11",
+      "reviewer": "Người duyệt giả lập",
+      "sources": [
+        "s1"
+      ],
+      "thread": null
+    },
+    {
+      "code": "kb-001",
+      "version": 2,
+      "title": "DRAFT_V2_ONLY",
+      "discipline": "Chiêm tinh học",
+      "body": "DRAFT_BODY_V2",
+      "status": "draft",
+      "updated": "2026-12-20",
+      "reviewer": null,
+      "sources": [
+        "s1",
+        "s2"
+      ],
+      "thread": "00000000-0000-4000-8000-000000000001"
+    }
+  ]
+}

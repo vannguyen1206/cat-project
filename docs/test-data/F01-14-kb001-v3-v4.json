@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "ghi_chu": "Dữ liệu giả riêng cho F-01 #14 (tra cứu theo mã và phiên bản). KHÔNG sửa kb-001 version 1 (đã duyệt) và version 2 (nháp) trong CAT_Test_Data_01. Chưa nạp vào đâu; dùng khi có kiểm thử F-01 #14.",
+  "articles": [
+    {"code": "kb-001", "version": 3, "title": "Mặt Trăng và cảm xúc (bản nháp sửa 3)", "discipline": "Chiêm tinh học", "body": "Nội dung thử bản 3", "status": "draft", "updated": "2026-12-21", "reviewer": null, "sources": ["s1", "s2"], "thread": "00000000-0000-4000-8000-000000000001"},
+    {"code": "kb-001", "version": 4, "title": "Mặt Trăng và cảm xúc (bản 4, đã duyệt, thay v1)", "discipline": "Chiêm tinh học", "body": "Nội dung thử bản 4", "status": "approved", "updated": "2026-12-21", "reviewer": "Người duyệt giả lập", "sources": ["s1", "s2"], "thread": "00000000-0000-4000-8000-000000000001"}
+  ],
+  "ca": [
+    {"id": "F01-14-a", "thao_tac": "mở kb-001 sau khi v4 công bố", "mong_doi": "thấy bản 4; v1 thành 'đã thay'; v2 và v3 nháp không lộ"},
+    {"id": "F01-14-b", "thao_tac": "mở kb-001 version 1 trực tiếp sau khi v4 công bố", "mong_doi": "404 chung (chỉ bản công bố hiện hành xem được) [đề xuất, theo F-01 #14]"},
+    {"id": "F01-14-c", "thao_tac": "mở kb-001 version 2 hoặc 3 (nháp)", "mong_doi": "404 chung"}
+  ]
+}
