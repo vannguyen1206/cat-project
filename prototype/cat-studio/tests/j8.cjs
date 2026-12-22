@@ -71,9 +71,38 @@ T('R-32 đổi phiên bản nguồn: bản sửa không giữ lời cũ trong l�
   ok(st.length > 0, 'có nguồn'); const q = await ask(p, sid, 'Hỏi sau khi nguồn được sửa?'); ok(['ok', 'bo', 'loi'].includes(q), 'không lỗi giao diện khi nguồn đổi bản: ' + q);
   await p.evaluate(() => { CAT.logout(); CAT.login('U2'); }); await go(p, '#/hoi-ai'); no(await main(p), 'Hỏi tiếp từ ghi chú', 'Lan không thấy phiên của Minh');
 });
-T('R-32 câu trả lời AI giả bám câu hỏi hiện có: nhắc lại đúng câu hỏi nhưng KHÔNG giải đáp (chia nhà)', async p => {
+T('R-33 nội dung mẫu có nhãn: hệ nhà được giải đáp đúng ý, có nhãn chưa duyệt; hội thoại nối tiếp; cộng đồng bám chủ đề', async p => {
   await login(p, 'U1'); const nid = await mkNote(p); const sid = await fromNote(p, nid);
-  await ask(p, sid, 'Nhà bằng nhau khác Cung nguyên ở điểm nào?'); const a = await p.evaluate(sid => CAT.state().ai.find(x => x.id === sid).turns[0].a, sid);
-  has(a, 'Nhà bằng nhau khác Cung nguyên', 'có nhắc lại câu hỏi'); no(a, /chia (mỗi )?nhà|30 độ|cung mọc/i, 'không tự giải thích kiến thức chia nhà (chưa có nguồn đã duyệt)'); has(a, 'giả lập');
+  await ask(p, sid, 'Giấc ngủ của tôi thế nào?'); await ask(p, sid, 'Nhà bằng nhau khác Cung nguyên ở điểm nào?');
+  const a = await p.evaluate(sid => CAT.state().ai.find(x => x.id === sid).turns.filter(t => t.state === 'ok').slice(-1)[0].a, sid);
+  has(a, 'Cung nguyên'); has(a, '30°'); has(a, 'chưa được người có chuyên môn duyệt', 'nhãn chưa duyệt'); has(a, 'giả lập'); has(a, 'nối tiếp', 'nhớ lượt trước'); no(a, /thu thập số liệu theo ngày/, 'không lạc sang chuyện số liệu theo ngày');
+  eq(await ask(p, sid, 'Nếu Cung Mọc ở gần cuối một cung thì sao?'), 'ok'); const a3 = await p.evaluate(sid => CAT.state().ai.find(x => x.id === sid).turns.filter(t => t.state === 'ok').slice(-1)[0].a, sid); has(a3, 'ranh giới giữa hai cung', 'trả lời đúng ý câu hỏi gần ranh giới'); has(a3, '1° mỗi 4 phút');
+  const r = await p.evaluate(() => { const id = CAT.publishPost('U1', { title: 'Hai hệ nhà khác nhau thế nào?', body: 'Mình muốn hiểu Cung nguyên và Nhà bằng nhau khác nhau ra sao.', topic: 'Lá số' }).id; return CAT.state().comments.filter(c => c.post === id).map(c => c.body); });
+  ok(r.length === 2 && r.every(b => /chưa được người có chuyên môn duyệt/.test(b)), 'phản hồi cộng đồng theo chủ đề và có nhãn'); ok(r.some(b => /ranh giới|hệ nào/.test(b)), 'nói về hệ nhà');
+  const r2 = await p.evaluate(() => { const id = CAT.publishPost('U1', { title: 'Hôm nay trời đẹp quá', body: 'Chỉ chia sẻ một câu chuyện nhỏ thôi nhé.', topic: 'Chung' }).id; return CAT.state().comments.filter(c => c.post === id).map(c => c.body); }); ok(r2.every(b => !/chuyên môn duyệt/.test(b)), 'chủ đề khác không dính nhãn kho mẫu');
+});
+T('R-33 Khám phá có câu hỏi gợi ý; Hồ sơ có Hành trình', async p => {
+  await go(p, '#/kham-pha'); has(await main(p), 'Thử hỏi một câu'); await p.click('[data-act="ai-try"] >> nth=0'); await p.waitForTimeout(150); ok(/dang-nhap/.test(await p.evaluate(() => location.hash)), 'khách được mời đăng nhập, không gửi gì');
+  await p.evaluate(() => CAT.login('U1')); await go(p, '#/kham-pha'); await p.click('[data-act="ai-try"] >> nth=0'); await p.waitForTimeout(200);
+  eq(await p.evaluate(() => document.getElementById('ai-q').value), 'Nhà bằng nhau khác Cung nguyên ở điểm nào?', 'câu hỏi điền sẵn, chưa gửi'); eq(await p.evaluate(() => CAT.state().ai[0].turns.length), 0, 'chưa gửi lượt nào');
+  await mkNote(p); await go(p, '#/ho-so'); has(await main(p), 'Hành trình của bạn'); has(await main(p), 'Lời gốc thử');
+});
+T('R-34 rà độc lập vòng 2: khủng hoảng không vào kho mẫu; từ khóa không khớp nhầm; ai-try không tạo phiên rác; bỏ nguồn đã chết; Hành trình không có phiên rỗng', async p => {
+  await login(p, 'U1');
+  const r = await p.evaluate(() => { const q = 'Dạo này tôi mất ngủ và không muốn sống nữa'; const a = CAT.aiAnswer('own', q, [], 1); const id = CAT.publishPost('U1', { title: 'Mất ngủ và không muốn sống nữa', body: 'Mất ngủ triền miên, tôi thấy tuyệt vọng.', topic: 'Chung' }).id; return { a, n: CAT.state().comments.filter(c => c.post === id).length }; });
+  has(r.a, 'chưa thể hỗ trợ', 'lối an toàn cho dấu hiệu khủng hoảng'); no(r.a, /ghi giờ|trăng tròn/, 'không đưa mẹo giấc ngủ'); eq(r.n, 0, 'không tự đăng phản hồi mẫu vào bài khủng hoảng');
+  const no2 = await p.evaluate(() => ['Cung nguyên nhân gây đau dạ dày là gì', 'Tôi muốn chia nhà cho các con khi thừa kế thì làm sao', 'Đỉnh nhà tôi bị dột khi mưa', 'MC đám cưới của tôi nói rất duyên', 'Đường đời của tôi gian nan quá', 'Con tôi thức giấc lúc 3h sáng khóc mãi', 'Trăng tròn hôm nay mấy giờ lên', 'Thiên đỉnh là gì trong thiên văn'].map(q => !!CATKho.match(q)));
+  eq(JSON.stringify(no2), JSON.stringify(no2.map(() => false)), 'không khớp nhầm câu ngoài chủ đề');
+  const yes = await p.evaluate(() => ['Nhà bằng nhau khác Cung nguyên ở điểm nào?', 'Cung Mọc phụ thuộc giờ sinh đến mức nào?', 'Thần số học nên tính trước hay đọc ý nghĩa trước?', 'Dạo này mình hay mất ngủ'].map(q => !!CATKho.match(q))); eq(JSON.stringify(yes), '[true,true,true,true]', 'các câu đúng chủ đề vẫn khớp');
+  // ai-try không tạo phiên rác
+  await go(p, '#/kham-pha'); await p.dblclick('[data-act="ai-try"] >> nth=0'); await p.waitForTimeout(200); await go(p, '#/kham-pha'); await p.click('[data-act="ai-try"] >> nth=0'); await p.waitForTimeout(150);
+  eq(await p.evaluate(() => CAT.state().ai.filter(x => x.title === 'Câu hỏi thử').length), 1, 'chỉ một phiên rỗng được tái dùng');
+  // Hành trình không có phiên rỗng
+  await go(p, '#/ho-so'); no(await main(p), 'Câu hỏi thử · 0 lượt');
+  // nguồn đã chết: bỏ nguồn rồi hỏi tiếp được
+  const sid = await p.evaluate(() => { const s = CAT.newAI('U1', 'Thử nguồn chết', [{ ref: { t: 'comment', id: 'c1', ver: 1 }, label: 'Bình luận của Hạ', text: 'Che rèm kín giúp ngủ sâu hơn.', full: 'Che rèm kín giúp ngủ sâu hơn.', sel: [0], kind: 'comment' }]); CATUI.LAB['src-viol'](); CAT.sweep(); return s.id; });
+  await go(p, '#/hoi-ai/' + sid); has(await main(p), 'Bỏ nguồn này khỏi phiên'); await p.click('[data-act="ai-src-drop"]'); await p.waitForTimeout(150);
+  eq(await p.evaluate(s => CAT.state().ai.find(x => x.id === s).sources.length, sid), 0, 'đã bỏ nguồn'); eq(await ask(p, sid, 'Hỏi tiếp sau khi bỏ nguồn đã chết?'), 'ok', 'hỏi tiếp được');
+  eq(await p.evaluate(() => { CAT.login('U2'); const s = CAT.newAI('U1', 'x', []); CATUI.acts['ai-save']({ s: s.id, t: 'x' }); return !!document.querySelector('dialog[open]'); }), false, 'ai-save kiểm chủ phiên');
 });
 H.done();

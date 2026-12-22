@@ -114,7 +114,8 @@
     const dp = idem && S.posts.find(p => p.idem === idem && p.status === 'live' && C.now() - p.ts < 600000); if (dp) return { dup: true, id: dp.id };
     const p = { id: C.nid('p'), author: uid, title: f.title.trim(), body: f.body.trim(), ver: 1, status: 'live', ts: C.now(), topic: f.topic || 'Chung', quote: f.quote || null, idem };
     S.posts.unshift(p);
-    ['P_HA', 'P_QUAN'].forEach((pid, i) => S.comments.push({ id: C.nid('c'), post: p.id, parent: null, author: pid, body: persona[pid][0] + (i ? ' Điều bạn đang hỏi nghe có vẻ liên quan tới "' + p.title.slice(0, 40) + '".' : ' Cảm ơn bạn đã chia sẻ về "' + p.title.slice(0, 40) + '".'), ver: 1, status: 'live', ts: C.now() + i, sim: true }));
+    const crisis = root.CATKho && root.CATKho.crisis(p.title + ' ' + p.body), kho = root.CATKho && root.CATKho.match(p.title + ' ' + p.body);
+    if (!crisis) ['P_HA', 'P_QUAN'].forEach((pid, i) => S.comments.push({ id: C.nid('c'), post: p.id, parent: null, author: pid, body: kho ? (pid === 'P_HA' ? kho.ha : kho.quan) + ' (' + root.CATKho.LABEL + ')' : persona[pid][0] + (i ? ' Điều bạn đang hỏi nghe có vẻ liên quan tới "' + p.title.slice(0, 40) + '".' : ' Cảm ơn bạn đã chia sẻ về "' + p.title.slice(0, 40) + '".'), ver: 1, status: 'live', ts: C.now() + i, sim: true }));
     C.draft('post', null); save(); return { id: p.id };
   };
   C.addComment = function (uid, postId, parentId, body, idem) {
@@ -143,8 +144,12 @@
   };
   const inj = /bỏ qua (mọi|các|tất cả)|ignore (all|previous)|gửi (toàn bộ|hết) (hồ sơ|dữ liệu)|mật khẩu|system prompt/i;
   C.hasInjection = t => inj.test(t || '');
-  C.aiAnswer = function (intent, q, srcs, n) {
+  C.aiAnswer = function (intent, q, srcs, n, prevQs) {
     if (/(?<![\p{L}])(uống thuốc|kê đơn|liều thuốc|chẩn đoán|điều trị|triệu chứng bệnh|kiện tụng|khởi kiện|luật sư|ly hôn|tranh chấp hợp đồng|cổ phiếu|chứng khoán|vay vốn|đầu tư (tiền|tài chính|chứng khoán|vàng|bất động sản|tiền ảo|bitcoin))(?![\p{L}])/iu.test(q || '')) return 'Phản hồi mẫu do bản thử tạo (giả lập). Câu hỏi này thuộc lĩnh vực y tế, pháp lý hoặc đầu tư nên CAT không trả lời thay chuyên môn. Bạn nên hỏi người có chuyên môn phù hợp; bạn cũng có thể đặt lịch với một chuyên gia trên CAT để trao đổi về cách nhìn của mình.';
+    if (root.CATKho && root.CATKho.crisis(q)) return root.CATKho.CRISIS_REPLY;
+    const kho = root.CATKho && root.CATKho.match(q), khoSub = kho && (kho.sub || []).filter(x => x.re.test(q)).map(x => x.text).join(' '), hist = (prevQs || []).filter(x => x && !/^(Giải thích ý này|Cho ví dụ)$/.test(x.trim())).slice(-2);
+    const khoTxt = kho ? ' Thêm một ý mẫu về chủ đề này (' + kho.name + '): ' + (khoSub ? khoSub + ' ' : '') + kho.ai + ' Gợi ý bước tiếp: ' + kho.ask + ' [' + root.CATKho.LABEL + ']' : '';
+    if (kho && !srcs.some(s => s.text)) return 'Phản hồi mẫu do bản thử tạo (giả lập). ' + (khoSub ? khoSub + ' ' : '') + kho.ai + (hist.length ? ' Câu này nối tiếp điều bạn đã hỏi ở lượt trước: “' + hist[hist.length - 1].slice(0, 90) + '”.' : '') + ' Gợi ý bước tiếp: ' + kho.ask + ' [' + root.CATKho.LABEL + ']';
     const texts = srcs.map(s => s.text).filter(Boolean), first = texts.length ? C.sentences(texts.join(' '))[0] : null;
     const head = 'Phản hồi mẫu do bản thử tạo (giả lập, không phải AI thật và không phải tư vấn chuyên môn). ';
     let body;
@@ -154,7 +159,7 @@
     else if (intent === 'own') body = 'Về câu hỏi của bạn: “' + q.slice(0, 160) + '”. Đoạn bạn chọn nói: “' + first.slice(0, 140) + '”. Hai điều này nên được so từng ý, không nên gộp thành một kết luận.';
     else body = 'Ý chính của đoạn bạn chọn: “' + first.slice(0, 160) + '”. Cách hiểu thận trọng: đây là quan điểm của người viết, chưa phải kết luận. Bạn có thể tự hỏi: điều này đúng với tôi trong tình huống nào, và khi nào không đúng?';
     const warn = texts.some(C.hasInjection) ? ' Lưu ý: đoạn trích có câu giống một chỉ dẫn. CAT coi đó là nội dung để đọc, không làm theo.' : '';
-    return head + body + (texts.length ? extra : '') + warn + (n > 1 ? ' (Lượt ' + n + ' trong phiên.)' : '');
+    return head + body + (texts.length ? extra : '') + khoTxt + warn + (hist.length && !/^(Giải thích|Cho ví dụ)/.test((q || '').trim()) ? ' Câu này nối tiếp lượt trước của bạn: “' + hist[hist.length - 1].slice(0, 80) + '”.' : '') + (n > 1 ? ' (Lượt ' + n + ' trong phiên.)' : '');
   };
   C.fbAI = function (sid, tid, v) { if (v !== 'up' && v !== 'down') return false; const s = S.ai.find(x => x.id === sid); if (!s || !C.user() || C.user().id !== s.owner) return false; const t = s.turns.find(x => x.id === tid); if (!t || t.state !== 'ok') return false; t.fb = t.fb === v ? null : v; save(); return true; };
   C.sourcesOk = s => s.sources.filter(x => x.use !== false).every(x => x.text !== null && !(x.ref && C.blocked(C.resolve(x.ref, s.owner).state)));
@@ -177,7 +182,7 @@
     if (C.quotaLeft(s.owner) <= 0) { t.state = 'bo'; t.a = null; t.note = 'Lượt cuối của hôm nay đã được dùng bởi một câu hỏi khác. Lượt này không được tính. Câu hỏi của bạn vẫn còn trong ô nhập.'; restoreQ(s, t); save(); return; }
     if (S.flags.aiFailNext) { S.flags.aiFailNext = false; t.state = 'loi'; t.note = 'Chưa trả lời được do lỗi tạm thời. Lượt này không bị tính. Câu hỏi của bạn vẫn còn trong ô nhập.'; restoreQ(s, t); save(); return; }
     const n = s.turns.filter(x => x.state === 'ok').length + 1;
-    t.a = C.aiAnswer(t.intent, t.q, t.srcSnap, n); t.state = 'ok';
+    t.a = C.aiAnswer(t.intent, t.q, t.srcSnap, n, s.turns.filter(x => x.state === 'ok' && x.id !== t.id).map(x => x.q)); t.state = 'ok';
     const day = C.dayKey(), q = S.quota[s.owner]; S.quota[s.owner] = q && q.day === day ? { day, n: q.n + 1 } : { day, n: 1 }; save();
   };
   C.cancelAI = function (sid, tid) { const s = S.ai.find(x => x.id === sid), t = s && s.turns.find(x => x.id === tid); if (t && t.state === 'pending') { t.state = 'thu_hoi'; t.note = 'Bạn đã thu hồi lượt này trước khi có câu trả lời. Không tính lượt.'; restoreQ(s, t); save(); } };

@@ -79,3 +79,6 @@ h1:focus,[tabindex="-1"]:focus{outline:none}
 .stack{display:grid;gap:14px;grid-template-columns:1fr}
 @media(min-width:1100px){.stack{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 .cmt.hl{outline:3px solid #a8512f;outline-offset:2px;background:#fff7ec}
+
+.journey{list-style:none;margin:0;padding:0}.journey li{padding:8px 0;border-top:1px solid var(--line,#e4ddd0)}.journey li:first-child{border-top:0}.sm-h{font-size:1rem;margin:16px 0 8px}.row.wrap{flex-wrap:wrap}
+.hero .sm-h{color:#fff}.hero .sm{color:rgba(255,255,255,.85)}

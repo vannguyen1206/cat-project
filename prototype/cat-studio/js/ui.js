@@ -85,6 +85,7 @@
   doc.addEventListener('change', e => { const el = e.target; if (el.dataset && el.dataset.draft && el.type !== 'text') C.draft(el.dataset.draft, el.type === 'checkbox' ? el.checked : el.value); });
   UI.resetWho = () => { UI.replyTo = UI.editing = UI.editNote = UI.editReq = UI.exClar = UI.exRej = UI.aiExit = UI.aiMsg = UI.errs = null; UI.errs = {}; if (UI.newCf) UI.cf = UI.newCf(); UI.saveFor = null; };
   C.onWho = UI.resetWho;
+  UI.acts['ai-try'] = d => { const u = C.user(); if (!u) { UI.go(UI.loginHref('#/kham-pha')); return; } const s = C.state().ai.find(x => x.owner === u.id && x.title === 'Câu hỏi thử' && !x.turns.length) || C.newAI(u.id, 'Câu hỏi thử', []); C.draft('ai:' + s.id + ':intent', 'own'); C.draft('ai:' + s.id + ':q', d.q); UI.go('#/hoi-ai/' + s.id); };
   UI.acts.logout = () => { C.logout(); UI.go('#/kham-pha'); UI.toast('Đã đăng xuất.'); };
   root.addEventListener('hashchange', () => UI.render());
   UI.v = id => { const e = doc.getElementById(id); return e ? (e.type === 'checkbox' ? e.checked : e.value) : ''; };

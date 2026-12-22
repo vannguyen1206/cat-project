@@ -41,7 +41,7 @@
   });
   const srcBlock = (s, src, canEdit) => {
     const st = src.ref ? C.resolve(src.ref, s.owner).state : 'ok', dead = src.text === null || C.blocked(st);
-    if (dead) return '<div class="quote masked"><b>' + esc(src.label) + '</b><br>' + esc(C.srcLabelNeutral) + '. Phần này không được dùng và không hiển thị lại.</div>';
+    if (dead) return '<div class="quote masked"><b>' + esc(src.label) + '</b><br>' + esc(C.srcLabelNeutral) + '. Phần này không được dùng và không hiển thị lại.' + (canEdit ? '<br>' + UI.btn('Bỏ nguồn này khỏi phiên', 'ai-src-drop', { s: s.id, id: src.id }, 'sm2 sec') : '') + '</div>';
     const sents = C.sentences(src.full || src.text);
     return '<div class="quote"><b>' + esc(src.label) + '</b> ' + UI.PRIV + (st === 'da_sua' ? ' ' + UI.chip('Bản bạn đã lưu · nguồn đã sửa', 'warn') : '') +
       (canEdit ? '<fieldset style="border:0;padding:0;margin:6px 0"><legend class="sm">Đoạn được dùng (bỏ chọn để loại):</legend>' + sents.map((t, i) => '<label style="font-weight:400;margin:2px 0"><input type="checkbox" data-sel="' + src.id + '" value="' + i + '"' + ((src.sel || []).includes(i) ? ' checked' : '') + '> ' + esc(t) + '</label>').join('') + '</fieldset>' +
@@ -98,9 +98,10 @@
   UI.acts['ai-cancel'] = d => { C.cancelAI(d.s, d.t); clearTimeout(UI.T['ai' + d.t]); UI.render(true); };
   UI.acts['ai-saveq'] = d => { const q = C.draft('ai:' + d.s + ':q') || ''; if (!q.trim()) { UI.toast('Chưa có câu hỏi để lưu.'); return; } const r = C.saveNote(me().id, { kind: 'question', title: 'Câu hỏi riêng: ' + q.slice(0, 50), refs: [{ t: 'q', id: C.nid('q'), ver: 1 }], own: q, topic: 'Câu hỏi riêng' }); UI.toast('Đã lưu câu hỏi riêng. Chưa gọi AI, chưa trừ lượt.'); UI.go('#/ho-so/ghi-chu/' + r.id); };
   UI.acts['ai-toc'] = d => { const q = C.draft('ai:' + d.s + ':q') || ''; UI.setPostDraft({ title: '', body: q, topic: 'Chung', step: 'edit', quote: null, from: 'ai' }); };
+  UI.acts['ai-src-drop'] = d => { const s = S().ai.find(x => x.id === d.s); if (!s || s.owner !== me().id) return; s.sources = s.sources.filter(x => x.id !== d.id); C.save(); UI.toast('Đã bỏ nguồn không còn dùng được. Các lượt cũ vẫn giữ nguyên.'); UI.render(true); };
   UI.acts['ai-fb'] = d => { if (!C.fbAI(d.s, d.t, d.v)) UI.toast('Không thực hiện được thao tác này với tài khoản hiện tại.'); UI.render(); };
   UI.acts['ai-save'] = d => {
-    const s = S().ai.find(x => x.id === d.s), t = s.turns.find(x => x.id === d.t);
+    const s = S().ai.find(x => x.id === d.s); if (!s || s.owner !== me().id) return; const t = s.turns.find(x => x.id === d.t);
     UI.confirm('Lưu vào ghi chú riêng', '<p>Ghi chú sẽ riêng tư. Chọn phần cần lưu:</p><label style="font-weight:400"><input type="radio" name="am" value="a" checked> Chỉ câu trả lời này (kèm nguồn tham chiếu)</label><label style="font-weight:400"><input type="radio" name="am" value="b"> Cả bộ: lời gốc đã dùng, câu hỏi, câu trả lời và nhận xét của tôi</label><label for="am-own">Nhận xét của tôi (tùy chọn)</label><textarea id="am-own"></textarea>', 'Lưu ghi chú', () => {
       const mode = (document.querySelector('input[name=am]:checked') || {}).value, own = UI.v('am-own');
       const refs = [{ t: 'ai', id: s.id, turn: t.id, ver: 1 }]; const quotes = [];
@@ -112,9 +113,15 @@
 
   /* ---------- hồ sơ ---------- */
   const tabs = cur => '<nav class="tabs" aria-label="Hồ sơ">' + [['ho-so', 'Tổng quan'], ['ho-so/ghi-chu', 'Ghi chú'], ['ho-so/la-so', 'Lá số'], ['ho-so/hoi-ai', 'Phiên AI'], ['ho-so/du-lieu', 'Dữ liệu và quyền'], ['ho-so/thong-bao', 'Thông báo']].map(t => '<a href="#/' + t[0] + '"' + (cur === t[0] ? ' aria-current="page"' : '') + '>' + t[1] + '</a>').join('') + '</nav>';
+  UI.journey = (u, n, ch, ai, rq) => {
+    const ev = [].concat(ch.map(c => ({ ts: c.ts, t: 'Lá số', x: (c.title || 'Lá số đã lưu') + ' · bản ' + c.ver, h: '#/ho-so/la-so' })), n.map(x => ({ ts: x.ts, t: 'Ghi chú', x: x.title, h: '#/ho-so/ghi-chu/' + x.id })), ai.filter(x => x.turns.some(z => z.state === 'ok')).map(x => ({ ts: x.ts, t: 'Hỏi AI', x: x.title + ' · ' + x.turns.filter(z => z.state === 'ok').length + ' lượt', h: '#/hoi-ai/' + x.id })), rq.map(x => ({ ts: x.createdAt || x.sentAt || x.ts || (x.events && x.events[0] && x.events[0].ts) || 0, t: 'Chuyên gia', x: 'Yêu cầu với ' + (D.EXPERTS[x.expert] ? D.EXPERTS[x.expert].name : 'chuyên gia') + ' · ' + x.topic, h: '#/lich-hen/' + x.id }))).filter(e => e.ts && e.ts <= C.now()).sort((a, b) => b.ts - a.ts).slice(0, 6);
+    if (!ev.length) return '';
+    return '<section class="card" aria-label="Hành trình của bạn"><h2>Hành trình của bạn</h2><p class="sm">Những việc gần đây bạn đã làm để hiểu mình. Chỉ riêng bạn thấy; CAT không rút ra kết luận thay bạn.</p><ol class="journey">' + ev.map(e => '<li><span class="chip">' + e.t + '</span> <a href="' + e.h + '">' + esc(e.x) + '</a> <span class="sm">· ' + UI.rel(e.ts) + '</span></li>').join('') + '</ol></section>';
+  };
   UI.route('ho-so', CUS, () => {
     const u = me(), s = S(), n = s.notes.filter(x => x.owner === u.id), ch = s.charts.filter(x => x.owner === u.id), ai = s.ai.filter(x => x.owner === u.id), rq = s.requests.filter(x => x.client === u.id);
     return '<h1 id="h1" tabindex="-1">Hồ sơ của ' + esc(u.name) + '</h1>' + tabs('ho-so') + UI.note('<b>Lưu vào hồ sơ không có nghĩa là cho phép.</b> Ghi chú, lá số và hội thoại AI chỉ riêng bạn thấy. AI, Cộng đồng và chuyên gia chỉ nhận thứ bạn chủ động chọn, sau khi xem trước.', 'priv') +
+      UI.journey(u, n, ch, ai, rq) +
       '<div class="grid g2"><a class="card tile" href="#/ho-so/ghi-chu"><h3>Ghi chú</h3><p>' + n.length + ' ghi chú</p></a><a class="card tile" href="#/ho-so/la-so"><h3>Lá số đã lưu</h3><p>' + ch.length + ' phiên bản</p></a><a class="card tile" href="#/ho-so/hoi-ai"><h3>Phiên Hỏi AI</h3><p>' + ai.length + ' phiên</p></a><a class="card tile" href="#/lich-hen"><h3>Yêu cầu và lịch hẹn</h3><p>' + rq.length + ' yêu cầu</p></a></div>' +
       (!n.length && !ch.length ? UI.empty('Hồ sơ còn trống. Lập lá số hoặc lưu một ý hay từ Cộng đồng để bắt đầu.', UI.a('Lập lá số', '#/la-so') + ' ' + UI.a('Mở Cộng đồng', '#/cong-dong', 'sec')) : '');
   });
