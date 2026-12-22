@@ -41,8 +41,9 @@
   };
 
   /* ---------- đăng nhập giả ---------- */
+  UI.safeBack = v => { const d = '#/kham-pha'; if (!v || !/^#\/[A-Za-z0-9\-_\/?=&.%]*$/.test(v) || v.includes('..') || v.includes('//')) return d; const path = v.slice(2).split('?')[0]; return UI.views.some(x => x.re.test(path)) ? v : d; };
   UI.route('dang-nhap', 'any', (r) => {
-    const back = r.q.get('ve') || '#/kham-pha', s = S(), cur = C.user();
+    const back = UI.safeBack(r.q.get('ve')), s = S(), cur = C.user();
     const exp = s.session.expired ? UI.note('<b>Phiên đăng nhập đã hết.</b> Nội dung đang soạn trước khi hết phiên không còn được giữ. Bạn có thể soạn lại sau khi đăng nhập.', 'warn') : '';
     const guestDraft = (s.drafts._ || {}).post ? UI.note('Nội dung bạn đang soạn sẽ được giữ cho tài khoản bạn đăng nhập tiếp theo. Bạn vẫn xem trước và tự gửi.', 'pub') : '';
     return '<div class="card narrow"><h1 id="h1" tabindex="-1">Đăng nhập (giả)</h1><p>Bản dùng thử không có mật khẩu. Chọn một tài khoản mẫu. Vai chuyên gia và điều phối nằm trong Khu thử nghiệm.</p>' + exp + guestDraft + (cur ? UI.note('Bạn đang đăng nhập là ' + esc(cur.name) + '. Chọn tài khoản khác sẽ không mang theo bản nháp của ' + esc(cur.name) + '.', 'warn') : '') +
@@ -56,7 +57,7 @@
 
   /* ---------- Cộng đồng ---------- */
   UI.postCard = p => { const n = C.state().comments.filter(c => c.post === p.id && c.status === 'live').length;
-    return '<a class="card tile" href="#/cong-dong/' + p.id + '"><div class="row between"><span class="chip">' + esc(p.topic) + '</span>' + UI.PUB + '</div><h3 style="margin-top:8px">' + esc(p.title) + '</h3><p class="sm">' + UI.author(p.author) + ' · ' + UI.rel(p.ts) + ' · ' + n + ' phản hồi</p></a>'; };
+    return '<a class="card tile" href="#/cong-dong/' + p.id + '"><div class="row between"><span class="chip">' + esc(p.topic) + '</span><span>' + (C.user() && p.author === C.user().id ? UI.chip('Của bạn', 'priv') + ' ' : '') + UI.chip('Ý kiến cộng đồng', 'sim') + ' ' + UI.PUB + '</span></div><h3 style="margin-top:8px">' + esc(p.title) + '</h3><p class="sm">' + UI.author(p.author) + ' · ' + UI.rel(p.ts) + ' · ' + n + ' phản hồi</p></a>'; };
   UI.route('cong-dong', ALL, () => {
     const posts = C.state().posts.filter(p => p.status === 'live');
     return '<h1 id="h1" tabindex="-1">Cộng đồng</h1><p>Mọi thứ bạn đăng ở đây là công khai. Ghi chú, lá số và hội thoại AI của bạn luôn riêng tư.</p><p><a class="btn acc" href="#/cong-dong/moi">Đặt câu hỏi mới</a></p>' + (posts.length ? posts.map(UI.postCard).join('') : UI.empty('Chưa có thảo luận nào. Hãy đặt câu hỏi đầu tiên.'));
@@ -85,7 +86,7 @@
   };
   UI.acts['post-preview'] = () => {
     const dr = C.draft('post') || {}; dr.title = UI.v('post-title') || dr.title || ''; dr.body = UI.v('post-body') || dr.body || ''; dr.topic = UI.v('post-topic') || dr.topic;
-    UI.errs = {}; if (!dr.title.trim()) UI.errs['post-title'] = 'Nhập câu hỏi hoặc tiêu đề.'; if (dr.body.trim().length < 10) UI.errs['post-body'] = 'Nội dung cần ít nhất 10 ký tự.'; if (dr.quoteLost) UI.errs['post-body'] = 'Đoạn trích không còn. Bỏ trích dẫn hoặc chọn lại đoạn từ bài trước khi xem trước.';
+    UI.errs = {}; if (!dr.title.trim()) UI.errs['post-title'] = 'Nhập câu hỏi hoặc tiêu đề.'; else if (dr.title.trim().length < 5) UI.errs['post-title'] = 'Tiêu đề cần ít nhất 5 ký tự.'; else if (dr.title.trim().length > 120) UI.errs['post-title'] = 'Tiêu đề tối đa 120 ký tự.'; if (dr.body.trim().length < 10) UI.errs['post-body'] = 'Nội dung cần ít nhất 10 ký tự.'; if (dr.quoteLost) UI.errs['post-body'] = 'Đoạn trích không còn. Bỏ trích dẫn hoặc chọn lại đoạn từ bài trước khi xem trước.';
     if (Object.keys(UI.errs).length) { C.draft('post', dr); UI.focus = Object.keys(UI.errs)[0]; UI.render(); return; }
     dr.step = 'preview'; C.draft('post', dr); UI.render();
   };
@@ -104,7 +105,7 @@
     if (c.status !== 'live') inner = '<div class="cmt mask ' + (depth ? 'child' : '') + '" id="' + c.id + '">Bình luận này không còn hiển thị.</div>';
     else {
       const editing = UI.editing === c.id;
-      inner = '<div class="cmt ' + (depth ? 'child' : '') + (UI.hl === c.id ? ' hl' : '') + '" tabindex="-1" id="' + c.id + '"><div class="row between"><span>' + UI.author(c.author) + ' <span class="sm">· ' + UI.rel(c.ts) + (c.ver > 1 ? ' · đã sửa (bản ' + c.ver + ')' : '') + '</span></span>' + UI.PUB + '</div>' +
+      inner = '<div class="cmt ' + (depth ? 'child' : '') + (UI.hl === c.id ? ' hl' : '') + '" tabindex="-1" id="' + c.id + '"><div class="row between"><span>' + UI.author(c.author) + ' <span class="sm">· ' + UI.rel(c.ts) + (c.ver > 1 ? ' · đã sửa (bản ' + c.ver + ')' : '') + '</span></span><span>' + (C.user() && c.author === C.user().id ? UI.chip('Của bạn', 'priv') + ' ' : '') + UI.chip('Ý kiến cộng đồng', 'sim') + ' ' + UI.PUB + '</span></div>' +
         (editing ? '<textarea id="edit-' + c.id + '">' + esc(c.body) + '</textarea><div class="row"><button class="btn sm2" data-act="cmt-edit-save" data-id="' + c.id + '">Lưu bản sửa</button><button class="btn sm2 sec" data-act="cmt-edit-cancel">Hủy</button></div>' : '<p>' + esc(c.body).replace(/\n/g, '<br>') + '</p>') +
         '<div class="row">' + (u ? UI.link('Trả lời', 'reply-open', { id: c.id }) + UI.link('Hỏi AI riêng', 'ai-from-comment', { id: c.id }) + UI.link('Lưu…', 'save-open', { id: c.id }) : '<a href="' + UI.loginHref('#/cong-dong/' + p.id) + '">Đăng nhập để trả lời hoặc lưu</a>') +
         (mine ? UI.link('Sửa', 'cmt-edit', { id: c.id }) + UI.link('Xóa', 'cmt-del', { id: c.id }) : '') + '</div>' + (UI.replyTo === c.id ? UI.replyBox(p.id, c) : '') + '</div>';
@@ -121,7 +122,7 @@
     if (!p || p.status !== 'live') return '<div class="card"><h1 id="h1" tabindex="-1">Bài này không còn hiển thị</h1><p>Bài đã được gỡ hoặc không mở cho tài khoản của bạn.</p>' + UI.a('Về Cộng đồng', '#/cong-dong') + '</div>';
     const u = C.user(), tops = C.commentsOf(id).filter(c => !c.parent); const long = p.body.length > 500, open = UI.expand === id;
     const body = long && !open ? esc(p.body.slice(0, 360)).replace(/\n/g, '<br>') + '… <button class="link" data-act="post-expand" data-id="' + id + '">Xem thêm</button>' : esc(p.body).replace(/\n/g, '<br>');
-    return '<p><a href="#/cong-dong">← Cộng đồng</a></p><article class="card"><div class="row between"><span class="chip">' + esc(p.topic) + '</span>' + UI.PUB + '</div><h1 id="h1" tabindex="-1" style="margin-top:8px">' + esc(p.title) + '</h1>' +
+    return '<p><a href="#/cong-dong">← Cộng đồng</a></p><article class="card"><div class="row between"><span class="chip">' + esc(p.topic) + '</span><span>' + (C.user() && p.author === C.user().id ? UI.chip('Của bạn', 'priv') + ' ' : '') + UI.chip('Ý kiến cộng đồng', 'sim') + ' ' + UI.PUB + '</span></div><h1 id="h1" tabindex="-1" style="margin-top:8px">' + esc(p.title) + '</h1>' +
       (p.quote ? '<div class="quote"><b>Trích dẫn từ ' + esc(p.quote.label) + '</b><br>' + esc(p.quote.text) + '</div>' : '') + '<p>' + body + '</p><p class="sm">' + UI.author(p.author) + ' · ' + UI.rel(p.ts) + '</p>' +
       (u && p.author === u.id ? UI.link('Xóa bài của tôi', 'post-del', { id }) : '') + '</article>' +
       '<h2>Phản hồi</h2>' + (u ? (UI.replyTo === 'post' ? UI.replyBox(id, null) : '<p><button class="btn" data-act="reply-open" data-id="post" data-post="' + id + '">Viết phản hồi</button></p>') : UI.note('<a href="' + UI.loginHref('#/cong-dong/' + id) + '">Đăng nhập (giả)</a> để trả lời, hỏi AI riêng hoặc lưu.')) +

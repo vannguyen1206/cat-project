@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T11:24:14.118Z",
+ "at": "2026-12-22T12:04:02.392Z",
  "files": {
   "j1": {
    "exit": 0,
@@ -64,12 +64,12 @@
   "j7": {
    "exit": 0,
    "tail": [
-    "ĐẠT   R29-18/19/21/23/24/25/26 các lỗi Nhẹ đã sửa",
     "ĐẠT   R-30: tab khác đổi người không làm rò trạng thái; trạng thái yêu cầu; chỗ giữ của đề nghị đã rút; khôi phục câu hỏi mọi ý định",
-    "TỔNG: 15 đạt, 0 trượt / 15"
+    "ĐẠT   R-31 đối chiếu spec: tiêu đề 5–120 (F04-10), nhắc tham khảo (F06-5b), từ chối y tế/pháp lý/đầu tư (F06-5a), đánh dấu hữu ích (F06-9)",
+    "TỔNG: 16 đạt, 0 trượt / 16"
    ],
-   "pass": 15,
-   "total": 15
+   "pass": 16,
+   "total": 16
   },
   "label": {
    "exit": 0,
@@ -92,8 +92,8 @@
    "total": 6
   }
  },
- "total": 74,
- "pass": 74,
+ "total": 75,
+ "pass": 75,
  "astro": [
   "oracle ephem: 480 giá trị, lệch hành tinh lớn nhất 0.01394° (2011-9-23 Neptune), ASC/MC 0.00135°, ngưỡng 0.02°, trượt 0",
   "kiểm logic: 24/24"

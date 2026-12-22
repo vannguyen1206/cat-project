@@ -140,6 +140,7 @@
   const inj = /bỏ qua (mọi|các|tất cả)|ignore (all|previous)|gửi (toàn bộ|hết) (hồ sơ|dữ liệu)|mật khẩu|system prompt/i;
   C.hasInjection = t => inj.test(t || '');
   C.aiAnswer = function (intent, q, srcs, n) {
+    if (/(bệnh|thuốc|điều trị|triệu chứng|kiện tụng|luật sư|hợp đồng|ly hôn|đầu tư|cổ phiếu|vay vốn|chứng khoán)/i.test(q || '')) return 'Phản hồi mẫu do bản thử tạo (giả lập). Câu hỏi này thuộc lĩnh vực y tế, pháp lý hoặc đầu tư nên CAT không trả lời thay chuyên môn. Bạn nên hỏi người có chuyên môn phù hợp; bạn cũng có thể đặt lịch với một chuyên gia trên CAT để trao đổi về cách nhìn của mình.';
     const texts = srcs.map(s => s.text).filter(Boolean), first = texts.length ? C.sentences(texts.join(' '))[0] : null;
     const head = 'Phản hồi mẫu do bản thử tạo (giả lập, không phải AI thật và không phải tư vấn chuyên môn). ';
     let body;
@@ -151,6 +152,7 @@
     const warn = texts.some(C.hasInjection) ? ' Lưu ý: đoạn trích có câu giống một chỉ dẫn. CAT coi đó là nội dung để đọc, không làm theo.' : '';
     return head + body + (texts.length ? extra : '') + warn + (n > 1 ? ' (Lượt ' + n + ' trong phiên.)' : '');
   };
+  C.fbAI = function (sid, tid, v) { const s = S.ai.find(x => x.id === sid); if (!s || !C.user() || C.user().id !== s.owner) return false; const t = s.turns.find(x => x.id === tid); if (!t || t.state !== 'ok') return false; t.fb = t.fb === v ? null : v; save(); return true; };
   C.sourcesOk = s => s.sources.filter(x => x.use !== false).every(x => x.text !== null && !(x.ref && C.blocked(C.resolve(x.ref, s.owner).state)));
   C.askAI = function (sid, q, intent) {
     const s = S.ai.find(x => x.id === sid), uid = s.owner;
@@ -259,7 +261,7 @@
     C.notify(uid, 'Lịch đã được xác nhận', '#/lich-hen/' + r.id, 'conf-' + b.id); C.notify(o.expert, 'Lịch đã được xác nhận', '#/cg/lich', 'confe-' + b.id); save(); return { ok: true, id: b.id };
   };
   C.holdOffer = function (oid, slot, uid) { const o = S.offers.find(x => x.id === oid); const ck = C.confirmChecks(o, slot, uid, 'hold'); if (!ck.ok) return { err: ck.message }; if (o.hold && !o.hold.done) return { err: 'Đề nghị này đã có chỗ giữ.' }; o.hold = { start: slot, expires: C.now() + B.CFG.holdMin * MIN, by: uid }; save(); return { ok: true }; };
-  C.payHold = function (oid, uid) { const o = S.offers.find(x => x.id === oid); if (!o.hold || o.hold.done || C.now() > o.hold.expires) return { err: 'Chỗ giữ đã hết hạn. Đề nghị cũ không tự thành lịch.' }; const slot = o.hold.start; o.hold.done = 'tra'; const keep = o.hold; o.hold = null; const res = C.confirmOffer(oid, slot, uid); return res; };
+  C.payHold = function (oid, uid) { const o = S.offers.find(x => x.id === oid); if (!o.hold || o.hold.done || C.now() > o.hold.expires) return { err: 'Chỗ giữ đã hết hạn. Đề nghị cũ không tự thành lịch.' }; const slot = o.hold.start; const keep = o.hold; o.hold = null; const res = C.confirmOffer(oid, slot, uid); if (res && res.err) { o.hold = keep; save(); } else keep.done = 'tra'; return res; };
   C.deliver = function (bid, item, ok, wrongPerson) { const b = S.bookings.find(x => x.id === bid); b.handover.delivered[item] = { ok: ok && !wrongPerson, at: C.now(), wrong: !!wrongPerson, broken: !ok }; C.ev(b, b.expert, 'Chuyên gia gửi mục “' + item + '”' + (ok && !wrongPerson ? '' : ok ? ' (gửi nhầm người)' : ' (tệp lỗi)')); C.notify(b.client, 'Có cập nhật bàn giao', '#/lich-hen/' + b.req, 'dl-' + bid + item + C.now()); save(); C.tick(); };
   C.openCase = function (uid, bid, type, text) {
     const b = S.bookings.find(x => x.id === bid); if (!b || b.client !== uid) return { err: 'Không thực hiện được thao tác này.' };

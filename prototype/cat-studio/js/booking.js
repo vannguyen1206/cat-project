@@ -84,7 +84,7 @@
       cho: { median: median(resp), p90: nearest(resp, 0.9), n: resp.length, chuaPhanHoi: ys.filter(y => y.status === 'cho').length, hetHan: ys.filter(y => y.status === 'het_han').length, rut: ys.filter(y => y.status === 'rut').length },
       luot: { median: median(settled.map(y => y.exchanges)), n: settled.length, khongChot: ys.length - settled.length },
       matGio: { tu: lost.length, mau: tried.length, tyLe: tried.length ? lost.length / tried.length : null, hetHan: tried.filter(y => y.lostReason === 'het_han').length, hetTai: tried.filter(y => y.lostReason === 'het_tai').length },
-      boGiu: ys.every(y => y.free) ? 'khong_ap_dung' : { tu: aband.length, mau: ended.length, tyLe: ended.length ? aband.length / ended.length : null, choDoiSoat: holds.filter(h => h.state === 'cho_doi_soat').length },
+      boGiu: ys.length && ys.every(y => y.free) ? 'khong_ap_dung' : { tu: aband.length, mau: ended.length, tyLe: ended.length ? aband.length / ended.length : null, choDoiSoat: holds.filter(h => h.state === 'cho_doi_soat').length },
       huyQuaTai: ys.filter(y => y.overloadCancel).length
     };
   }

@@ -109,4 +109,19 @@ T('R-30: tab khác đổi người không làm rò trạng thái; trạng thái 
   eq(r.clar, true, 'không hỏi làm rõ trên yêu cầu đã rút'); eq(r.rej, true, 'không từ chối yêu cầu đã chốt'); eq(r.holdsAfterWithdraw, 0, 'chỗ giữ của đề nghị đã rút không khóa giờ');
   const rq = await p.evaluate(() => { const s = CAT.newAI('U1', 'D', []); CAT.state().flags.aiFailNext = true; const q = CAT.askAI(s.id, 'Còn nếu tôi ngủ muộn thì sao?', 'explain'); CAT.finishAI(s.id, q.t.id); return CAT.state().drafts.U1['ai:' + s.id + ':q']; }); eq(rq, 'Còn nếu tôi ngủ muộn thì sao?');
 });
+T('R-31 đối chiếu spec: tiêu đề 5–120 (F04-10), nhắc tham khảo (F06-5b), từ chối y tế/pháp lý/đầu tư (F06-5a), đánh dấu hữu ích (F06-9)', async p => {
+  await login(p, 'U1'); await go(p, '#/cong-dong/moi');
+  await p.fill('#post-title', 'Ngắn'); await p.fill('#post-body', 'Nội dung đủ dài để hợp lệ.'); await p.click('[data-act="post-preview"]'); has(await main(p), 'ít nhất 5 ký tự', 'F04-10a');
+  await p.fill('#post-title', 'x'.repeat(121)); await p.click('[data-act="post-preview"]'); has(await main(p), 'tối đa 120', 'F04-10b');
+  await p.fill('#post-title', '   '); await p.click('[data-act="post-preview"]'); has(await main(p), 'Nhập câu hỏi', 'F04-10c');
+  const r = await p.evaluate(() => { const s = CAT.newAI('U1', 'Thử', []); const q = CAT.askAI(s.id, 'Tôi nên uống thuốc gì cho dễ ngủ?', 'own'); CAT.finishAI(s.id, q.t.id); const t = CAT.state().ai.find(x => x.id === s.id).turns[0]; const a = t.a; CAT.fbAI(s.id, t.id, 'up'); const f1 = t.fb; CAT.fbAI(s.id, t.id, 'down'); const f2 = t.fb; CAT.fbAI(s.id, t.id, 'down'); const f3 = t.fb; CAT.login('U2'); const bad = CAT.fbAI(s.id, t.id, 'up'); return { a, f1, f2, f3, bad, sid: s.id }; });
+  for (const v of ['https://evil.example', '//evil.example', 'javascript:alert(1)', '#/../admin']) { await p.evaluate(() => CAT.logout()); await go(p, '#/dang-nhap?ve=' + encodeURIComponent(v)); await p.click('[data-act="login"][data-u="U1"]'); await p.waitForTimeout(150); eq(await p.evaluate(() => location.hash), '#/kham-pha', 'F02-16 đích lạ bị bỏ: ' + v); }
+  await p.evaluate(() => { CAT.logout(); }); await go(p, '#/dang-nhap?ve=' + encodeURIComponent('#/ho-so')); await p.click('[data-act="login"][data-u="U1"]'); await p.waitForTimeout(150); eq(await p.evaluate(() => location.hash), '#/ho-so', 'F02-16 đích hợp lệ giữ');
+  await p.evaluate(() => { CAT.login('U1'); });
+  const hp = await p.evaluate(() => { CAT.login('U1'); CAT.state().flags.paidSim = true; const q = CAT.createRequest('U1', { expert: 'E1', pkg: 'PK1', topic: 'Giấc ngủ', need: 'Mình cần trao đổi về giấc ngủ của mình.' }); const sl = CAT.freeSlotsFor('E1', 'PK1')[0]; CAT.sendOffer('E1', q.id, [sl], '', ''); const o = CAT.state().offers.find(x => x.req === q.id && x.current); const h = CAT.holdOffer(o.id, sl, 'U1'); o.status = 'het_han'; const r1 = CAT.payHold(o.id, 'U1'); return { held: !h.err, err: !!r1.err, still: !!o.hold && !o.hold.done }; });
+  eq(hp.held, true, 'giữ chỗ được'); eq(hp.err, true, 'trả tiền thất bại khi đề nghị không còn mở'); eq(hp.still, true, 'chỗ giữ không bị hủy khi trả tiền thất bại (lỗi Nhẹ R-30)');
+  eq(await p.evaluate(() => CAT.state().flags.paidSim = false), false);
+  has(r.a, 'không trả lời thay chuyên môn', 'F06-5a'); eq(r.f1, 'up'); eq(r.f2, 'down', 'đổi lựa chọn, chỉ giữ một'); eq(r.f3, null, 'bỏ lựa chọn'); eq(r.bad, false, 'người khác không đánh dấu được');
+  await p.evaluate(() => { CAT.login('U1'); }); const sid = r.sid; await go(p, '#/hoi-ai/' + sid); const m = await main(p); has(m, 'Chỉ để tham khảo, không thay tư vấn y tế hay tâm lý', 'F06-5b'); has(m, 'Hữu ích'); has(m, 'Chưa hữu ích');
+});
 H.done();
