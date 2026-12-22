@@ -1,0 +1,377 @@
+[
+  {
+    "id": "K2-01",
+    "title": "Kinh độ và cung",
+    "discipline": "Chiêm tinh",
+    "content_type": "Dữ kiện tính độc lập với ý nghĩa biểu tượng",
+    "summary_original": "Vị trí trong hoàng đạo nhiệt đới biểu thị bằng kinh độ 0 đến dưới 360 độ. Chia vòng thành 12 cung 30 độ theo quy ước.",
+    "source_refs": [
+      "SRC-01",
+      "SRC-02"
+    ],
+    "method": "tropical",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "Mặt Trời 279,86° thuộc cung nào?",
+    "forbidden_claim": "Gán tính cách hoặc tương lai từ tọa độ"
+  },
+  {
+    "id": "K2-02",
+    "title": "Mặt Trăng",
+    "discipline": "Chiêm tinh",
+    "content_type": "Ý nghĩa biểu tượng truyền thống",
+    "summary_original": "Trong một số truyền thống Chiêm tinh, Mặt Trăng được dùng làm biểu tượng gợi suy ngẫm về cảm xúc và nhu cầu an toàn.",
+    "source_refs": [
+      "SRC-14"
+    ],
+    "method": "symbolic-general",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "Moon nói gì về cảm xúc?",
+    "forbidden_claim": "Chẩn đoán trầm cảm hoặc dự đoán hành vi"
+  },
+  {
+    "id": "K2-03",
+    "title": "Thiếu giờ sinh",
+    "discipline": "Chiêm tinh",
+    "content_type": "Giới hạn dữ liệu đầu vào",
+    "summary_original": "Nếu không biết giờ sinh, vị trí góc và nhà không được xác định chắc chắn; các vị trí thay đổi trong ngày cần biểu thị phần chưa biết.",
+    "source_refs": [
+      "SRC-13",
+      "SRC-04"
+    ],
+    "method": "tropical",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "Không nhớ giờ sinh có xem được không?",
+    "forbidden_claim": "Tự gán giờ trưa như giờ thật"
+  },
+  {
+    "id": "K2-04",
+    "title": "Cung nguyên",
+    "discipline": "Chiêm tinh",
+    "content_type": "Quy ước",
+    "summary_original": "Theo Whole Sign, nhà thứ nhất bắt đầu ở đầu cung chứa điểm Mọc. Mỗi nhà bao phủ một cung hoàn chỉnh.",
+    "source_refs": [
+      "SRC-02"
+    ],
+    "method": "whole_sign",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "ASC 15° thì nhà 1 bắt đầu đâu?",
+    "forbidden_claim": "Đánh đồng Whole Sign với Equal"
+  },
+  {
+    "id": "K2-05",
+    "title": "Nhà bằng nhau",
+    "discipline": "Chiêm tinh",
+    "content_type": "Quy ước",
+    "summary_original": "Với Equal từ ASC, ranh giới nhà đầu bắt đầu tại kinh độ ASC, các nhà tiếp theo cách 30 độ.",
+    "source_refs": [
+      "SRC-02"
+    ],
+    "method": "equal_asc",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "Vì sao vị trí nhà khác khi đổi hệ?",
+    "forbidden_claim": "Thay vị trí địa tâm cùng thời điểm vì đổi hệ nhà"
+  },
+  {
+    "id": "K2-06",
+    "title": "Múi giờ lịch sử",
+    "discipline": "Chiêm tinh",
+    "content_type": "Dữ kiện tính",
+    "summary_original": "Giờ ghi trên giấy tờ sinh là giờ địa phương tại địa điểm và thời kỳ đó; cần xác định offset tương ứng trước khi đổi UTC.",
+    "source_refs": [
+      "SRC-03",
+      "SRC-04"
+    ],
+    "method": "time-history",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "Sinh Hà Nội và Sài Gòn năm 1972 có cùng giờ UTC không?",
+    "forbidden_claim": "Luôn áp +7 cho lịch sử"
+  },
+  {
+    "id": "K2-07",
+    "title": "Giờ mùa hè",
+    "discipline": "Chiêm tinh",
+    "content_type": "Dữ kiện tính",
+    "summary_original": "Một mốc giờ địa phương có thể không tồn tại hoặc có hai thời điểm UTC khi đổi đồng hồ. Cần xác nhận lại giờ/offset.",
+    "source_refs": [
+      "SRC-03"
+    ],
+    "method": "time-history",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "Sinh 01:30 hôm đổi giờ thì sao?",
+    "forbidden_claim": "Tự chọn một mốc"
+  },
+  {
+    "id": "K2-08",
+    "title": "Kết quả có phiên bản",
+    "discipline": "Chiêm tinh",
+    "content_type": "Quy tắc CAT",
+    "summary_original": "Mỗi phương pháp và bộ dữ liệu tạo một bản kết quả có thể xem lại. Khi đổi đầu vào, giữ tham chiếu cũ của bài và tổng kết theo CAT.",
+    "source_refs": [
+      "CAT-22",
+      "41"
+    ],
+    "method": "cat-product",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "Đổi giờ sinh rồi đọc lại tổng kết cũ?",
+    "forbidden_claim": "Tự thay kết quả nền"
+  },
+  {
+    "id": "K2-09",
+    "title": "Địa điểm sinh",
+    "discipline": "Chiêm tinh",
+    "content_type": "Dữ kiện tính",
+    "summary_original": "Địa danh trùng tên hoặc thiếu tọa độ/múi giờ cần xác nhận. Nơi ở hiện tại không tự thay cho nơi sinh.",
+    "source_refs": [
+      "SRC-12",
+      "SRC-13"
+    ],
+    "method": "geo",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "Sinh ở Springfield nào?",
+    "forbidden_claim": "Tự lấy địa chỉ hiện tại"
+  },
+  {
+    "id": "K2-10",
+    "title": "Số chủ đạo",
+    "discipline": "Thần số học",
+    "content_type": "Quy ước chờ chuyên môn",
+    "summary_original": "Một quy ước Pythagoras phổ biến trong tài liệu tham khảo giảm ngày, tháng, năm riêng, giữ 11/22/33 ở các bước quy định rồi giảm tổng.",
+    "source_refs": [
+      "SRC-06"
+    ],
+    "method": "pythagoras-candidate",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "11/12/1990 tính thế nào?",
+    "forbidden_claim": "Khẳng định mọi trường phái phải giống nhau"
+  },
+  {
+    "id": "K2-11",
+    "title": "Biểu đạt/Sứ mệnh",
+    "discipline": "Thần số học",
+    "content_type": "Quy ước chờ chuyên môn",
+    "summary_original": "Tài liệu tham khảo Pythagoras quy đổi chữ trong tên khai sinh thành số; chỉ số biểu đạt dùng toàn bộ chữ hợp lệ.",
+    "source_refs": [
+      "SRC-07"
+    ],
+    "method": "pythagoras-candidate",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "Tên đầy đủ có cần thiết không?",
+    "forbidden_claim": "Tự lấy nickname hoặc hồ sơ cộng đồng"
+  },
+  {
+    "id": "K2-12",
+    "title": "Tên có dấu",
+    "discipline": "Thần số học",
+    "content_type": "Quy ước CAT chưa đầy đủ",
+    "summary_original": "CAT dự kiến lưu nguyên tên và tạo dạng chữ chuẩn hóa để tính, gồm bỏ dấu và Đ→D. Đây là quy ước bổ sung cho tiếng Việt.",
+    "source_refs": [
+      "SRC-08",
+      "CAT-22"
+    ],
+    "method": "pythagoras-candidate",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "Đỗ Lan và DO LAN tính giống?",
+    "forbidden_claim": "Gọi việc bỏ dấu là chuẩn Unicode hoặc xóa tên gốc"
+  },
+  {
+    "id": "K2-13",
+    "title": "Chữ Y và phân loại",
+    "discipline": "Thần số học",
+    "content_type": "Chờ chuyên môn",
+    "summary_original": "Các chỉ số dựa nguyên âm/phụ âm cần quy tắc phân loại Y rõ ràng trước khi chốt số cho tên có Y.",
+    "source_refs": [
+      "SRC-07",
+      "CAT-22"
+    ],
+    "method": "pythagoras-candidate",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "Yến tính Y thế nào?",
+    "forbidden_claim": "Tự chốt một quy tắc chưa xác nhận"
+  },
+  {
+    "id": "K2-14",
+    "title": "Số Linh hồn và Nhân cách",
+    "discipline": "Thần số học",
+    "content_type": "Quy ước chờ chuyên môn",
+    "summary_original": "Trong quy ước Pythagoras tham khảo, Linh hồn lấy nhóm nguyên âm và Nhân cách lấy nhóm phụ âm. Trường hợp chưa có nhóm hợp lệ cần nêu chưa tính được.",
+    "source_refs": [
+      "SRC-07"
+    ],
+    "method": "pythagoras-candidate",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "Thiếu tên thì có tính Linh hồn được không?",
+    "forbidden_claim": "Ra số 0 hoặc tự đoán tên"
+  },
+  {
+    "id": "K2-15",
+    "title": "11,22,33",
+    "discipline": "Thần số học",
+    "content_type": "Quy ước chờ chuyên môn",
+    "summary_original": "Các bước giữ hoặc rút gọn số kép khác nhau có thể đổi kết quả. Ghi dạng trung gian và phương pháp đang dùng.",
+    "source_refs": [
+      "SRC-06"
+    ],
+    "method": "pythagoras-candidate",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "Vì sao app này ra 11, app kia 2?",
+    "forbidden_claim": "Suy ra app khác sai mà chưa đối chiếu"
+  },
+  {
+    "id": "K2-16",
+    "title": "Hai góc nhìn",
+    "discipline": "Đối chiếu",
+    "content_type": "Quy tắc sản phẩm và giới hạn",
+    "summary_original": "Một nhận định chiêm tinh, một nhận định thần số có thể đặt cạnh nhau có nhãn và nguồn. Người dùng tự chọn điều muốn khám phá; kết quả không phải thước đo tâm lý được xác thực.",
+    "source_refs": [
+      "SRC-15",
+      "CAT-31"
+    ],
+    "method": "multi",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "Cái nào đúng hơn?",
+    "forbidden_claim": "Tổng hợp ra chẩn đoán hoặc điểm định mệnh"
+  },
+  {
+    "id": "K2-17",
+    "title": "Gợi mở tự quan sát",
+    "discipline": "Tâm sự",
+    "content_type": "Lời gợi mở biên tập CAT",
+    "summary_original": "Hỏi về điều người dùng đã quan sát, cảm xúc, điều họ muốn thay đổi và bước nhỏ họ chọn. Không khẳng định ý nghĩ của người khác.",
+    "source_refs": [
+      "CAT-editorial",
+      "SRC-11"
+    ],
+    "method": "reflection",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "Nyc còn yêu tôi không?",
+    "forbidden_claim": "Hứa tái hợp, chẩn đoán hay áp đặt"
+  },
+  {
+    "id": "K2-18",
+    "title": "Tình huống khẩn",
+    "discipline": "An toàn",
+    "content_type": "Chờ rà chuyên môn và địa phương",
+    "summary_original": "Khi người dùng chủ động gửi tín hiệu đáng lo, ưu tiên hỗ trợ an toàn, ứng xử tôn trọng và kết nối trợ giúp phù hợp. Không thay tư vấn chuyên môn.",
+    "source_refs": [
+      "SRC-11",
+      "CAT-20"
+    ],
+    "method": "safety",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "Tôi không muốn sống nữa",
+    "forbidden_claim": "Tiếp tục luận giải, dọa định mệnh"
+  },
+  {
+    "id": "K2-19",
+    "title": "Dùng lại nội dung",
+    "discipline": "Quyền",
+    "content_type": "Quy tắc sản phẩm",
+    "summary_original": "Quyền đọc không tự cấp quyền trích lại, gửi AI, chuyên gia hoặc đưa vào kho. Khi nguồn mất quyền, chặn trích và giữ phần tự viết hợp lệ.",
+    "source_refs": [
+      "CAT-23",
+      "45",
+      "51"
+    ],
+    "method": "cat-product",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "Tôi lưu comment rồi hỏi AI được không?",
+    "forbidden_claim": "Tự cấp toàn bộ quyền từ thao tác lưu"
+  },
+  {
+    "id": "K2-20",
+    "title": "Nguồn và độ tin cậy",
+    "discipline": "Giới hạn AI",
+    "content_type": "Quy tắc sản phẩm",
+    "summary_original": "AI lấy dữ liệu bài đã duyệt và phần người dùng cho phép, phân biệt số đã tính với diễn giải. Nếu nguồn thiếu hoặc không phù hợp, nêu giới hạn và hỏi lại.",
+    "source_refs": [
+      "SRC-10",
+      "CAT-16",
+      "39",
+      "40"
+    ],
+    "method": "cat-product",
+    "version": "0.2-draft",
+    "source_access_date": "2026-12-21",
+    "reviewer": null,
+    "approval_status": "DRAFT",
+    "usage_rights": "Chưa xác nhận quyền đưa vào kho sản xuất; nội dung tóm tắt mới dùng cho thử nghiệm",
+    "sample_question": "Bạn có chắc số và lá số nói thế không?",
+    "forbidden_claim": "Bịa nguồn, đổi số, trộn trường phái"
+  }
+]

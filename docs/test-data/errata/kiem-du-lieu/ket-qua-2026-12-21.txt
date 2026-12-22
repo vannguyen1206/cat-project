@@ -1,0 +1,16 @@
+Chạy lúc (UTC): 2026-12-21T18:41:36Z
+Python: 3.13.18 | tzdb hệ thống: 2026e (pack ghi 2026c)
+Đầu vào: test-data/CAT_Test_Pack_02/astrology-40.csv f70d494c84d082bc22f3bafe9bde5791
+Đầu vào: test-data/CAT_Test_Pack_02/numerology-60.csv 4d74ebd458507340ec4a4ec927c38552
+Đầu vào: test-data/CAT_Test_Pack_02/house-boundary-16.csv edf097c38c30394985312aa21052b5d7
+Đầu vào: test-data/CAT_Test_Data_01/house-vectors.json c77e788ed538274cfdb6d6ed71a78b17
+Đầu vào: test-data/bang-112-delta-hien-hanh.csv 77da14660ae714b7dd9d27fb21020001
+KHOP UTC: so expected_utc | 31/31 ca; không so (không có UTC xác định): A2-004,A2-006,A2-007,A2-008,A2-011,A2-014,A2-025,A2-026,A2-027
+KHOP A2-014 giờ 02:30 2000-04-02 New York không tồn tại
+KHOP A2-004 29/02/2001 không hợp lệ
+KHOP Thần số học theo ngày (life path tách/gộp, birthday) | 57 ca có ngày tính được
+KHOP Thần số học theo tên (tổng, expression, nguyên âm/phụ âm không Y) | 33 ca có tên
+KHOP Chia nhà H2 (16) + H (12) | 28/28
+KHOP Đổi cung floor(lon/30) cho 4 giá trị Sao Hỏa/Sao Thổ (pack và ứng viên, không là Golden)
+KHOP bang-112 hiện hành 72/26/7/5/1/1, 19 Du_ve nhờ ĐK mới | 112 dòng; {'Baseline_F01': 5, 'Mot_phan': 26, 'Thieu': 1, 'Du_ve': 72, 'Cho_quyet_dinh': 7, 'Hoan': 1}; Du_ve nhờ ĐK mới=19
+TỔNG: mọi kiểm KHỚP

@@ -1,0 +1,430 @@
+{
+  "errata_id": "ERR-A2-001-R10-01",
+  "errata_version": "0.1-draft",
+  "date": "2026-12-21",
+  "performed_by": "AI agent (không phải chuyên gia)",
+  "status": "ứng viên, chưa xác nhận chuyên môn",
+  "scope": "Bộ 02 / astrology-40.csv / A2-001 (2000-01-01 07:00 Hà Nội = 2000-01-01 00:00 UT; địa tâm; nhiệt đới, of date theo ghi chú pack). CSV/ZIP gốc không sửa.",
+  "pack_revision_referenced": "CAT_Test_Pack_02 (bản lịch sử, không đổi; A2-001 vẫn QUARANTINED)",
+  "not_golden": true,
+  "independence_note": "JPL Horizons và bảng FindYourFate là hai nguồn khác URL nhưng KHÔNG được tính là hai kiểm độc lập (FindYourFate không nêu engine; Swiss Ephemeris có chế độ dùng dữ liệu JPL). Giá trị JPL trùng đến 7 chữ số với lượt đọc trước ở knowledge-draft/golden-oracle-ung-vien.md mục 1a nên cũng cùng một đường đọc (WebFetch).",
+  "tolerance_temporary": "0,01° (tạm, do AI đặt để phân loại; CHƯA được chuyên môn chốt)",
+  "sign_conversion": "index = floor(lon/30) với lon trong [0,360); độ trong cung = lon - 30*index; thứ tự 0 Bạch Dương, 1 Kim Ngưu, 2 Song Tử, 3 Cự Giải, 4 Sư Tử, 5 Xử Nữ, 6 Thiên Bình, 7 Bọ Cạp, 8 Nhân Mã, 9 Ma Kết, 10 Bảo Bình, 11 Song Ngư. Biên đúng 30k° thuộc cung mới (quy ước thử, chờ chuyên môn).",
+  "sources": [
+    {
+      "source_id": "SRC-EXT-JPL-HORIZONS",
+      "name": "NASA/JPL Horizons API",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "opened": "mở được qua công cụ WebFetch (văn bản trả về qua mô hình rút gọn, không bảo đảm nguyên văn từng ký tự); KHÔNG mở được bằng curl từ môi trường (proxy 403, host không được phép)",
+      "accessed": "2026-12-21 (giờ chính xác không ghi nhận)",
+      "version": "chưa ghi nhận được (kết quả chỉ có hàng $$SOE..$$EOE, không có tiêu đề phiên bản/ephemeris DE)",
+      "apparent_geometric_flag": "không thấy trong dòng raw; tiêu đề cột ObsEcLon/ObsEcLat (quantity 31). Tài liệu Horizons mô tả đại lượng này là vị trí biểu kiến theo hoàng đạo of date, nhưng điều này chưa được xác nhận từ output đã chụp",
+      "parameters": {
+        "endpoint": "https://ssd.jpl.nasa.gov/api/horizons.api",
+        "format": "text",
+        "COMMAND": "'<id>' với id = 10,301,199,299,499,599,699,799,899,999",
+        "CENTER": "'500@399'",
+        "TLIST": "'2451544.5' (JD = 2000-01-01 00:00:00 UT)",
+        "QUANTITIES": "'31'",
+        "ANG_FORMAT": "'DEG'",
+        "OBJ_DATA": "'NO'",
+        "not_set": "MAKE_EPHEM, EPHEM_TYPE, TIME_TYPE, REF_SYSTEM, APPARENT: để mặc định của API, không gửi",
+        "example_url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='499'&CENTER='500@399'&TLIST='2451544.5'&QUANTITIES='31'&ANG_FORMAT='DEG'&OBJ_DATA='NO'"
+      }
+    },
+    {
+      "source_id": "SRC-EXT-FYF-2000",
+      "name": "FindYourFate geocentric ephemeris 2000 (00:00 GMT)",
+      "url": "https://www.findyourfate.com/astrology/ephemeris/2000.html",
+      "opened": "mở được qua WebFetch (dòng trả về qua mô hình rút gọn)",
+      "accessed": "2026-12-21",
+      "version": "không ghi; tiêu đề trang: '2000 - GEOCENTRIC EPHEMERIS (00:00 GMT)', ghi chú trang: 'Positions are apparent positions'; engine không nêu",
+      "raw_row": "Sa 01 06:39:52 09CP51 07SC17 01CP07 00SG58 27AQ34 25AR14 10TA24 14AQ47 03AQ11 11SG26 05LE04",
+      "columns": "DATE SID.TIME SUN MOON MERCURY VENUS MARS JUPITER SATURN URANUS NEPTUNE PLUTO NODE",
+      "resolution": "độ-phút (1′ = 0,016667°); quy tắc làm tròn/cắt không rõ"
+    },
+    {
+      "source_id": "SRC-EXT-ASTRO-AE2000",
+      "name": "Astrodienst Swiss Ephemeris ae_2000.pdf (SRC-02 của pack)",
+      "url": "https://www.astro.com/swisseph/ae/2000/ae_2000.pdf",
+      "opened": "không mở được (trang kiểm tra trình duyệt, yêu cầu JavaScript); không có số liệu",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "items": [
+    {
+      "body": "Mặt Trời",
+      "body_key": "Sun",
+      "position": "2000-01-01 00:00 UT, địa tâm, hoàng đạo nhiệt đới (of date, theo ghi chú pack); kinh độ 0–360°",
+      "old_value": 279.859167,
+      "old_sign": {
+        "index": 9,
+        "name": "Ma Kết",
+        "deg_in_sign": 9.859167
+      },
+      "raw": {
+        "jpl_horizons": "2000-Jan-01 00:00:00.000     279.8592049   0.0002403",
+        "findyourfate_row_token": "09CP51",
+        "findyourfate_row_full": "Sa 01 06:39:52 09CP51 07SC17 01CP07 00SG58 27AQ34 25AR14 10TA24 14AQ47 03AQ11 11SG26 05LE04"
+      },
+      "source_values": {
+        "jpl_lon": 279.8592049,
+        "jpl_sign": {
+          "index": 9,
+          "name": "Ma Kết",
+          "deg_in_sign": 9.859205
+        },
+        "fyf_lon_from_dm": 279.85,
+        "fyf_sign": {
+          "index": 9,
+          "name": "Ma Kết"
+        }
+      },
+      "diff_jpl_minus_pack": 3.79e-05,
+      "diff_fyf_minus_jpl": -0.0092049,
+      "candidate": null,
+      "diff_jpl_minus_candidate": null,
+      "classification": "khớp trong dung sai tạm 0,01° (pack so JPL); nguồn 2 khớp trong độ phân giải 1′",
+      "status": "đối chiếu thủ công; không đề xuất sửa",
+      "reason": "Không đề xuất sửa; chênh lệch nằm trong dung sai tạm 0,01° so với JPL (pack làm tròn đến phút/giây cung)."
+    },
+    {
+      "body": "Mặt Trăng",
+      "body_key": "Moon",
+      "position": "2000-01-01 00:00 UT, địa tâm, hoàng đạo nhiệt đới (of date, theo ghi chú pack); kinh độ 0–360°",
+      "old_value": 217.3,
+      "old_sign": {
+        "index": 7,
+        "name": "Bọ Cạp",
+        "deg_in_sign": 7.3
+      },
+      "raw": {
+        "jpl_horizons": "2000-Jan-01 00:00:00.000     217.2933209   5.2312994",
+        "findyourfate_row_token": "07SC17",
+        "findyourfate_row_full": "Sa 01 06:39:52 09CP51 07SC17 01CP07 00SG58 27AQ34 25AR14 10TA24 14AQ47 03AQ11 11SG26 05LE04"
+      },
+      "source_values": {
+        "jpl_lon": 217.2933209,
+        "jpl_sign": {
+          "index": 7,
+          "name": "Bọ Cạp",
+          "deg_in_sign": 7.293321
+        },
+        "fyf_lon_from_dm": 217.283333,
+        "fyf_sign": {
+          "index": 7,
+          "name": "Bọ Cạp"
+        }
+      },
+      "diff_jpl_minus_pack": -0.0066791,
+      "diff_fyf_minus_jpl": -0.0099876,
+      "candidate": null,
+      "diff_jpl_minus_candidate": null,
+      "classification": "khớp trong dung sai tạm 0,01° (pack so JPL); nguồn 2 khớp trong độ phân giải 1′",
+      "status": "đối chiếu thủ công; không đề xuất sửa",
+      "reason": "Không đề xuất sửa; chênh lệch nằm trong dung sai tạm 0,01° so với JPL (pack làm tròn đến phút/giây cung)."
+    },
+    {
+      "body": "Sao Thủy",
+      "body_key": "Mercury",
+      "position": "2000-01-01 00:00 UT, địa tâm, hoàng đạo nhiệt đới (of date, theo ghi chú pack); kinh độ 0–360°",
+      "old_value": 271.116667,
+      "old_sign": {
+        "index": 9,
+        "name": "Ma Kết",
+        "deg_in_sign": 1.116667
+      },
+      "raw": {
+        "jpl_horizons": "2000-Jan-01 00:00:00.000     271.1117994  -0.9456805",
+        "findyourfate_row_token": "01CP07",
+        "findyourfate_row_full": "Sa 01 06:39:52 09CP51 07SC17 01CP07 00SG58 27AQ34 25AR14 10TA24 14AQ47 03AQ11 11SG26 05LE04"
+      },
+      "source_values": {
+        "jpl_lon": 271.1117994,
+        "jpl_sign": {
+          "index": 9,
+          "name": "Ma Kết",
+          "deg_in_sign": 1.111799
+        },
+        "fyf_lon_from_dm": 271.116667,
+        "fyf_sign": {
+          "index": 9,
+          "name": "Ma Kết"
+        }
+      },
+      "diff_jpl_minus_pack": -0.0048676,
+      "diff_fyf_minus_jpl": 0.0048673,
+      "candidate": null,
+      "diff_jpl_minus_candidate": null,
+      "classification": "khớp trong dung sai tạm 0,01° (pack so JPL); nguồn 2 khớp trong độ phân giải 1′",
+      "status": "đối chiếu thủ công; không đề xuất sửa",
+      "reason": "Không đề xuất sửa; chênh lệch nằm trong dung sai tạm 0,01° so với JPL (pack làm tròn đến phút/giây cung)."
+    },
+    {
+      "body": "Sao Kim",
+      "body_key": "Venus",
+      "position": "2000-01-01 00:00 UT, địa tâm, hoàng đạo nhiệt đới (of date, theo ghi chú pack); kinh độ 0–360°",
+      "old_value": 240.966667,
+      "old_sign": {
+        "index": 8,
+        "name": "Nhân Mã",
+        "deg_in_sign": 0.966667
+      },
+      "raw": {
+        "jpl_horizons": "2000-Jan-01 00:00:00.000     240.9614017   2.0802345",
+        "findyourfate_row_token": "00SG58",
+        "findyourfate_row_full": "Sa 01 06:39:52 09CP51 07SC17 01CP07 00SG58 27AQ34 25AR14 10TA24 14AQ47 03AQ11 11SG26 05LE04"
+      },
+      "source_values": {
+        "jpl_lon": 240.9614017,
+        "jpl_sign": {
+          "index": 8,
+          "name": "Nhân Mã",
+          "deg_in_sign": 0.961402
+        },
+        "fyf_lon_from_dm": 240.966667,
+        "fyf_sign": {
+          "index": 8,
+          "name": "Nhân Mã"
+        }
+      },
+      "diff_jpl_minus_pack": -0.0052653,
+      "diff_fyf_minus_jpl": 0.005265,
+      "candidate": null,
+      "diff_jpl_minus_candidate": null,
+      "classification": "khớp trong dung sai tạm 0,01° (pack so JPL); nguồn 2 khớp trong độ phân giải 1′",
+      "status": "đối chiếu thủ công; không đề xuất sửa",
+      "reason": "Không đề xuất sửa; chênh lệch nằm trong dung sai tạm 0,01° so với JPL (pack làm tròn đến phút/giây cung)."
+    },
+    {
+      "body": "Sao Hỏa",
+      "body_key": "Mars",
+      "position": "2000-01-01 00:00 UT, địa tâm, hoàng đạo nhiệt đới (of date, theo ghi chú pack); kinh độ 0–360°",
+      "old_value": 267.583333,
+      "old_sign": {
+        "index": 8,
+        "name": "Nhân Mã",
+        "deg_in_sign": 27.583333
+      },
+      "raw": {
+        "jpl_horizons": "2000-Jan-01 00:00:00.000     327.5754592  -1.0740062",
+        "findyourfate_row_token": "27AQ34",
+        "findyourfate_row_full": "Sa 01 06:39:52 09CP51 07SC17 01CP07 00SG58 27AQ34 25AR14 10TA24 14AQ47 03AQ11 11SG26 05LE04"
+      },
+      "source_values": {
+        "jpl_lon": 327.5754592,
+        "jpl_sign": {
+          "index": 10,
+          "name": "Bảo Bình",
+          "deg_in_sign": 27.575459
+        },
+        "fyf_lon_from_dm": 327.566667,
+        "fyf_sign": {
+          "index": 10,
+          "name": "Bảo Bình"
+        }
+      },
+      "diff_jpl_minus_pack": 59.9921262,
+      "diff_fyf_minus_jpl": -0.0087925,
+      "candidate": 327.583333,
+      "diff_jpl_minus_candidate": -0.0078738,
+      "classification": "LỆCH (pack sai cung 60° so JPL); ứng viên sửa khớp JPL trong 0,01° và cùng cung với nguồn 2",
+      "status": "ứng viên, chưa xác nhận chuyên môn",
+      "reason": "Pack lệch 60° so với JPL và nguồn 2 (cung gán sai, không phải sai số làm tròn). Ứng viên giữ phần phút cung của pack (27°35′ Bảo Bình = 327,583333; 10°24′ Kim Ngưu = 40,400000) và đổi cung theo raw; KHÔNG lấy số JPL làm giá trị thay."
+    },
+    {
+      "body": "Sao Mộc",
+      "body_key": "Jupiter",
+      "position": "2000-01-01 00:00 UT, địa tâm, hoàng đạo nhiệt đới (of date, theo ghi chú pack); kinh độ 0–360°",
+      "old_value": 25.233333,
+      "old_sign": {
+        "index": 0,
+        "name": "Bạch Dương",
+        "deg_in_sign": 25.233333
+      },
+      "raw": {
+        "jpl_horizons": "2000-Jan-01 00:00:00.000      25.2331086  -1.2647766",
+        "findyourfate_row_token": "25AR14",
+        "findyourfate_row_full": "Sa 01 06:39:52 09CP51 07SC17 01CP07 00SG58 27AQ34 25AR14 10TA24 14AQ47 03AQ11 11SG26 05LE04"
+      },
+      "source_values": {
+        "jpl_lon": 25.2331086,
+        "jpl_sign": {
+          "index": 0,
+          "name": "Bạch Dương",
+          "deg_in_sign": 25.233109
+        },
+        "fyf_lon_from_dm": 25.233333,
+        "fyf_sign": {
+          "index": 0,
+          "name": "Bạch Dương"
+        }
+      },
+      "diff_jpl_minus_pack": -0.0002244,
+      "diff_fyf_minus_jpl": 0.0002247,
+      "candidate": null,
+      "diff_jpl_minus_candidate": null,
+      "classification": "khớp trong dung sai tạm 0,01° (pack so JPL); nguồn 2 khớp trong độ phân giải 1′",
+      "status": "đối chiếu thủ công; không đề xuất sửa",
+      "reason": "Không đề xuất sửa; chênh lệch nằm trong dung sai tạm 0,01° so với JPL (pack làm tròn đến phút/giây cung)."
+    },
+    {
+      "body": "Sao Thổ",
+      "body_key": "Saturn",
+      "position": "2000-01-01 00:00 UT, địa tâm, hoàng đạo nhiệt đới (of date, theo ghi chú pack); kinh độ 0–360°",
+      "old_value": 10.4,
+      "old_sign": {
+        "index": 0,
+        "name": "Bạch Dương",
+        "deg_in_sign": 10.4
+      },
+      "raw": {
+        "jpl_horizons": "2000-Jan-01 00:00:00.000      40.4058374  -2.4472226",
+        "findyourfate_row_token": "10TA24",
+        "findyourfate_row_full": "Sa 01 06:39:52 09CP51 07SC17 01CP07 00SG58 27AQ34 25AR14 10TA24 14AQ47 03AQ11 11SG26 05LE04"
+      },
+      "source_values": {
+        "jpl_lon": 40.4058374,
+        "jpl_sign": {
+          "index": 1,
+          "name": "Kim Ngưu",
+          "deg_in_sign": 10.405837
+        },
+        "fyf_lon_from_dm": 40.4,
+        "fyf_sign": {
+          "index": 1,
+          "name": "Kim Ngưu"
+        }
+      },
+      "diff_jpl_minus_pack": 30.0058374,
+      "diff_fyf_minus_jpl": -0.0058374,
+      "candidate": 40.4,
+      "diff_jpl_minus_candidate": 0.0058374,
+      "classification": "LỆCH (pack sai cung 30° so JPL); ứng viên sửa khớp JPL trong 0,01° và cùng cung với nguồn 2",
+      "status": "ứng viên, chưa xác nhận chuyên môn",
+      "reason": "Pack lệch 30° so với JPL và nguồn 2 (cung gán sai, không phải sai số làm tròn). Ứng viên giữ phần phút cung của pack (27°35′ Bảo Bình = 327,583333; 10°24′ Kim Ngưu = 40,400000) và đổi cung theo raw; KHÔNG lấy số JPL làm giá trị thay."
+    },
+    {
+      "body": "Sao Thiên Vương",
+      "body_key": "Uranus",
+      "position": "2000-01-01 00:00 UT, địa tâm, hoàng đạo nhiệt đới (of date, theo ghi chú pack); kinh độ 0–360°",
+      "old_value": 314.783333,
+      "old_sign": {
+        "index": 10,
+        "name": "Bảo Bình",
+        "deg_in_sign": 14.783333
+      },
+      "raw": {
+        "jpl_horizons": "2000-Jan-01 00:00:00.000     314.7840519  -0.6584479",
+        "findyourfate_row_token": "14AQ47",
+        "findyourfate_row_full": "Sa 01 06:39:52 09CP51 07SC17 01CP07 00SG58 27AQ34 25AR14 10TA24 14AQ47 03AQ11 11SG26 05LE04"
+      },
+      "source_values": {
+        "jpl_lon": 314.7840519,
+        "jpl_sign": {
+          "index": 10,
+          "name": "Bảo Bình",
+          "deg_in_sign": 14.784052
+        },
+        "fyf_lon_from_dm": 314.783333,
+        "fyf_sign": {
+          "index": 10,
+          "name": "Bảo Bình"
+        }
+      },
+      "diff_jpl_minus_pack": 0.0007189,
+      "diff_fyf_minus_jpl": -0.0007186,
+      "candidate": null,
+      "diff_jpl_minus_candidate": null,
+      "classification": "khớp trong dung sai tạm 0,01° (pack so JPL); nguồn 2 khớp trong độ phân giải 1′",
+      "status": "đối chiếu thủ công; không đề xuất sửa",
+      "reason": "Không đề xuất sửa; chênh lệch nằm trong dung sai tạm 0,01° so với JPL (pack làm tròn đến phút/giây cung)."
+    },
+    {
+      "body": "Sao Hải Vương",
+      "body_key": "Neptune",
+      "position": "2000-01-01 00:00 UT, địa tâm, hoàng đạo nhiệt đới (of date, theo ghi chú pack); kinh độ 0–360°",
+      "old_value": 303.183333,
+      "old_sign": {
+        "index": 10,
+        "name": "Bảo Bình",
+        "deg_in_sign": 3.183333
+      },
+      "raw": {
+        "jpl_horizons": "2000-Jan-01 00:00:00.000     303.1752432   0.2351174",
+        "findyourfate_row_token": "03AQ11",
+        "findyourfate_row_full": "Sa 01 06:39:52 09CP51 07SC17 01CP07 00SG58 27AQ34 25AR14 10TA24 14AQ47 03AQ11 11SG26 05LE04"
+      },
+      "source_values": {
+        "jpl_lon": 303.1752432,
+        "jpl_sign": {
+          "index": 10,
+          "name": "Bảo Bình",
+          "deg_in_sign": 3.175243
+        },
+        "fyf_lon_from_dm": 303.183333,
+        "fyf_sign": {
+          "index": 10,
+          "name": "Bảo Bình"
+        }
+      },
+      "diff_jpl_minus_pack": -0.0080898,
+      "diff_fyf_minus_jpl": 0.0080901,
+      "candidate": null,
+      "diff_jpl_minus_candidate": null,
+      "classification": "khớp trong dung sai tạm 0,01° (pack so JPL); nguồn 2 khớp trong độ phân giải 1′",
+      "status": "đối chiếu thủ công; không đề xuất sửa",
+      "reason": "Không đề xuất sửa; chênh lệch nằm trong dung sai tạm 0,01° so với JPL (pack làm tròn đến phút/giây cung)."
+    },
+    {
+      "body": "Sao Diêm Vương",
+      "body_key": "Pluto",
+      "position": "2000-01-01 00:00 UT, địa tâm, hoàng đạo nhiệt đới (of date, theo ghi chú pack); kinh độ 0–360°",
+      "old_value": 251.433333,
+      "old_sign": {
+        "index": 8,
+        "name": "Nhân Mã",
+        "deg_in_sign": 11.433333
+      },
+      "raw": {
+        "jpl_horizons": "2000-Jan-01 00:00:00.000     251.4371500  10.8545444",
+        "findyourfate_row_token": "11SG26",
+        "findyourfate_row_full": "Sa 01 06:39:52 09CP51 07SC17 01CP07 00SG58 27AQ34 25AR14 10TA24 14AQ47 03AQ11 11SG26 05LE04"
+      },
+      "source_values": {
+        "jpl_lon": 251.43715,
+        "jpl_sign": {
+          "index": 8,
+          "name": "Nhân Mã",
+          "deg_in_sign": 11.43715
+        },
+        "fyf_lon_from_dm": 251.433333,
+        "fyf_sign": {
+          "index": 8,
+          "name": "Nhân Mã"
+        }
+      },
+      "diff_jpl_minus_pack": 0.003817,
+      "diff_fyf_minus_jpl": -0.0038167,
+      "candidate": null,
+      "diff_jpl_minus_candidate": null,
+      "classification": "khớp trong dung sai tạm 0,01° (pack so JPL); nguồn 2 khớp trong độ phân giải 1′",
+      "status": "đối chiếu thủ công; không đề xuất sửa",
+      "reason": "Không đề xuất sửa; chênh lệch nằm trong dung sai tạm 0,01° so với JPL (pack làm tròn đến phút/giây cung)."
+    }
+  ],
+  "summary": {
+    "readable_by_jpl": 10,
+    "readable_by_fyf": 10,
+    "within_tolerance_pack_vs_jpl": 8,
+    "mismatch": [
+      "Mars",
+      "Saturn"
+    ],
+    "candidates": {
+      "Mars": 327.583333,
+      "Saturn": 40.4
+    },
+    "note": "Moon (nguồn 2 − pack = −0,0167°) và Mars (nguồn 2 vs ứng viên = −0,0167°) vượt 0,01° nếu so trực tiếp với nguồn 2 vì độ phân giải 1′; so với JPL thì đều ≤ 0,01°."
+  }
+}

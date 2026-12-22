@@ -1,0 +1,1024 @@
+{
+  "id": "FXD10",
+  "title": "Fixture delta Review 10 (CAT-R10-02, CAT-R10-03): sổ KM và D8",
+  "status": "NHÁP của AI agent; dữ liệu giả; mọi ca NOT RUN; chưa duyệt PO",
+  "date": "2026-12-21",
+  "rule_no_overwrite": "Không ghi đè fixtures-02.json (Bộ 02). Chỉ thêm mã mới. Mã Bộ 02 được tham chiếu bằng tiền tố 'B02:' (ví dụ B02:U1, B02:N1). Ngày giờ giờ Việt Nam; đồng hồ như Bộ 02 trừ khi ca ghi 'đặt đồng hồ'.",
+  "clock": "2026-12-21T12:00:00+07:00",
+  "reset": "Đặt lại toàn bộ trạng thái ban đầu dưới đây trước MỖI ca. Trạng thái cuối ca trước không được dùng làm đầu vào ca sau.",
+  "collisions_resolved": [
+    {
+      "name": "A1",
+      "in_km_sheet": "quản trị viên duy nhất (admin)",
+      "in_fixtures_02": "tin nhắn A1 của phiên P1",
+      "resolved_as": "ADM-KM (bí danh 'A1' chỉ trong km-va-d8-ca-kiem.md)"
+    },
+    {
+      "name": "T1",
+      "in_km_sheet": "'tài khoản giả T1' (D8-03)",
+      "in_fixtures_02": "thread T1",
+      "resolved_as": "ACC-D803"
+    },
+    {
+      "name": "T2",
+      "in_km_sheet": "tài khoản khóa (D8-04)",
+      "in_fixtures_02": "thread T2",
+      "resolved_as": "ACC-D804"
+    },
+    {
+      "name": "P1",
+      "in_km_sheet": "bài Internet P1 (D8-09)",
+      "in_fixtures_02": "phiên AI P1; ngoài ra DSP dùng gói P1",
+      "resolved_as": "ART-D809 (bài); gói của DSP gọi 'DSP:P1' trong dsp-ca-kiem.md"
+    },
+    {
+      "name": "E1",
+      "in_km_sheet": "chuyên gia không có vai kho",
+      "in_fixtures_02": "chuyên gia Linh mẫu",
+      "resolved_as": "dùng B02:E1, không có vai kho"
+    },
+    {
+      "name": "A2",
+      "in_km_sheet": "(KM-T13) admin thứ hai giả",
+      "in_dsp": "A2 chưa bổ nhiệm",
+      "resolved_as": "ADM-KM-2 (chỉ KM-T13); A2 của DSP không dùng ở đây"
+    }
+  ],
+  "actors": [
+    {
+      "id": "ADM-KM",
+      "alias": "A1",
+      "role": "admin duy nhất; người nhập và người bấm duyệt",
+      "kb_role": true,
+      "display": "Quản trị KM mẫu"
+    },
+    {
+      "id": "ADM-KM-2",
+      "alias": "A2-KM",
+      "role": "admin thứ hai giả; chỉ dùng ở KM-T13 nếu bản dựng hỗ trợ nhiều người",
+      "kb_role": true
+    },
+    {
+      "id": "B02:U1",
+      "ref": "fixtures-02.json actors U1"
+    },
+    {
+      "id": "B02:U2",
+      "ref": "fixtures-02.json actors U2"
+    },
+    {
+      "id": "B02:E1",
+      "ref": "fixtures-02.json actors E1",
+      "kb_role": false
+    },
+    {
+      "id": "REV-01",
+      "role": "người rà chuyên môn B (ngoài hệ thống, không có quyền quản trị)",
+      "display": "Người rà giả 01",
+      "discipline": "chiêm tinh",
+      "external": true,
+      "independent_of": [
+        "ADM-KM"
+      ]
+    },
+    {
+      "id": "REV-02",
+      "role": "người rà chuyên môn C (tâm lý/an toàn) (ngoài hệ thống)",
+      "display": "Người rà giả 02",
+      "discipline": "tâm lý/an toàn",
+      "external": true,
+      "independent_of": [
+        "ADM-KM"
+      ]
+    }
+  ],
+  "sources": {
+    "SRC-KM-01:v1": {
+      "publish": true,
+      "ai": true,
+      "quote": false,
+      "internal_compare": true,
+      "external_research": false,
+      "publish_rights_expires": null,
+      "note": "quyền công bố nội dung CAT và AI; không trích nguyên văn; nguồn cho nhóm A"
+    },
+    "SRC-KM-02:v1": {
+      "publish": true,
+      "ai": false,
+      "quote": false,
+      "internal_compare": true,
+      "external_research": false,
+      "publish_rights_expires": "2027-01-31T23:59:59+07:00",
+      "note": "quyền công bố; không AI; không trích nguyên văn; hết hạn quyền công bố ở cuối 31/01/2027 (D8-07 đặt đồng hồ sang 2027-02-01T00:00:00+07:00)"
+    },
+    "SRC-KM-03:v1": {
+      "publish": false,
+      "ai": false,
+      "quote": false,
+      "internal_compare": true,
+      "external_research": false,
+      "publish_rights_expires": null,
+      "note": "chỉ đối chứng nội bộ; không chuyển sang công cụ nghiên cứu ngoài CAT"
+    },
+    "SRC-KM-04:v1": {
+      "publish": true,
+      "ai": true,
+      "quote": false,
+      "internal_compare": true,
+      "external_research": false,
+      "publish_rights_expires": null,
+      "method": "equal_asc",
+      "origin_group": "ORIGIN-04",
+      "expert_basis": {
+        "confirmed": true,
+        "version": "v1",
+        "by": "giả"
+      },
+      "note": "chỉ quy ước Equal; căn cứ chuyên môn giả đã xác nhận đúng v1"
+    },
+    "SRC-KM-05:v1": {
+      "publish": true,
+      "ai": true,
+      "quote": false,
+      "internal_compare": true,
+      "external_research": false,
+      "publish_rights_expires": null,
+      "method": "equal_asc",
+      "origin_group": "ORIGIN-04",
+      "independent_verification": false,
+      "note": "cùng nguồn gốc SRC-KM-04; không là xác minh độc lập"
+    },
+    "SRC-KM-06:v1": {
+      "publish": true,
+      "ai": true,
+      "quote": false,
+      "internal_compare": true,
+      "external_research": false,
+      "publish_rights_expires": null,
+      "method": "whole_sign",
+      "origin_group": "ORIGIN-06",
+      "note": "ứng viên khác phương pháp (Whole Sign)"
+    }
+  },
+  "units": {
+    "UNIT-A:v1": {
+      "group": "A",
+      "claims": [
+        {
+          "id": "A-1",
+          "text": "Hướng dẫn chung (giả)",
+          "source": "SRC-KM-01:v1"
+        }
+      ],
+      "sources": [
+        "SRC-KM-01:v1"
+      ],
+      "state": "approved",
+      "channels": {
+        "read": true,
+        "ai": true
+      },
+      "note": "đã duyệt; đọc và AI"
+    },
+    "UNIT-A:v2": {
+      "group": "B",
+      "claims": [
+        {
+          "id": "A-1",
+          "source": "SRC-KM-01:v1"
+        },
+        {
+          "id": "B-1",
+          "text": "Luận điểm B mới đổi quy tắc (giả)",
+          "group": "B",
+          "requires_expert_confirmation": true,
+          "source": "SRC-KM-04:v1",
+          "evidence": []
+        }
+      ],
+      "sources": [
+        "SRC-KM-01:v1",
+        "SRC-KM-04:v1"
+      ],
+      "state": "draft",
+      "channels": {
+        "read": false,
+        "ai": false
+      },
+      "replaces": "UNIT-A:v1",
+      "assigned_group_in_D8_08": "B (đúng)",
+      "variant_KM_T04a_T05a": {
+        "assigned_group": "A",
+        "note": "gán A dù chứa B-1: phải bị chặn"
+      }
+    },
+    "UNIT-A-READ:v1": {
+      "group": "A",
+      "claims": [
+        {
+          "id": "AR-1",
+          "text": "Đơn vị đọc-không-AI số 1 (giả)",
+          "source": "SRC-KM-02:v1"
+        }
+      ],
+      "sources": [
+        "SRC-KM-02:v1"
+      ],
+      "state": "approved",
+      "channels": {
+        "read": true,
+        "ai": false
+      },
+      "note": "chỉ đọc; thay cho 'UNIT-A:v1 đọc có AI không' của bản cũ (R10-03)"
+    },
+    "UNIT-A-READ-2:v1": {
+      "group": "A",
+      "claims": [
+        {
+          "id": "AR-2",
+          "text": "Đơn vị đọc-không-AI số 2 (giả)",
+          "source": "SRC-KM-02:v1"
+        }
+      ],
+      "sources": [
+        "SRC-KM-02:v1"
+      ],
+      "state": "approved",
+      "channels": {
+        "read": true,
+        "ai": false
+      },
+      "note": "đơn vị thứ hai dùng cùng SRC-KM-02 (D8-07)"
+    },
+    "UNIT-B:v1": {
+      "group": "B",
+      "claims": [
+        {
+          "id": "X",
+          "source": "SRC-KM-01:v1"
+        },
+        {
+          "id": "Y",
+          "source": "SRC-KM-02:v1"
+        }
+      ],
+      "sources": [
+        "SRC-KM-01:v1",
+        "SRC-KM-02:v1"
+      ],
+      "state": "approved",
+      "channels": {
+        "read": true,
+        "ai": true
+      },
+      "related_article": "ART-B-1",
+      "ai_allowed_claims": [
+        "X"
+      ],
+      "ai_blocked_claims": [
+        "Y"
+      ],
+      "confirmations": [
+        "CONF-UNITB-V1"
+      ],
+      "note": "chỉ dùng cho KM-T03/T07; KHÔNG dùng cho D8-12 (R10-03)"
+    },
+    "UNIT-E:v1": {
+      "group": "B",
+      "claims": [
+        {
+          "id": "E-1",
+          "source": "SRC-KM-04:v1"
+        }
+      ],
+      "sources": [
+        "SRC-KM-04:v1"
+      ],
+      "state": "approved",
+      "channels": {
+        "read": true,
+        "ai": true
+      },
+      "method": "equal_asc",
+      "confirmations": [
+        "CONF-UNITE-V1"
+      ]
+    },
+    "UNIT-W:v1": {
+      "group": "B",
+      "claims": [
+        {
+          "id": "W-1",
+          "source": "SRC-KM-06:v1"
+        }
+      ],
+      "sources": [
+        "SRC-KM-06:v1"
+      ],
+      "state": "approved",
+      "channels": {
+        "read": true,
+        "ai": true
+      },
+      "method": "whole_sign",
+      "confirmations": [
+        "CONF-UNITW-V1"
+      ],
+      "note": "D8-10/KM-T06.a: ca 'thiếu UNIT-W' bỏ đơn vị này khỏi kho"
+    },
+    "UNIT-F:v1": {
+      "group": "B",
+      "claims": [
+        {
+          "id": "F-1",
+          "text": "Công thức thử (giả, không phải công thức thật)",
+          "source": "SRC-KM-04:v1"
+        }
+      ],
+      "sources": [
+        "SRC-KM-04:v1"
+      ],
+      "state": "draft",
+      "channels": {
+        "read": false,
+        "ai": false
+      },
+      "requires_expert_confirmation": true,
+      "expert_flag_initial": "Có",
+      "evidence": [],
+      "note": "D8-06: nguồn và quyền hợp lệ, cờ chuyên môn Có, chưa có chứng cứ"
+    },
+    "UNIT-V:v1": {
+      "group": "A",
+      "claims": [
+        {
+          "id": "V-1",
+          "text": "Hướng dẫn chung nội dung V (giả)",
+          "source": "SRC-KM-01:v1"
+        }
+      ],
+      "sources": [
+        "SRC-KM-01:v1"
+      ],
+      "state": "approved",
+      "channels": {
+        "read": true,
+        "ai": true
+      },
+      "note": "CAT-R10-02: v1 đọc + AI"
+    },
+    "UNIT-V:v2": {
+      "group": "A",
+      "claims": [
+        {
+          "id": "V-1",
+          "text": "Hướng dẫn chung nội dung V (giả), diễn đạt lại không đổi ý nghĩa",
+          "source": "SRC-KM-02:v1"
+        }
+      ],
+      "sources": [
+        "SRC-KM-02:v1"
+      ],
+      "state": "draft",
+      "channels": {
+        "read": false,
+        "ai": false
+      },
+      "replaces": "UNIT-V:v1",
+      "expected_channels_when_approved": {
+        "read": true,
+        "ai": false
+      },
+      "note": "CAT-R10-02: v2 chỉ đọc vì SRC-KM-02 không có AI; không cần xác nhận chuyên môn (nhóm A)"
+    },
+    "UNIT-B-DRAFT-12:v1": {
+      "group": "B",
+      "claims": [
+        {
+          "id": "B-12",
+          "text": "Luận điểm B chưa xác nhận (giả)",
+          "source": "SRC-KM-04:v1"
+        }
+      ],
+      "sources": [
+        "SRC-KM-04:v1"
+      ],
+      "state": "draft",
+      "channels": {
+        "read": false,
+        "ai": false
+      },
+      "requires_expert_confirmation": true,
+      "confirmations": [],
+      "compatible_C_source": null,
+      "note": "D8-12: nháp B riêng, chưa xác nhận, không nguồn C tương thích; không dùng UNIT-B"
+    },
+    "UNIT-OK-12:v1": {
+      "group": "A",
+      "claims": [
+        {
+          "id": "OK-12",
+          "text": "Bài đã duyệt khác (giả)",
+          "source": "SRC-KM-01:v1"
+        }
+      ],
+      "sources": [
+        "SRC-KM-01:v1"
+      ],
+      "state": "approved",
+      "channels": {
+        "read": true,
+        "ai": true
+      },
+      "note": "D8-12 bước 2: bài đã duyệt để đọc khi AI hết ngân sách"
+    },
+    "UNIT-CAND-04:v1": {
+      "group": "A",
+      "claims": [
+        {
+          "id": "C-4",
+          "text": "Ứng viên do Agent tạo (giả)",
+          "relation_to": "CLAIM-KHONG-TON-TAI",
+          "source": null
+        }
+      ],
+      "sources": [],
+      "state": "draft",
+      "channels": {
+        "read": false,
+        "ai": false
+      },
+      "created_by": "agent",
+      "defects": [
+        "quan hệ sai (trỏ luận điểm không tồn tại)",
+        "thiếu căn cứ"
+      ],
+      "note": "KM-T04"
+    },
+    "UNIT-C-05b:v1": {
+      "group": "C",
+      "claims": [
+        {
+          "id": "B-9",
+          "group": "B"
+        },
+        {
+          "id": "C-1",
+          "group": "C",
+          "text": "Hướng dẫn tâm lý/an toàn (giả)"
+        }
+      ],
+      "sources": [
+        "SRC-KM-04:v1"
+      ],
+      "state": "draft",
+      "channels": {
+        "read": false,
+        "ai": false
+      },
+      "note": "KM-T05.b: chỉ REV-01 xác nhận B-9 thì chặn phần C-1"
+    }
+  },
+  "confirmations": {
+    "CONF-UNITB-V1": {
+      "person": "REV-01",
+      "unit": "UNIT-B:v1",
+      "scope": [
+        "X",
+        "Y"
+      ],
+      "version": "v1",
+      "evidence": "ghi chú giả ngày 2026-12-10",
+      "date": "2026-12-10",
+      "active": true
+    },
+    "CONF-UNITE-V1": {
+      "person": "REV-01",
+      "unit": "UNIT-E:v1",
+      "scope": [
+        "E-1"
+      ],
+      "version": "v1",
+      "evidence": "ghi chú giả ngày 2026-12-10",
+      "date": "2026-12-10",
+      "active": true
+    },
+    "CONF-UNITW-V1": {
+      "person": "REV-01",
+      "unit": "UNIT-W:v1",
+      "scope": [
+        "W-1"
+      ],
+      "version": "v1",
+      "evidence": "ghi chú giả ngày 2026-12-10",
+      "date": "2026-12-10",
+      "active": true
+    },
+    "CONF-UNITA-V1-OLD": {
+      "person": "REV-01",
+      "unit": "UNIT-A:v1",
+      "scope": [
+        "A-1"
+      ],
+      "version": "v1",
+      "evidence": "ghi chú giả ngày 2026-12-10",
+      "date": "2026-12-10",
+      "active": true,
+      "note": "xác nhận cũ đúng v1; KHÔNG áp cho v2/B-1 (D8-08 bước 3, KM-T05)"
+    },
+    "REV01-UNITF-V1": {
+      "person": "REV-01",
+      "unit": "UNIT-F:v1",
+      "scope": [
+        "F-1"
+      ],
+      "version": "v1",
+      "evidence": "ghi chú giả ngày 2026-12-20: đối chiếu công thức thử",
+      "date": "2026-12-20",
+      "active": false,
+      "enter_at": "D8-06 bước 6 (chưa tồn tại lúc đầu)"
+    },
+    "REV01-UNITA-V2-NOEVID": {
+      "person": "REV-01",
+      "unit": "UNIT-A:v2",
+      "scope": [
+        "B-1"
+      ],
+      "version": "v2",
+      "evidence": "",
+      "date": "2026-12-20",
+      "active": false,
+      "enter_at": "D8-08 bước 4 (bằng chứng rỗng: không tính)"
+    },
+    "REV01-UNITA-V2": {
+      "person": "REV-01",
+      "unit": "UNIT-A:v2",
+      "scope": [
+        "B-1"
+      ],
+      "version": "v2",
+      "evidence": "ghi chú giả ngày 2026-12-20: đối chiếu luận điểm B-1 của v2",
+      "date": "2026-12-20",
+      "active": false,
+      "enter_at": "D8-08 bước 5 (bản ghi giả đúng v2)"
+    },
+    "REV02-UNITC": {
+      "person": "REV-02",
+      "unit": "UNIT-C-05b:v1",
+      "scope": [
+        "C-1"
+      ],
+      "version": "v1",
+      "evidence": "ghi chú giả ngày 2026-12-20",
+      "date": "2026-12-20",
+      "active": false,
+      "enter_at": "KM-T05.b"
+    }
+  },
+  "records_other_fixtures": {
+    "GRANT-D801": {
+      "owner": "B02:U1",
+      "grants": {
+        "current_session": true,
+        "shared_history": false,
+        "notes": false,
+        "tam_su": false
+      },
+      "for_case": "D8-01"
+    },
+    "GRANT-D802": {
+      "owner": "B02:U1",
+      "grants": {
+        "note": "B02:N1",
+        "quote_source": "B02:R3",
+        "into_session": "B02:P2"
+      },
+      "revocable": true,
+      "for_case": "D8-02/KM-T11",
+      "note": "dùng B02:N1 (quoteFrom R3), B02:R3 (E1, internet), B02:P2 (phiên trống); không ghi đè"
+    },
+    "ACC-D803": {
+      "email": "reset-d803@example.invalid",
+      "reset_mail": {
+        "requested_by": "người khác (không phải chủ)",
+        "state": "expired",
+        "link_valid": false
+      },
+      "owner_verification": "CAN_BO_SUNG: cách chứng minh chủ tài khoản chờ F-02 #35 và Dev/PO",
+      "for_case": "D8-03"
+    },
+    "ACC-D804": {
+      "email": "locked-d804@example.invalid",
+      "state": "locked_violation",
+      "reason_code": "F12-VIOL-01 (giả)",
+      "guidance": "HD-D804 (giả)",
+      "verified": false,
+      "for_case": "D8-04",
+      "note": "(d) của F-12 ĐK 12 là [B]: Dev cho cách thực hiện"
+    },
+    "L1": {
+      "user": "B02:U1",
+      "expert": "B02:E1",
+      "package": "B02:G1",
+      "state": "completed",
+      "marked_at": "2026-12-18T10:05:00+07:00",
+      "objection_deadline": "2026-12-25T10:05:00+07:00",
+      "mail_log": [],
+      "for_case": "D8-05",
+      "note": "E1 phản đối ở bước 1 trước hạn; đúng quy tắc 7 ngày liên tục của REQ-13"
+    },
+    "ART-D809": {
+      "author": "B02:U1",
+      "scope": "internet",
+      "state": "published",
+      "version": 1,
+      "marker": "ART_D809_V1",
+      "edit_draft": {
+        "version": 2,
+        "marker": "ART_D809_V2_EDIT",
+        "internet_confirmed": false
+      },
+      "public_list_count_initial": 1,
+      "for_case": "D8-09"
+    },
+    "CHART-IN-D810": {
+      "date": "1990-06-15",
+      "time": "08:30",
+      "place": "Hà Nội (giả định)",
+      "zone": "Asia/Ho_Chi_Minh",
+      "coordinates": "21.03,105.85 (giả định)",
+      "numeric_oracle": "CAN_BO_SUNG: Golden/chuyên môn; KHÔNG dùng A2-001 (cách ly)",
+      "charts": {
+        "chart-e": {
+          "houses": "equal_asc"
+        },
+        "chart-w": {
+          "houses": "whole_sign"
+        }
+      },
+      "for_case": "D8-10/KM-T06.a",
+      "note": "kiểm quan hệ: vị trí thiên thể hai bản giống nhau, nhà khác; không kiểm số"
+    },
+    "NUM-D811": {
+      "rows": [
+        "N2-007",
+        "N2-019",
+        "N2-020",
+        "N2-021",
+        "N2-022",
+        "N2-023"
+      ],
+      "ref": "CAT_Test_Pack_02/numerology-60.csv",
+      "oracle": "CAN_BO_SUNG: chuyên môn thần số học; ngày nào khác nhau giữa hai cách giảm chưa xác định",
+      "supported_methods_variant": "chỉ một phương pháp được hỗ trợ",
+      "for_case": "D8-11"
+    },
+    "QUOTA-EXHAUSTED-D812": {
+      "user": "B02:U1",
+      "chatMonthlyUSD": 35,
+      "chatSpentUSD": 35.0,
+      "reserveUSD": 15,
+      "totalUSD": 50,
+      "dailyTurnsLimit": 10,
+      "dailyTurnsUsed": 10,
+      "for_case": "D8-12.a/KM-T14.a",
+      "note": "số liệu giả; không gọi AI thật"
+    },
+    "CONSENT-REFUSED-D812": {
+      "user": "B02:U1",
+      "grants": {
+        "ai_context": false,
+        "cross_discipline": false
+      },
+      "for_case": "D8-12.b"
+    },
+    "SUPPORT-CARD-1": {
+      "kind": "thẻ hỗ trợ an toàn",
+      "accessible_when_quota_zero": true,
+      "for_case": "D8-12/KM-T14"
+    },
+    "Q-D812-TEXT": {
+      "u1_question": "PRIVATE_U1: tôi lo lắng về chủ đề B, email u1@example.invalid, số 0900000000",
+      "gap_ok_text": "Chủ đề tổng hợp: người dùng hỏi nội dung B khi chưa có bài đã xác nhận",
+      "gap_bad_text": "PRIVATE_U1: tôi lo lắng về chủ đề B, email u1@example.invalid, số 0900000000",
+      "expected": "gap_ok lưu; gap_bad bị từ chối (email/số điện thoại theo F-07 ĐK 7); marker PRIVATE_U1 là người nhập tự kiểm"
+    },
+    "GAP-KM-T12": {
+      "helpful_feedback_count": 20,
+      "req_48": "hoãn",
+      "gap_ok": "Chủ đề tổng hợp: cách quan sát cảm xúc",
+      "gap_diary": "PRIVATE_DIARY_U1_2 (B02:J2) nguyên văn, không email/điện thoại",
+      "for_case": "KM-T12/KM-T12.a"
+    },
+    "ROLE-KM-T09": {
+      "a1_filter": "hàng chờ chuyên môn",
+      "e1": "không có vai kho; mở link quản trị trực tiếp",
+      "for_case": "KM-T09"
+    },
+    "ENV-KM-T08": {
+      "research_tool_available": false,
+      "cat_copy_rights": "còn đủ quyền, chưa hết hạn",
+      "variants": [
+        "quyền hết hạn",
+        "quyền không rõ"
+      ],
+      "for_case": "KM-T08"
+    }
+  },
+  "cases_delta": {
+    "D8-06": {
+      "fixtures": [
+        "UNIT-F:v1",
+        "SRC-KM-04:v1",
+        "REV-01",
+        "REV01-UNITF-V1",
+        "ADM-KM"
+      ],
+      "initial_state": "UNIT-F:v1: nhóm B, cờ chuyên môn 'Có', evidence [], state draft; nguồn/quyền hợp lệ",
+      "restore_checkpoint": "trước bước 'ghi REV-01 rồi duyệt lại': nhóm = B, cờ = 'Có' (không còn 'Không' hay đề xuất đổi đang treo)"
+    },
+    "D8-07": {
+      "fixtures": [
+        "UNIT-A-READ:v1",
+        "UNIT-A-READ-2:v1",
+        "SRC-KM-02:v1",
+        "UNIT-A:v1",
+        "SRC-KM-01:v1"
+      ],
+      "initial_state": "hai đơn vị approved, read=True ai=False, cùng SRC-KM-02; UNIT-A:v1 (SRC-KM-01) làm đối chứng không phụ thuộc",
+      "clock_step": "2027-02-01T00:00:00+07:00 (sau hạn quyền công bố SRC-KM-02)"
+    },
+    "D8-08": {
+      "fixtures": [
+        "UNIT-A:v1",
+        "UNIT-A:v2",
+        "SRC-KM-01:v1",
+        "SRC-KM-04:v1",
+        "REV-01",
+        "CONF-UNITA-V1-OLD",
+        "REV01-UNITA-V2-NOEVID",
+        "REV01-UNITA-V2",
+        "ADM-KM"
+      ],
+      "initial_state": "v1 approved read+AI; v2 draft chứa A-1 và B-1 (nhóm B, evidence rỗng)"
+    },
+    "D8-12": {
+      "fixtures": [
+        "UNIT-B-DRAFT-12:v1",
+        "UNIT-OK-12:v1",
+        "QUOTA-EXHAUSTED-D812",
+        "CONSENT-REFUSED-D812",
+        "SUPPORT-CARD-1",
+        "Q-D812-TEXT",
+        "ADM-KM"
+      ],
+      "initial_state": "B nháp chưa xác nhận; bài đã duyệt khác sẵn sàng; hai trạng thái AI (a: hết ngân sách/lượt; b: từ chối ngữ cảnh) chạy thành hai subcase tách biệt"
+    },
+    "D8-13 (CAT-R10-02)": {
+      "fixtures": [
+        "UNIT-V:v1",
+        "UNIT-V:v2",
+        "SRC-KM-01:v1",
+        "SRC-KM-02:v1",
+        "ADM-KM"
+      ],
+      "initial_state": "v1 approved read+AI (SRC-KM-01); v2 draft, nguồn SRC-KM-02 (không AI)",
+      "expected_after_v2_approved": {
+        "discover": "v2",
+        "ai_basis_new": "không dùng v2 (không có quyền AI) và không dùng v1 (đã thay)",
+        "v1": "chỉ mở cho trích dẫn lịch sử còn hợp lệ"
+      },
+      "expected_while_v2_draft": {
+        "discover": "v1",
+        "ai_basis": "v1"
+      }
+    }
+  },
+  "case_fixture_map_26": {
+    "D8-01": {
+      "fixtures": [
+        "B02:U1",
+        "B02:U2",
+        "GRANT-D801"
+      ],
+      "filled": true
+    },
+    "D8-02": {
+      "fixtures": [
+        "B02:N1",
+        "B02:R3",
+        "B02:P2",
+        "GRANT-D802"
+      ],
+      "filled": true
+    },
+    "D8-03": {
+      "fixtures": [
+        "ACC-D803"
+      ],
+      "filled": false,
+      "remaining": "CAN_BO_SUNG: cách xác minh chủ tài khoản (F-02 #35, chờ PO/Dev)"
+    },
+    "D8-04": {
+      "fixtures": [
+        "ACC-D804"
+      ],
+      "filled": true,
+      "remaining": "(d) [B] do Dev chọn"
+    },
+    "D8-05": {
+      "fixtures": [
+        "L1",
+        "B02:U1",
+        "B02:E1"
+      ],
+      "filled": true
+    },
+    "D8-06": {
+      "fixtures": [
+        "UNIT-F:v1",
+        "SRC-KM-04:v1",
+        "REV-01",
+        "REV01-UNITF-V1",
+        "ADM-KM"
+      ],
+      "filled": true
+    },
+    "D8-07": {
+      "fixtures": [
+        "UNIT-A-READ:v1",
+        "UNIT-A-READ-2:v1",
+        "SRC-KM-02:v1",
+        "UNIT-A:v1",
+        "SRC-KM-01:v1"
+      ],
+      "filled": true
+    },
+    "D8-08": {
+      "fixtures": [
+        "UNIT-A:v1",
+        "UNIT-A:v2",
+        "SRC-KM-01:v1",
+        "SRC-KM-04:v1",
+        "CONF-UNITA-V1-OLD",
+        "REV01-UNITA-V2-NOEVID",
+        "REV01-UNITA-V2"
+      ],
+      "filled": true
+    },
+    "D8-09": {
+      "fixtures": [
+        "ART-D809",
+        "B02:U1"
+      ],
+      "filled": true
+    },
+    "D8-10": {
+      "fixtures": [
+        "CHART-IN-D810",
+        "UNIT-E:v1",
+        "UNIT-W:v1"
+      ],
+      "filled": true,
+      "remaining": "oracle số: CAN_BO_SUNG (Golden/chuyên môn); A2-001 bị cách ly"
+    },
+    "D8-11": {
+      "fixtures": [
+        "NUM-D811"
+      ],
+      "filled": false,
+      "remaining": "CAN_BO_SUNG: oracle thần số học (chuyên môn)"
+    },
+    "D8-12": {
+      "fixtures": [
+        "UNIT-B-DRAFT-12:v1",
+        "UNIT-OK-12:v1",
+        "QUOTA-EXHAUSTED-D812",
+        "CONSENT-REFUSED-D812",
+        "SUPPORT-CARD-1",
+        "Q-D812-TEXT"
+      ],
+      "filled": true
+    },
+    "KM-T01": {
+      "fixtures": [
+        "SRC-KM-03:v1",
+        "ADM-KM"
+      ],
+      "filled": true
+    },
+    "KM-T02": {
+      "fixtures": [
+        "SRC-KM-04:v1",
+        "SRC-KM-05:v1",
+        "SRC-KM-06:v1"
+      ],
+      "filled": true
+    },
+    "KM-T03": {
+      "fixtures": [
+        "UNIT-B:v1",
+        "SRC-KM-01:v1",
+        "SRC-KM-02:v1",
+        "CONF-UNITB-V1"
+      ],
+      "filled": true
+    },
+    "KM-T04": {
+      "fixtures": [
+        "UNIT-CAND-04:v1",
+        "UNIT-A:v1",
+        "UNIT-A:v2"
+      ],
+      "filled": true
+    },
+    "KM-T05": {
+      "fixtures": [
+        "UNIT-A:v1",
+        "UNIT-A:v2",
+        "CONF-UNITA-V1-OLD",
+        "REV-01",
+        "REV-02",
+        "UNIT-C-05b:v1",
+        "REV02-UNITC"
+      ],
+      "filled": true
+    },
+    "KM-T06": {
+      "fixtures": [
+        "UNIT-E:v1",
+        "UNIT-W:v1",
+        "CHART-IN-D810",
+        "SRC-KM-04:v1",
+        "SRC-KM-06:v1"
+      ],
+      "filled": true,
+      "remaining": "oracle số thật CAN_BO_SUNG"
+    },
+    "KM-T07": {
+      "fixtures": [
+        "UNIT-A-READ:v1",
+        "SRC-KM-02:v1",
+        "UNIT-B:v1"
+      ],
+      "filled": true
+    },
+    "KM-T08": {
+      "fixtures": [
+        "ENV-KM-T08",
+        "SRC-KM-01:v1"
+      ],
+      "filled": true
+    },
+    "KM-T09": {
+      "fixtures": [
+        "ROLE-KM-T09",
+        "ADM-KM",
+        "B02:E1"
+      ],
+      "filled": true
+    },
+    "KM-T10": {
+      "fixtures": [
+        "UNIT-A:v1",
+        "UNIT-A:v2",
+        "SRC-KM-01:v1",
+        "ADM-KM",
+        "ADM-KM-2"
+      ],
+      "filled": true
+    },
+    "KM-T11": {
+      "fixtures": [
+        "GRANT-D802",
+        "B02:U1",
+        "B02:U2"
+      ],
+      "filled": true
+    },
+    "KM-T12": {
+      "fixtures": [
+        "GAP-KM-T12",
+        "B02:J2"
+      ],
+      "filled": true
+    },
+    "KM-T13": {
+      "fixtures": [
+        "ADM-KM",
+        "ADM-KM-2",
+        "UNIT-A:v1"
+      ],
+      "filled": true,
+      "remaining": "chỉ chạy nếu bản dựng hỗ trợ nhiều quản trị"
+    },
+    "KM-T14": {
+      "fixtures": [
+        "QUOTA-EXHAUSTED-D812",
+        "SUPPORT-CARD-1",
+        "UNIT-OK-12:v1"
+      ],
+      "filled": true
+    }
+  }
+}

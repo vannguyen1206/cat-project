@@ -1,0 +1,66 @@
+# BẢN LƯU LỊCH SỬ (2026-12-22): tập lệnh tạm có đầu ra khớp mẫu số cũ 58 và 35 của nguyen-nhan-goc-bo-du-lieu-02.md mục 3.
+# Nguyên văn từ dòng 3; md5 bản gốc dfb5a43e1a9eed59614ecd3b1c6583eb. Không dùng để kiểm mới: hai lỗi đếm ghi ở HUONG-DAN-TAI-LAP.md mục 4.
+import csv,json,unicodedata,re,datetime
+from zoneinfo import ZoneInfo
+B='CAT_Test_Pack_02/'
+# A2-014 gap, A2-004 invalid
+z=ZoneInfo('America/New_York')
+d=datetime.datetime(2000,4,2,2,30)
+rt=d.replace(tzinfo=z).astimezone(datetime.timezone.utc).astimezone(z).replace(tzinfo=None)
+print('A2-014 gap exists:',rt!=d)
+try: datetime.date(2001,2,29)
+except Exception as e: print('A2-004 invalid ok')
+# Numerology
+def red(n,keep=(11,22,33)):
+    while n>9 and n not in keep: n=sum(map(int,str(n)))
+    return n
+def digs(n): return sum(map(int,str(n)))
+r=list(csv.DictReader(open(B+'numerology-60.csv',encoding='utf-8-sig')))
+print(r[0].keys())
+M={c:(i%9)+1 for i,c in enumerate('ABCDEFGHIJKLMNOPQRSTUVWXYZ')}
+def norm(s):
+    s=unicodedata.normalize('NFD',s.upper().replace('Đ','D').replace('đ','D'))
+    s=''.join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r'[\s\-]','',s)
+bad=[];n_d=n_n=0;nm=[]
+def cmp(i,col,got,exp):
+    e=(exp or '').strip()
+    if str(got)!=e: bad.append((i,col,exp,got))
+for x in r:
+    i=x['id']
+    if x['birth_date'] and re.match(r'\d{4}-\d\d-\d\d$',x['birth_date']):
+        try: y,m,d=map(int,x['birth_date'].split('-')); datetime.date(y,m,d)
+        except Exception: nm.append((i,'invalid date',x['birth_date'])); continue
+        n_d+=1
+        seg=red(red(m)+red(d)+red(y)) ; 
+        cmp(i,'seg',seg,x['life_path_segmented'])
+        dire=red(digs(y)+digs(m)+digs(d)); cmp(i,'direct',dire,x['life_path_direct_variant'])
+        cmp(i,'bday_raw',d,x['birthday_raw'].lstrip('0') or '0') if x['birthday_raw'] else None
+        cmp(i,'bday_red',red(d),x['birthday_reduced_candidate'].lstrip('0'))
+        tr=x['life_path_trace']
+        # check trace arithmetic
+        mm=re.match(r'(\d+)\+(\d+)\+(\d+)=(\d+) → (\d+)',tr)
+        if mm:
+            a,b,c,s,rr=map(int,mm.groups())
+            if a+b+c!=s or red(s)!=rr or (a,b,c)!=(red(m),red(d),red(y)): bad.append((i,'trace',tr,(red(m),red(d),red(y))))
+        else: nm.append((i,'trace-unparsed',tr))
+    if x['birth_name']:
+        n_n+=1
+        nn=norm(x['birth_name'])
+        if x['normalized_candidate'] and nn!=x['normalized_candidate']: bad.append((i,'norm',x['normalized_candidate'],nn))
+        s=sum(M[c] for c in nn if c in M); 
+        if x['name_sum'] and str(s)!=x['name_sum']: bad.append((i,'name_sum',x['name_sum'],s))
+        if x['expression_candidate']: cmp(i,'expr',red(s),x['expression_candidate'])
+        if 'Y' not in nn and x['vowel_sum_no_Y']:
+            v=sum(M[c] for c in nn if c in 'AEIOU'); c_=sum(M[c] for c in nn if c not in 'AEIOU')
+            cmp(i,'vow',v,x['vowel_sum_no_Y']);cmp(i,'con',c_,x['consonant_sum_no_Y'])
+            cmp(i,'soul',red(v),x['soul_candidate']);cmp(i,'pers',red(c_),x['personality_candidate'])
+        if 'Y' in nn: nm.append((i,'Y-case soul/pers blank?',x['soul_candidate']+'|'+x['personality_candidate']))
+print('date rows',n_d,'name rows',n_n)
+print('mismatch',bad)
+print('notes',nm)
+import collections
+print(collections.Counter(x['group'] for x in r))
+diff=[x['id'] for x in r if x['life_path_segmented'] and x['life_path_segmented']!=x['life_path_direct_variant']]
+print('seg!=direct',diff)
+lp=sorted({x['life_path_segmented'] for x in r if x['life_path_segmented']});print(lp)

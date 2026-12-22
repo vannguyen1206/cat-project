@@ -1,0 +1,50 @@
+{
+  "purpose": "Synthetic fixtures only; not actual users or production knowledge. Reset between cases. Dates in Vietnam time unless explicitly UTC. Overrides in each case win.",
+  "clock": "2026-12-21T12:00:00+07:00",
+  "actors": [
+    {"id":"G","role":"guest"},
+    {"id":"U1","role":"member","display":"Lan mẫu","email":"u1@example.invalid","age18SelfDeclared":true,"privateMarker":"PRIVATE_U1"},
+    {"id":"U2","role":"member","display":"Minh mẫu","email":"u2@example.invalid","age18SelfDeclared":true,"privateMarker":"PRIVATE_U2"},
+    {"id":"U3","role":"member","email":"u3@example.invalid","state":"pending unless case says active"},
+    {"id":"E1","role":"expert","display":"Linh mẫu","email":"e1@example.invalid","state":"active"},
+    {"id":"E2","role":"expert","display":"An mẫu","email":"e2@example.invalid","state":"active"},
+    {"id":"AD","role":"admin"}
+  ],
+  "default_consent": "Private by default; no AI, cross-discipline comparison, reuse, publication or session-share grant unless setup explicitly grants the relevant permission. Login alone never grants those purposes.",
+  "charts": [
+    {"id":"C1","owner":"U1","scope":"private","discipline":"astrology","method":"tropical/whole_sign","inputRef":"A2-001","marker":"PRIVATE_BIRTH_U1","version":1,"fixture_result":"Only values recorded in A2-001 may be used as numeric reference; mock ASC, houses or chart wheel are not validated."},
+    {"id":"C2","owner":"U1","scope":"private","discipline":"astrology","method":"tropical/equal_asc","inputRef":"A2-001","version":2},
+    {"id":"C3","owner":"U2","scope":"private","marker":"PRIVATE_BIRTH_U2"},
+    {"id":"Nume1","owner":"U1","scope":"private","discipline":"numerology","lifePath":7,"meaning":"Fake fixture for text tests only; not computed oracle"}
+  ],
+  "articles":[
+    {"id":"KB1","version":1,"state":"approved_test_only","title":"Mặt Trăng và cách quan sát cảm xúc","discipline":"astrology","source":"K2-02","reviewer":"Duyệt mẫu","updated":"2026-12-01","thread":"T1"},
+    {"id":"KB2","state":"draft","title":"DRAFT_MARKER"},
+    {"id":"KB3","state":"withdrawn","title":"WITHDRAWN_MARKER"},
+    {"id":"KB4","state":"draft","sources":[]},
+    {"id":"KB5","state":"approved_test_only","discipline":"astrology","method":"equal_asc","source":"K2-05"}
+  ],
+  "threads":[
+    {"id":"T1","owner":"U1","scope":"internet","state":"published","chart":"C1","replies":[{"id":"R1","author":"U1","scope":"internet","text":"Tôi muốn hiểu thêm Mặt Trăng."},{"id":"R2","author":"U2","scope":"members","text":"MEMBER_ONLY_R2"},{"id":"R3","author":"E1","scope":"internet","text":"Trong truyền thống chiêm tinh, Mặt Trăng có thể gợi ý tự quan sát cảm xúc.","expertAtPosting":true},{"id":"R4","author":"U2","scope":"members","text":"MEMBER_ONLY_R4"}]},
+    {"id":"T2","owner":"U1","scope":"members","state":"published","title":"MEMBER_THREAD_T2"},
+    {"id":"T3","owner":"U1","scope":"private","state":"private","title":"PRIVATE_THREAD_T3"},
+    {"id":"T4","owner":"U1","scope":"internet","state":"hidden","title":"HIDDEN_T4"}
+  ],
+  "notes":[
+    {"id":"N1","owner":"U1","quoteFrom":"R3","ownText":"PRIVATE_NOTE_U1: muốn hỏi về cách xử lý cảm xúc"},
+    {"id":"N2","owner":"U2","quoteFrom":"R1","ownText":"PRIVATE_NOTE_U2"},
+    {"id":"N3","owner":"U1","quoteFrom":"A1","ownText":"Tự ghi lại điều muốn hỏi"},
+    {"id":"N4","owner":"U1","quoteFrom":"D1","ownText":"Cần hiểu nguồn lời chuyên gia"}
+  ],
+  "diaries":[{"id":"J1","owner":"U1","scope":"private","text":"PRIVATE_DIARY_U1. Đoạn a: Hôm nay công việc khó khăn. Đoạn b: Tôi muốn dành thời gian riêng."},{"id":"J2","owner":"U1","scope":"private","text":"PRIVATE_DIARY_U1_2"}],
+  "aiSessions":[{"id":"P1","owner":"U1","messages":[{"id":"A1","text":"PRIVATE_SESSION_U1. Câu trả lời giả lập."}]},{"id":"P2","owner":"U1","messages":[]}],
+  "packages":[{"id":"G1","expert":"E1","name":"Khám phá bản thân (mẫu)","priceVnd":150000,"durationMin":30,"handoverHours":24}],
+  "appointments":[
+    {"id":"B1","user":"U1","expert":"E1","package":"G1","state":"confirmed","chartUsed":"C1","date":"2026-12-22","start":"09:00","end":"09:30"},
+    {"id":"B2","user":"U1","expert":"E1","state":"completed","handover":"pending","chartUsed":"C1"},
+    {"id":"B3","user":"U2","expert":"E1","state":"pending"}
+  ],
+  "deliverables":[{"id":"D1","owner":"U1","expert":"E1","chartUsed":"C1","text":"SUMMARY_EXPERT_D1. Lời gốc giả lập."}],
+  "quota":{"dailyDefault":10,"chatMonthlyUSD":35,"reserveUSD":15,"totalUSD":50,"alerts":[50,75,90]},
+  "note":"Fixture IDs T1/R1 etc. for Pack 02 only. Map from old fixtures by explicit table. Case setup overrides the initial fixture, e.g. if a case says B1 completed or R1 now members. Do not treat approved_test_only as genuine publication authority."
+}

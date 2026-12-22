@@ -26,7 +26,7 @@ flowchart TD
   K2 --> A
   C --> C1[Danh sách chủ đề] --> C2[Chủ đề và phản hồi]
   C --> C3[Đăng câu hỏi kèm lá số]
-  E --> E1[Danh sách chuyên gia] --> E2[Hồ sơ và gói] --> E3[Chọn giờ, gửi yêu cầu đặt lịch]
+  E --> E1[Danh sách chuyên gia] --> E2[Hồ sơ và gói] --> E3[Soạn yêu cầu: nhu cầu, giờ ưu tiên] --> E4[Chuyên gia phản hồi, hai bên đồng thuận] --> E5[Hoàn tất gói, lịch chính thức]
   P --> P1[Tổng quan: đối chiếu 2 kết quả]
   P --> P2[Tâm sự: nhật ký riêng]
   P --> P3[Lĩnh vực: Chiêm tinh, Thần số]
@@ -51,7 +51,7 @@ flowchart TD
 | Khách | Đọc bài Khám phá; đọc bài Cộng đồng phạm vi Internet (không thấy phản hồi thành viên, số đếm gộp hay đoạn xem trước của chúng); xem chuyên gia và gói (không có email, điện thoại, lịch); bấm hành động cần đăng nhập (đăng bài, trả lời, hữu ích, ghi chú, hỏi AI, liên hệ, đặt lịch) → màn "Đăng nhập để tiếp tục" → đăng ký (xác nhận email, đủ 18 tuổi, chính sách) hoặc đăng nhập → quay về **đúng đích**, không tự gửi hay đặt lịch (REQ-34, 02) | Chưa có dữ liệu riêng; khi tới chủ đề thành viên: hệ thống kiểm tra lại quyền sau đăng nhập |
 | Người dùng, hành trình lõi | Lập lá số → đăng câu hỏi (xem trước dữ liệu công khai) → nhận phản hồi → lưu thành ghi chú (trích dẫn có nguồn + lời mình) → hỏi tiếp AI → đặt lịch chuyên gia kèm ghi chú đã chọn → nhận tổng kết → lưu tổng kết thành ghi chú → đối chiếu hai kết quả ở Tổng quan | Quyền theo mục đích khi: đăng công khai, AI dùng dữ liệu, chia sẻ cho chuyên gia, đối chiếu, đóng góp |
 | Người dùng, an toàn | Gõ điều đáng lo rồi bấm gửi → thẻ hỗ trợ khẩn cấp hiện ngay; lưu nháp thì không (REQ-20) | Không quét nháp |
-| Chuyên gia | Nhận lời mời → tạo hồ sơ, gói → chờ bật → đăng khung giờ → xác nhận/từ chối → buổi → đánh dấu đã diễn ra → nhập tổng kết trước hạn | Chỉ thấy phần được chia sẻ; đóng ngay sau bàn giao |
+| Chuyên gia | Nhận lời mời → tạo hồ sơ, gói → chờ bật → đăng khung giờ → phản hồi yêu cầu (nhận, đề xuất khác, hỏi làm rõ, từ chối) → khách đồng thuận và hoàn tất gói → buổi → đánh dấu đã diễn ra → nhập tổng kết trước hạn | Chỉ thấy phần được chia sẻ; đóng ngay sau bàn giao |
 | Quản trị viên | Mời chuyên gia → duyệt hồ sơ → nhập/duyệt tài liệu → kiểm duyệt báo cáo → xử lý lịch "Cần kiểm tra/Cần xử lý" → xem số liệu → ghi khoảng trống tri thức | Chỉ thấy phạm vi CON-11 |
 
 ## 5. Danh mục màn hình (Screen Inventory)
@@ -77,23 +77,23 @@ flowchart TD
 | S-17 | Đăng câu hỏi kèm lá số: chọn phạm vi (mặc định Thành viên CAT; Internet phải chọn riêng, có cảnh báo, xem trước đúng dữ liệu khách nhận, trường sinh bị ẩn), nháp; đổi phạm vi (mở rộng cần xem trước và xác nhận lại) | Người dùng | REQ-04, 45 | P0 |
 | S-18 | Chủ đề và phản hồi (nhãn chuyên gia, **phạm vi cạnh nút gửi và trên từng phản hồi**, báo cáo, lưu thành ghi chú, đánh dấu hữu ích; khách chỉ thấy phần Internet) | Tất cả | REQ-05, 17, 46 | P0 |
 | S-19 | Danh sách chuyên gia, lọc theo bộ môn, tên, giá | Khách, Người dùng | REQ-11 | P0 |
-| S-20 | Hồ sơ chuyên gia và gói dịch vụ (trường đã công bố; nút đặt lịch yêu cầu đăng nhập) | Khách, Người dùng | REQ-11, 42 | P0 |
-| S-21 | Đặt lịch: chọn gói, giờ, ghi chú đính kèm, chọn dữ liệu chia sẻ | Người dùng | REQ-13, 26, 45 | P0 |
-| S-22 | Lịch hẹn của tôi: trạng thái, đường dẫn họp, phản đối trong 7 ngày, báo vắng | Người dùng | REQ-13, 14, 25 | P0 |
+| S-20 | Hồ sơ chuyên gia và gói dịch vụ (trường đã công bố; nút "Gửi yêu cầu đặt lịch" cần đăng nhập, rồi về S-21; không có nút mua; người đang nghỉ nhận lịch thì không có nút) | Khách, Người dùng | REQ-11, 42 | P0 |
+| S-21 | Đặt lịch: **soạn yêu cầu** (nhu cầu, 1–3 giờ ưu tiên, gói quan tâm tùy chọn, ghi chú đính kèm đã xem trước); dữ liệu hồ sơ chỉ chọn sau khi có lịch chính thức; mua gói chỉ mở sau khi chuyên gia và khách đồng thuận (Review 12, đề xuất, xem CH-07) | Người dùng | REQ-13, 26, 45 | P0 |
+| S-22 | Lịch của tôi: tách "Đề nghị" và "Lịch đã xác nhận" (đề xuất Review 12); trạng thái, đường dẫn họp, phản đối trong 7 ngày, báo vắng | Người dùng | REQ-13, 14, 25 | P0 |
 | S-23 | Xem tổng kết đã bàn giao (lưu thành ghi chú, hỏi tiếp, xóa) | Người dùng | REQ-14, 23 | P0 |
 | S-24 | Quyền riêng tư: các quyền theo mục đích, thu hồi, xóa lá số/ghi chú/phiên/Tâm sự/tài khoản | Người dùng | REQ-18, 45, CON-04 | P0 |
-| S-27 | Đăng nhập để tiếp tục (giữ đích quay về, hiện rõ "sẽ không tự gửi") | Khách | REQ-02, 34 | P0 |
+| S-27 | Đăng nhập để tiếp tục (giữ đích quay về, hiện rõ "sẽ không tự gửi"; bấm đặt lịch thì về S-21, xem hồ sơ thì về S-20; đích mất quyền thì báo và có đường về danh sách hoặc Khám phá) | Khách | REQ-02, 34 | P0 |
 | S-28 | Nội dung không khả dụng (bị ẩn, xóa, thu hẹp, hoặc không đủ quyền; không lộ lý do chi tiết) | Tất cả | REQ-18, 34 | P0 |
 | S-25 | Thông tin hỗ trợ khẩn cấp (luôn truy cập được, không cần AI) | Tất cả | REQ-20, CON-15 | P0 |
 | S-29 | Xác nhận mở rộng phạm vi bài lên Internet, và xem trước, xác nhận lại khi sửa nội dung hoặc phần lá số của mục đang công khai (mục bị đưa về Thành viên đến khi xác nhận) và xác nhận riêng cho phản hồi cũ | Người dùng | REQ-04, 05, 45 | P0 |
 | S-26 | Thông báo email (mẫu) và trang đích sau khi mở liên kết (kiểm tra lại quyền) | Tất cả | REQ-27 | P0 |
 | S-30 | Chuyên gia: hồ sơ, gói, khung giờ | Chuyên gia | REQ-12, 42, 13 | P0 |
-| S-31 | Chuyên gia: yêu cầu đặt lịch, xác nhận/từ chối, đường dẫn họp | Chuyên gia | REQ-13, 25 | P0 |
+| S-31 | Chuyên gia: yêu cầu cần phản hồi (nhận theo yêu cầu, đề xuất khác, hỏi làm rõ, từ chối), lịch sắp tới, đường dẫn họp | Chuyên gia | REQ-13, 25 | P0 |
 | S-32 | Chuyên gia: danh sách bàn giao, soạn và gửi tổng kết (khóa khi bị ngưng hoặc mất quyền) | Chuyên gia | REQ-14, 26, 50d | P0 |
 | S-40 | Quản trị: mời và bật chuyên gia, tạm ngưng | Quản trị | REQ-12 | P0 |
 | S-41 | Quản trị: kho tri thức (nhập, duyệt, ngừng dùng, thu hồi) | Quản trị | REQ-16 | P0 |
 | S-42 | Quản trị: báo cáo nội dung, ẩn/xóa/khóa, báo lý do | Quản trị | REQ-17 | P0 |
-| S-43 | Quản trị: lịch tối thiểu, hàng "Cần kiểm tra" và "Cần xử lý", đếm ngược 48 giờ | Quản trị | REQ-13, 50 | P0 |
+| S-43 | Quản trị: hàng việc điều phối (nhận việc, chuyển người, cập nhật, chuyển cấp, "Chờ phân công" kèm mốc; đề xuất Review 12), lịch tối thiểu, hàng "Cần kiểm tra" và "Cần xử lý", đếm ngược 48 giờ | Quản trị | REQ-13, 50 | P0 |
 | S-44 | Quản trị: lượt AI, chi phí thực tế, ngân sách, cấp thêm lượt | Quản trị | REQ-29, CON-05, 14 | P0 |
 | S-45 | Quản trị: số liệu Phụ lục A | Quản trị | REQ-30 | P0 |
 | S-46 | Quản trị: danh sách khoảng trống tri thức (nhập tay) | Quản trị | REQ-47 | PL |
@@ -122,7 +122,7 @@ sequenceDiagram
   U->>AI: Hỏi tiếp từ ghi chú, chọn phần gửi
   Note over AI: Kiểm tra quyền lúc gửi, không gửi toàn bộ lịch sử
   AI-->>U: Trả lời có nhãn AI, nhắc tham khảo
-  U->>X: Đặt lịch, đính kèm ghi chú đã chọn, chọn dữ liệu chia sẻ
+  U->>X: Gửi yêu cầu đặt lịch, đính kèm ghi chú đã chọn và xem trước (dữ liệu hồ sơ chỉ chia sẻ sau khi có lịch chính thức)
   X-->>U: Tổng kết bàn giao (ghi phiên bản lá số)
   U->>N: Lưu tổng kết thành ghi chú
   U->>H: Tổng quan: đặt cạnh hai kết quả, ghi điều muốn hỏi tiếp
@@ -156,10 +156,10 @@ Xem sơ đồ trạng thái ở `data.md` mục 7 (hai máy trạng thái tách 
 | Lỗi | Nói chuyện gì xảy ra, dữ liệu còn an toàn không, thử lại; luôn có đường vào hỗ trợ | "Không lưu được. Nội dung của bạn vẫn ở trên màn hình." |
 | Thiếu quyền | Nói rõ quyền nào đang tắt, bật ở đâu, bật thì gì xảy ra | "AI chưa được dùng ngày sinh của bạn. Bật trong Quyền riêng tư." |
 | Hết lượt cá nhân (CON-15) | Ba thông điệp khác nhau cho ba nguyên nhân; vẫn tra cứu, xem lịch sử, xem hỗ trợ | "Bạn đã dùng hết 10 lượt hôm nay. Lượt mới từ 0 giờ." |
-| Hết ngân sách chung | Khác với hết lượt cá nhân | "Hôm nay AI tạm nghỉ. Bạn vẫn đọc bài và xem hồ sơ được." |
+| Hết ngân sách chung | Khác với hết lượt cá nhân | "AI đang tạm dừng. Bạn vẫn đọc bài và xem hồ sơ được." (chữ đề xuất Review 12, chờ PO) |
 | Lỗi dịch vụ AI | Khác hai loại trên; lượt không bị trừ | "AI đang gặp sự cố. Lượt của bạn không bị trừ." |
 | Nội dung đã mất nguồn | Phần trích ẩn, lời mình giữ (REQ-23) | "Phần trích không còn khả dụng. Ghi chú của bạn vẫn còn." |
-| Chuyên gia bị tạm ngưng | Lịch ở "Cần xử lý", thông báo 48 giờ, không nhập tổng kết | Báo ở S-22 và S-32 |
+| Chuyên gia bị tạm ngưng | Lịch **chưa diễn ra** ở "Cần xử lý": điều phối hủy hoặc tiếp tục, **không có mốc 48 giờ**. Phiên **đã diễn ra** còn nợ bàn giao: "Cần xử lý" với mốc **48 giờ từ lần chuyển đầu** (giữ mốc ban đầu nếu đã ở "Cần xử lý"). Không nhập tổng kết (REQ-50d; đối chiếu R28-N3, 22/12/2026) | Báo ở S-22 và S-32 |
 
 ## 8. Hệ thống thiết kế cơ bản [Đề xuất]
 - **Cảm giác:** gần gũi, đáng tin, hiện đại (CON-08): nền sáng ấm, chữ lớn dễ đọc, góc bo vừa, nhiều khoảng trắng, không dùng hình ảnh bói toán rườm rà.

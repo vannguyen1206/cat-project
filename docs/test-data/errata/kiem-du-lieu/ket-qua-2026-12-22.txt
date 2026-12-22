@@ -1,0 +1,35 @@
+Chạy lúc (UTC): 2026-12-22T02:37:04Z
+Python: 3.13.18 | tzdb hệ thống: 2026e (pack ghi 2026c)
+Đầu vào: test-data/CAT_Test_Pack_02/astrology-40.csv f70d494c84d082bc22f3bafe9bde5791
+Đầu vào: test-data/CAT_Test_Pack_02/numerology-60.csv 4d74ebd458507340ec4a4ec927c38552
+Đầu vào: test-data/CAT_Test_Pack_02/house-boundary-16.csv edf097c38c30394985312aa21052b5d7
+Đầu vào: test-data/CAT_Test_Data_01/house-vectors.json c77e788ed538274cfdb6d6ed71a78b17
+Đầu vào: test-data/bang-112-delta-hien-hanh.csv 77da14660ae714b7dd9d27fb21020001
+KHOP UTC: so expected_utc | 31/31 ca; không so (không có UTC xác định): A2-004,A2-006,A2-007,A2-008,A2-011,A2-014,A2-025,A2-026,A2-027
+KHOP A2-014 giờ 02:30 2000-04-02 New York không tồn tại
+KHOP A2-004 29/02/2001 không hợp lệ
+KHOP Thần số học theo ngày (life path tách/gộp, birthday) | 57 ca có ngày tính được
+KHOP Thần số học theo tên (tổng, expression, nguyên âm/phụ âm không Y) | 33 ca có tên
+KHOP Chia nhà H2 (16) + H (12) | 28/28
+KHOP Đổi cung floor(lon/30) cho 4 giá trị Sao Hỏa/Sao Thổ (pack và ứng viên, không là Golden)
+KHOP bang-112 hiện hành 72/26/7/5/1/1, 19 Du_ve nhờ ĐK mới | 112 dòng; {'Baseline_F01': 5, 'Mot_phan': 26, 'Thieu': 1, 'Du_ve': 72, 'Cho_quyet_dinh': 7, 'Hoan': 1}; Du_ve nhờ ĐK mới=19
+TỔNG: mọi kiểm KHỚP
+
+--- liet_ke_id_mau_so.py ---
+== NGÀY ==
+MỚI, dòng có ngày: 60 | N2-001..060
+CŨ, dòng có ngày (thực ra: ngày có thật): 58 | N2-001..053, 055, 057..060
+  có ở mới, không ở cũ: 2 | N2-054, 056
+MỚI, ca tính được (có life path trong pack): 57 | N2-001..053, 057..060
+  58 cũ trừ 57 mới: 1 | N2-055
+  ba ca không tính: 3 | N2-054..056
+  58 cũ trừ đủ ba ca đó, theo ID: 57 | N2-001..053, 057..060
+  58 - 3 theo số học = 55 (trừ trùng N2-054, 056)
+== TÊN ==
+MỚI, dòng có trường tên: 37 | N2-024..060
+CŨ, dòng tên đã đếm: 35 | N2-024..053, 055, 057..060
+  có ở mới, không ở cũ: 2 | N2-054, 056
+MỚI, ca có tổng chữ trong pack: 33 | N2-024..056
+  chỉ ở cũ (đếm nhưng không có gì để so): 4 | N2-057..060
+  chỉ ở mới (cũ bỏ sót): 2 | N2-054, 056
+  cũ thực sự so được tổng chữ: 31 | N2-024..053, 055

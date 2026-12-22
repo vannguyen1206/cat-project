@@ -1,6 +1,6 @@
 # Ma trận phủ MVP: yêu cầu, tính năng, trạng thái đặc tả, khoảng trống
 
-**Trạng thái:** Bản nháp (2026-12-20, vòng 5). **Không phải tài liệu đã duyệt**; PO chỉ duyệt từng đặc tả tính năng. Ma trận này chỉ nói yêu cầu nào đã có chỗ ở, chỗ nào còn thiếu tính năng.
+**Trạng thái:** Bản nháp (cập nhật 2026-12-21, vòng 6–7; các mục cũ ở phần 3 và 4 là LỊCH SỬ, không còn hiệu lực). **Không phải tài liệu đã duyệt**; PO chỉ duyệt từng đặc tả tính năng. Ma trận này chỉ nói yêu cầu nào đã có chỗ ở, chỗ nào còn thiếu tính năng.
 **Phạm vi pilot (PO đã chọn, giữ nguyên):** tất cả P0, cộng REQ-31, REQ-32, REQ-34, REQ-47. Các dòng P1, P2 còn lại **không** thuộc pilot, không mở lại. Ngân sách 35 + 15 USD, 10 lượt AI mỗi ngày, cảnh báo 50/75/90% giữ nguyên.
 **Quy tắc mã:** giữ F-01..F-08 đã đề xuất ở F-01; tính năng mới lấy mã kế tiếp F-09..F-14. Mã mới là **đề xuất**, PO có thể gộp hoặc tách.
 
@@ -9,19 +9,19 @@
 | Mã | Tên | Trạng thái đặc tả | Ghi chú |
 |---|---|---|---|
 | F-01 | Khám phá có nguồn | **Đã duyệt đặc tả nghiệp vụ** (md5 `dde8720b…`, 2026-12-20); chưa Hoàn thành | còn ca [B] chờ F-03, F-06, F-07, đo lường |
-| F-02 | Tài khoản, đăng nhập, quay lại đúng đích, đồng ý theo mục đích | Bản nháp bản 2, đã rà soát độc lập lần 1 (CẦN SỬA, đã sửa), chờ kiểm lại; **PO chưa duyệt** | bản mẫu có; 4 câu hỏi PO |
-| F-03 | Đọc Cộng đồng theo phạm vi, lọc từng phản hồi, vào từ Khám phá | Bản nháp 1, rà soát R-04 CẦN SỬA (`F-03-doc-cong-dong-theo-pham-vi.md`) | VIS-01, 02, 04; kiểm đầu cuối của F-01 #2, #9 |
-| F-04 | Đăng bài kèm lá số, trả lời, xem trước, sửa, thu hẹp và xác nhận lại | Bản nháp 1, R-04 CẦN SỬA | VIS-03, 05, 07; cần lá số tối thiểu từ F-08 hoặc dữ liệu giả |
-| F-05 | Lưu phản hồi hoặc câu trả lời AI thành ghi chú, mất nguồn, quay lại sau một tuần | Bản nháp (xem tệp tính năng; rà soát R-05: CẦN SỬA) | REQ-06, 07 (phần ghi chú), 23, 51 |
-| F-06 | Hỏi AI theo bài hoặc phiên, hỏi tiếp từ ghi chú, xem trước theo đích, hạn mức, an toàn, hỗ trợ khẩn cấp | Bản nháp (xem tệp tính năng; rà soát R-05: CẦN SỬA) | REQ-08, 19, 20, 24, 35, 37, 38 (tối thiểu), 39, 46; CON-05, 12, 14, 15 |
-| F-07 | Quản trị tri thức: nhập, sửa, duyệt, nguồn, phiên bản, thu hồi, khoảng trống thủ công | Bản nháp (xem tệp tính năng; rà soát R-05: CẦN SỬA) | REQ-16, 47; CON-09, 11 |
-| F-08 | Lập lá số theo phương pháp, bản đồ vòng tròn tối thiểu, bản riêng cho mỗi phương pháp | chưa soạn (CH-02 đã ở Requirements 3.3 nháp) | REQ-03, 21, 22, 33 (phần tính), 40, 41; Golden Dataset còn là **kế hoạch** |
-| **F-09** (mới) | Hồ sơ: ba phần (Lĩnh vực, Tổng quan cơ bản, Tâm sự cơ bản), lịch sử phiên bản, danh sách kết quả của tôi | Bản nháp (xem tệp tính năng; rà soát R-05: CẦN SỬA) | REQ-10, 31, 32, 33 (phần hiển thị), 41 (xem lại); S-06..S-08, S-11 |
-| **F-10** (mới) | Chuyên gia: lời mời, hồ sơ, gói, danh sách và tìm kiếm cho khách và người dùng; tạm ngưng | Bản nháp (xem tệp tính năng; rà soát R-05: CẦN SỬA) | REQ-11, 12, 42; VIS-06; S-19, S-20, S-30; đăng nhập của chuyên gia dùng F-02 |
-| **F-11** (mới) | Đặt lịch, trạng thái lịch hẹn, phản đối, bàn giao tổng kết, chia sẻ dữ liệu theo buổi, thư thông báo lịch | Bản nháp (xem tệp tính năng; rà soát R-05: CẦN SỬA) | REQ-13, 14, 25, 26, 27, 50; REQ-44 (P1) ngoài pilot, chỉ xử lý vắng mặt tối thiểu |
-| **F-12** (mới) | Báo cáo nội dung, kiểm duyệt, ẩn, xóa theo quy trình, tên hiển thị giả mạo | Bản nháp (xem tệp tính năng; rà soát R-05: CẦN SỬA) | REQ-17; CON-11; VIS-04 (phần quản trị) |
-| **F-13** (mới) | Xóa lá số, ghi chú, phiên AI, Tâm sự và tài khoản; thời hạn xử lý; ảnh hưởng nội dung liên quan | Bản nháp (xem tệp tính năng; rà soát R-05: CẦN SỬA) | REQ-18, 23 (phần xóa), CON-04; S-24 (nút xóa); **hiện chưa có chủ** |
-| **F-14** (mới) | Quản trị vận hành: hạn mức lượt AI, ngân sách và cảnh báo 50/75/90%, đo lường theo Phụ lục A | Bản nháp (xem tệp tính năng; rà soát R-05: CẦN SỬA) | REQ-29, 30; CON-05, 10, 14, 17; S-44, S-45 |
+| F-02 | Tài khoản, đăng nhập, quay lại đúng đích, đồng ý theo mục đích | R-08 CẦN SỬA, đã sửa tiếp, chưa rà lại; PO chưa duyệt | bản mẫu có; 4 câu hỏi PO |
+| F-03 | Đọc Cộng đồng theo phạm vi, lọc từng phản hồi, vào từ Khám phá | AI rà lần 5–6: ĐƯỢC mức đặc tả (còn Nhẹ); PO chưa duyệt | VIS-01, 02, 04; kiểm đầu cuối của F-01 #2, #9 |
+| F-04 | Đăng bài kèm lá số, trả lời, xem trước, sửa, thu hẹp và xác nhận lại | AI rà lần 5–6: ĐƯỢC mức đặc tả (còn Nhẹ); PO chưa duyệt | VIS-03, 05, 07; cần lá số tối thiểu từ F-08 hoặc dữ liệu giả |
+| F-05 | Lưu phản hồi hoặc câu trả lời AI thành ghi chú, mất nguồn, quay lại sau một tuần | AI rà lần 5–6: ĐƯỢC mức đặc tả (còn Nhẹ); PO chưa duyệt | REQ-06, 07 (phần ghi chú), 23, 51 |
+| F-06 | Hỏi AI theo bài hoặc phiên, hỏi tiếp từ ghi chú, xem trước theo đích, hạn mức, an toàn, hỗ trợ khẩn cấp | Bản 3 (6439bc39…); rà R-07: ĐƯỢC ở mức đặc tả (AI, còn Nhẹ); CH-03 chờ PO; PO chưa duyệt | REQ-08, 19, 20, 24, 35, 37, 38 (tối thiểu), 39, 46; CON-05, 12, 14, 15 |
+| F-07 | Quản trị tri thức: nhập, sửa, duyệt, nguồn, phiên bản, thu hồi, khoảng trống thủ công | AI rà lần 5–6: ĐƯỢC mức đặc tả (còn Nhẹ); PO chưa duyệt | REQ-16, 47; CON-09, 11 |
+| F-08 | Lập lá số theo phương pháp, bản đồ vòng tròn tối thiểu, bản riêng cho mỗi phương pháp | Bản 3 (9fc138be…); R-07 ĐƯỢC ở mức đặc tả (AI); Golden Dataset chuyên môn chưa có; PO chưa duyệt | REQ-03, 21, 22, 33 (phần tính), 40, 41; Golden Dataset còn là **kế hoạch** |
+| **F-09** (mới) | Hồ sơ: ba phần (Lĩnh vực, Tổng quan cơ bản, Tâm sự cơ bản), lịch sử phiên bản, danh sách kết quả của tôi | Bản 3 (0db61f7f…); R-07 ĐƯỢC ở mức đặc tả (AI); PO chưa duyệt | REQ-10, 31, 32, 33 (phần hiển thị), 41 (xem lại); S-06..S-08, S-11 |
+| **F-10** (mới) | Chuyên gia: lời mời, hồ sơ, gói, danh sách và tìm kiếm cho khách và người dùng; tạm ngưng | Bản 3 (8f2f63ec…); R-07 ĐƯỢC ở mức đặc tả (AI); PO chưa duyệt | REQ-11, 12, 42; VIS-06; S-19, S-20, S-30; đăng nhập của chuyên gia dùng F-02 |
+| **F-11** (mới) | Đặt lịch, trạng thái lịch hẹn, phản đối, bàn giao tổng kết, chia sẻ dữ liệu theo buổi, thư thông báo lịch | R-08 ĐƯỢC mức đặc tả; PO chưa duyệt (md5 trong gói bàn giao) | REQ-13, 14, 25, 26, 27, 50; REQ-44 (P1) ngoài pilot, chỉ xử lý vắng mặt tối thiểu |
+| **F-12** (mới) | Báo cáo nội dung, kiểm duyệt, ẩn, xóa theo quy trình, tên hiển thị giả mạo | Bản 3 (23d31ef8…); R-07 ĐƯỢC ở mức đặc tả (AI); chờ PO thư/luồng khóa tài khoản; PO chưa duyệt | REQ-17; CON-11; VIS-04 (phần quản trị) |
+| **F-13** (mới) | Xóa lá số, ghi chú, phiên AI, Tâm sự và tài khoản; thời hạn xử lý; ảnh hưởng nội dung liên quan | R-08 ĐƯỢC mức đặc tả; PO chưa duyệt (md5 trong gói bàn giao) | REQ-18, 23 (phần xóa), CON-04; S-24 (nút xóa); **hiện chưa có chủ** |
+| **F-14** (mới) | Quản trị vận hành: hạn mức lượt AI, ngân sách và cảnh báo 50/75/90%, đo lường theo Phụ lục A | Bản 3 (27a67085…); R-07 ĐƯỢC ở mức đặc tả (AI); ngân sách 35+15 là đề xuất chưa duyệt chi; PO chưa duyệt | REQ-29, 30; CON-05, 10, 14, 17; S-44, S-45 |
 
 ## 2. Yêu cầu và tính năng sở hữu
 
@@ -87,7 +87,7 @@
 | CON-16 | P0 | có | quyết định kỹ thuật (Dev) | không có tính năng riêng |
 | CON-17 | P0 | có | F-14, F-01 #15 | |
 
-## 3. Khoảng trống đã tìm ra (so với bảng F-01..F-08 ban đầu)
+## 3. [LỊCH SỬ vòng 5] Khoảng trống đã tìm ra (so với bảng F-01..F-08 ban đầu)
 1. **Xóa dữ liệu và tài khoản (REQ-18, CON-04) chưa có chủ**: nay đề xuất F-13. S-24 trong ux.md chứa cả quyền và nút xóa; F-02 chỉ làm phần quyền.
 2. **Chuyên gia, gói, đặt lịch, bàn giao (REQ-11, 12, 13, 14, 25, 26, 27, 42, 50)** hoàn toàn chưa có tính năng: F-10 và F-11. Đây là phần lớn nhất còn thiếu so với phạm vi pilot.
 3. **Hồ sơ, Tâm sự, Tổng quan (REQ-10, 31, 32)**: F-09. Tâm sự là nguồn dữ liệu riêng nhạy cảm nhất, cần quyền AI tách nhóm (đã có ở F-02).
@@ -98,7 +98,7 @@
 8. **REQ-07** có bốn đích ở bốn tính năng; cần một bảng đích duy nhất khi soạn F-05, F-06.
 9. **Ngoài pilot, không mở lại:** REQ-15, 28, 36, 43, 44, 48, 49. Các tab hoặc nút của chúng không hiển thị.
 
-## 4. Trạng thái và bước kế tiếp
+## 4. [LỊCH SỬ vòng 5] Trạng thái và bước kế tiếp
 - Đã soạn bản 1: **F-03**. Đang làm: F-04. Tiếp theo: F-05, F-06, F-06, F-07, F-08, rồi F-09..F-14 theo mức rủi ro dữ liệu riêng (F-09, F-11 trước F-12..F-14).
 - Quyết định mở cho PO (tối đa năm câu mỗi vòng): `docs/design/quyet-dinh-can-po-vong-5.md`.
 - Gói bàn giao cho Dev (danh mục tài liệu theo phiên bản, đặc tả, luồng, bản mẫu, ma trận quyền, dữ liệu kiểm thử, tiêu chí nghiệm thu, phụ thuộc, quyết định đã duyệt, vấn đề mở) sẽ lập khi các đặc tả xong; **chưa chuyển sang giải pháp kỹ thuật hay viết mã**.
@@ -108,3 +108,25 @@
 
 
 **Cập nhật sau R-05 (2026-12-21):** F-03..F-14 đều đã có bản nháp; R-05 ghi 13 dòng ma trận cần sửa tiếp (REQ-07, 27, 38, 41, CON-09, 11; ca T-01..T-07, T-11, T-12, T-13/13b, T-22, T-23, S-09b, S-10b, S-30 chưa có chủ) trong `docs/reviews/R-05-spec-F-03-F-14.md`; chưa sửa hết.
+
+
+## 5. Dòng chủ sở hữu bổ sung (đóng 13 dòng của R-05; vòng 6–7)
+| Mục | Chủ chính | Cộng tác | Điều kiện nghiệm thu | Dữ liệu mẫu |
+|---|---|---|---|---|
+| REQ-07 (bảng đích) | F-05 (chọn đích) | F-06, F-04, F-11 nhận và kiểm lại lúc gửi | F-05 bảng đích duy nhất (3 đích pilot) | Bộ 02 business-112 |
+| REQ-27 (bảng thư) | F-11 (bảng mục 14) | F-04, F-10, F-12 phát; F-02 thư tài khoản riêng | bảng F-11 mục 14 | fixtures-02 |
+| REQ-38 | F-06 (phần tối thiểu) | F-11 | chờ viết (F-11 mục 17) | — |
+| REQ-41 | F-08 (dữ liệu phiên bản) | F-09 (S-08, S-11) | F-09 mục 18 | LS-02, LS-07 |
+| CON-09 | F-07 | F-01, F-06 | F-07 ĐK 4, 5 | kb-001 v3/v4 |
+| CON-11 | F-07, F-10 | F-12 | F-07 ĐK 7; F-10 mục 12 | — |
+| T-01..T-07 | F-11 | — | F-11 mục 11 | Phụ lục B |
+| T-11 | F-13 | F-11 | F-13 mục 12 | Phụ lục B |
+| T-12 | F-06 (thành phần chung) | F-09, F-04, F-11 | F-09 mục 12; F-11 mục 12 | Phụ lục B |
+| T-13, T-13b | F-09 (hành trình), F-07 (khoảng trống T-13b) | tất cả | liệt kê ở F-09 mục 17, F-07 | journeys-12 |
+| T-22 (hiệu năng Hồ sơ di động) | F-09 | F-14 (đo) | F-09 mục 17; F-14 ĐK 9 | Phụ lục B |
+| T-23 | F-11 | — | F-11 mục 16 | Phụ lục B |
+| S-09b, S-10b | F-08 (S-09b), F-08/F-09 (S-10b ở F-08 mục 22) | — | F-08 mục 22 | LS-02 |
+| S-30 | F-10 (hồ sơ, gói), F-11 (khung giờ) | — | F-10, F-11 mục 17 | — |
+| VIS-04 (xóa) | F-13 | F-12, F-03 | F-13 mục 14 | — |
+| VIS-07 | F-04 | — | F-04 | — |
+Ưu tiên khác cam kết pilot: CON-08, CON-10 là P0 yêu cầu; cam kết pilot theo phạm vi PO đã chọn (tất cả P0 + REQ-31/32/34/47); tính năng P1 (REQ-36, 43, 44) ngoài pilot.

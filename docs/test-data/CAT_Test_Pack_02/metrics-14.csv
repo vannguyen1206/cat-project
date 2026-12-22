@@ -1,0 +1,15 @@
+id,metric,synthetic_input,expected,reference,test_status
+M2-01,Expert Supply,"8 invited, 6 activated, 4 real action","8 / 6 / 4 separate; no conflation",Appendix A,NOT RUN
+M2-02,Expert Activity,"E1 replies; E2 only refuses; E3 delivers; E4 replies twice","3 distinct active experts in week; E2 excluded",Appendix A,NOT RUN
+M2-03,Activation,"10 registered with >=7 days observation; 6 valid complete saved; 2 partial; additional 4 new users","6/10=60%; partial 2 reported separately; 4 pending",Appendix A,NOT RUN
+M2-04,AI Adoption,"10 registered users; 5 users with successful AI turn, 1 failed-only, repeat success by U1","5/10=50%; not API calls or repeat users",Appendix A,NOT RUN
+M2-05,AI Quality,"100 responses; 10 rated; 8 useful","8/10=80%; coverage 10%; warn low coverage; zero rated -> no data",Appendix A,NOT RUN
+M2-06,Community,"8 public questions observed >=48h; 6 author-marked useful at <=48h; 2 newer","6/8=75%; new group separate; report removed separately",Appendix A,NOT RUN
+M2-07,Notes,"10 registered; 3 distinct save notes; U1 saves 5","3/10=30%; no repeat inflation",Appendix A,NOT RUN
+M2-08,Cross-feature,"5 mature first saves; 2 ask within 7d; 1 only clicks; 3 recent saves","2/5=40%; 3 not mature; report other-day reuse separately",T-21,NOT RUN
+M2-09,D7 Retention,"10 users whose D7 ended; 2 act on local calendar D7; 3 only on D8","2/10=20%; D8 excluded",Appendix A,NOT RUN
+M2-10,Booking,"11 valid requests, repeat user; 1 unavailable slot attempt","11 requests; unavailable excluded; no payment inferred",Appendix A,NOT RUN
+M2-11,Consultation,"5 completed undisputed; 2 disputed; 1 cancelled","5 completed; 2 reported separately",T-07,NOT RUN
+M2-12,Service Quality,"5 completed due; 4 first deliveries on time; 1 overdue pending; 2 not due","4/5=80%; pending due in denominator; not due excluded",T-23,NOT RUN
+M2-13,Privacy,"0 confirmed incidents, 2 reports pending verification","0 confirmed, 2 pending separately; zero is not proof of security",Appendix A,NOT RUN
+M2-14,North Star,"7 active in week; U1 marks two valid items; U2 marks own only; U3 marks valid; internal user marks valid","2 distinct eligible users; denominator eligible active users according to approved exclusions; proposed metric",Appendix A,NOT RUN
