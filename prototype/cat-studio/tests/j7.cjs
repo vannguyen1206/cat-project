@@ -124,4 +124,19 @@ T('R-31 đối chiếu spec: tiêu đề 5–120 (F04-10), nhắc tham khảo (F
   has(r.a, 'không trả lời thay chuyên môn', 'F06-5a'); eq(r.f1, 'up'); eq(r.f2, 'down', 'đổi lựa chọn, chỉ giữ một'); eq(r.f3, null, 'bỏ lựa chọn'); eq(r.bad, false, 'người khác không đánh dấu được');
   await p.evaluate(() => { CAT.login('U1'); }); const sid = r.sid; await go(p, '#/hoi-ai/' + sid); const m = await main(p); has(m, 'Chỉ để tham khảo, không thay tư vấn y tế hay tâm lý', 'F06-5b'); has(m, 'Hữu ích'); has(m, 'Chưa hữu ích');
 });
+T('R-31b: rà độc lập — từ chối y tế không bắt nhầm; trang chủ đúng trạng thái; hộp phản đối giữ chữ; đóng lịch chặn bàn giao; chỉ chủ đề nghị giữ chỗ', async p => {
+  await login(p, 'U1');
+  const ra = await p.evaluate(() => ['Mình muốn đầu tư thời gian vào việc học', 'Nên đầu tư nhiều hơn cho các mối quan hệ không', 'Mình làm hợp đồng thời vụ, cảm thấy áp lực', 'Tôi bị bệnh viện hành'].map(q => CAT.aiAnswer('own', q, [{ text: 'Một câu.' }], 1).includes('không trả lời thay chuyên môn')));
+  eq(JSON.stringify(ra), '[false,false,false,false]', 'câu bình thường không bị từ chối nhầm');
+  eq(await p.evaluate(() => CAT.aiAnswer('own', 'Có nên đầu tư tiền vào vàng?', [{ text: 'x.' }], 1).includes('không trả lời thay chuyên môn')), true);
+  const r = await p.evaluate(() => { const q = CAT.createRequest('U1', { expert: 'E1', pkg: 'PK2', topic: 'Công việc', need: 'Mình muốn trao đổi về định hướng công việc năm tới.' }); const sl = CAT.freeSlotsFor('E1', 'PK2')[0]; const o = CAT.sendOffer('E1', q.id, [sl], 'n', 's'); const off = CAT.state().offers.find(x => x.id === o.id); const bad = CAT.holdOffer(off.id, sl, 'U2').err ? 'chặn' : 'lọt'; const c = CAT.confirmOffer(off.id, sl, 'U1'); return { bad, req: q.id, bid: c.id }; });
+  eq(r.bad, 'chặn', 'người khác không giữ chỗ của khách khác');
+  await p.evaluate(() => CATUI.LAB['clk-session']()); await go(p, '#/lich-hen/' + r.req); await p.click('[data-act="dispute"]'); await p.fill('#dp-t', 'ngắn'); await p.click('#dlg-ok'); await p.waitForTimeout(150);
+  eq(await p.evaluate(() => !!document.getElementById('dp-t')), true, 'hộp thoại vẫn mở khi nhập sai'); eq(await p.inputValue('#dp-t'), 'ngắn', 'giữ chữ đã gõ');
+  await p.fill('#dp-t', 'Chuyên gia không vào phòng họp.'); await p.click('#dlg-ok'); await p.waitForTimeout(150);
+  await go(p, '#/'); const home = await main(p); has(home, 'đang được kiểm tra'); no(home, 'đang chờ bàn giao');
+  const d = await p.evaluate(bid => { const b = CAT.state().bookings.find(x => x.id === bid); CAT.deliver(bid, b.handover.required[0], true, false); return Object.keys(b.handover.delivered).length; }, r.bid); eq(d, 0, 'lịch đang Cần kiểm tra không nhận bàn giao');
+  eq(await p.evaluate(() => { const s = CAT.newAI('U1', 'D', []); const q = CAT.askAI(s.id, 'Câu hỏi thử nghiệm đủ dài.', 'own'); CAT.finishAI(s.id, q.t.id); return CAT.fbAI(s.id, q.t.id, '<img>'); }), false, 'chỉ nhận up/down');
+  eq(await p.evaluate(() => { const b = CAT.state().bookings[0]; b.status = 'da_dien_ra'; return CAT.endNoHandover('E1', b.id, 'toString', '').err ? 'chặn' : 'lọt'; }), 'chặn', 'khóa lý do trong prototype');
+});
 H.done();

@@ -24,7 +24,7 @@
   UI.confirm = function (title, body, okLabel, cb, danger) {
     const d = doc.createElement('dialog'); d.setAttribute('aria-labelledby', 'dlg-t');
     d.innerHTML = '<h2 id="dlg-t">' + esc(title) + '</h2><div>' + body + '</div><div class="row" style="margin-top:14px"><button class="btn ' + (danger ? 'danger' : '') + '" value="ok" id="dlg-ok">' + esc(okLabel) + '</button><button class="btn sec" value="no" id="dlg-no">Không, quay lại</button></div>';
-    doc.body.appendChild(d); d.showModal && d.showModal(); const close = ok => { try { if (ok) cb(); } finally { d.close && d.close(); d.remove(); } };
+    doc.body.appendChild(d); d.showModal && d.showModal(); const close = ok => { let keep = false; try { if (ok) keep = cb() === 'keep'; } finally { if (!keep) { d.close && d.close(); d.remove(); } } };
     d.querySelector('#dlg-ok').onclick = () => close(true); d.querySelector('#dlg-no').onclick = () => close(false); d.addEventListener('cancel', () => d.remove()); d.querySelector('#dlg-no').focus();
   };
 

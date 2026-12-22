@@ -5,7 +5,7 @@
   const S = () => C.state(), EX = ['chuyen-gia'], DP = ['dieu-phoi'];
   const EID = 'E1';
   const cName = id => C.nameOf(id);
-  const SESS = { da_xac_nhan: 'Đã xác nhận', da_dien_ra: 'Buổi đã diễn ra', da_ban_giao: 'Đã bàn giao' };
+  const SESS = { da_xac_nhan: 'Đã xác nhận', da_dien_ra: 'Buổi đã diễn ra', da_ban_giao: 'Đã bàn giao', can_kiem_tra: 'Cần kiểm tra', ket_thuc_khong_ban_giao: 'Kết thúc không bàn giao' };
 
   UI.route('cg/yeu-cau', EX, () => {
     const l = S().requests.filter(r => r.expert === EID);
@@ -47,9 +47,11 @@
       const hs = B.handoverState(b.handover, C.now()), after = ['da_dien_ra', 'da_ban_giao'].includes(b.status);
       return '<section class="card"><div class="row between"><b>' + esc(cName(b.client)) + ' · ' + esc(b.pkg.name) + '</b>' + UI.chip(SESS[b.status], b.status === 'da_xac_nhan' ? 'ok' : 'warn') + '</div><p>' + B.fmt(b.start) + '</p><p class="sm">Hạn bàn giao ' + B.fmt(b.handover.due) + '</p>' +
         (after ? '<h3>Bàn giao</h3>' + b.handover.required.map(k => { const dl = b.handover.delivered[k]; return '<div class="row between"><span>' + esc(k) + ': ' + (!dl ? 'chưa gửi' : dl.ok ? 'đã gửi' : dl.wrong ? 'gửi nhầm người' : 'tệp lỗi') + '</span>' + (dl && dl.ok ? '' : '<span class="row">' + UI.btn('Gửi đúng', 'dl', { b: b.id, k, m: 'ok' }, 'sm2') + UI.btn('Mô phỏng tệp lỗi', 'dl', { b: b.id, k, m: 'broken' }, 'sm2 sec') + UI.btn('Mô phỏng gửi nhầm', 'dl', { b: b.id, k, m: 'wrong' }, 'sm2 sec') + '</span>') + '</div>'; }).join('') : '') +
+        (b.status === 'da_dien_ra' ? '<p>' + UI.btn('Không bàn giao được…', 'end-nh', { b: b.id }, 'sm2 sec') + '</p>' : '') + (b.status === 'can_kiem_tra' ? '<div class="note warn">Khách phản đối buổi này. Lịch ở trạng thái Cần kiểm tra; điều phối xem xét thủ công.</div>' : '') + (b.status === 'ket_thuc_khong_ban_giao' ? '<div class="note">Đã kết thúc không bàn giao. Lý do: ' + esc(b.endReason) + '</div>' : '') +
         (b.follow && !b.follow.a ? '<div class="note warn"><b>Khách hỏi làm rõ:</b> ' + esc(b.follow.q) + '<textarea id="fa-' + b.id + '"></textarea><button class="btn sm2" data-act="follow-ans" data-b="' + b.id + '">Trả lời</button></div>' : b.follow ? '<p class="sm">Đã trả lời làm rõ.</p>' : '') + '</section>';
     }).join('') : UI.empty('Chưa có lịch nào được xác nhận.'));
   });
+  UI.acts['end-nh'] = d => UI.confirm('Kết thúc không bàn giao', '<p>Dùng khi thiếu căn cứ hoặc người dùng đã thu hồi quyền chia sẻ. Lịch sẽ không được ghi là “Đã bàn giao” và người dùng được báo kèm lý do.</p><label for="en-r">Lý do</label><select id="en-r">' + Object.keys(C.END_REASONS).map(k => '<option value="' + k + '">' + esc(C.END_REASONS[k]) + '</option>').join('') + '</select><label for="en-n">Ghi chú thêm (không bắt buộc)</label><textarea id="en-n"></textarea>', 'Kết thúc không bàn giao', () => { const r = C.endNoHandover(EID, d.b, UI.v('en-r'), UI.v('en-n')); UI.toast(r.err || 'Đã kết thúc không bàn giao và báo người dùng.'); UI.render(true); }, true);
   UI.acts.dl = d => { C.deliver(d.b, d.k, d.m !== 'broken', d.m === 'wrong'); UI.render(true); };
   UI.acts['follow-ans'] = d => { const b = S().bookings.find(x => x.id === d.b); b.follow.a = UI.v('fa-' + d.b).trim() || '(đã trả lời)'; C.notify(b.client, 'Chuyên gia đã trả lời làm rõ', '#/lich-hen/' + b.req, 'fa-' + b.id); C.save(); UI.render(true); };
   UI.route('cg/vu-viec', EX, () => {
@@ -57,7 +59,7 @@
     return '<h1 id="h1" tabindex="-1">Vụ việc được giao</h1>' + (l.length ? l.map(k => { const b = S().bookings.find(x => x.id === k.booking); const miss = b.handover.required.filter(i => !(b.handover.delivered[i] && b.handover.delivered[i].ok));
       return '<section class="card"><div class="row between"><b>Vụ ' + esc(k.id) + ' · ' + esc(k.type) + '</b>' + UI.chip(k.status, 'warn') + '</div><p>' + esc(k.text) + '</p><p class="sm">Mục còn thiếu: ' + (miss.join(', ') || 'không') + '</p>' + (miss.length ? UI.btn('Bổ sung các mục còn thiếu', 'supp', { k: k.id }) : (k.status === 'da_bo_sung' ? '<p class="sm">Đã bổ sung. Chờ khách xác nhận, chuyên gia không tự đóng vụ.</p>' : '')) + '</section>'; }).join('') : UI.empty('Chưa có vụ việc nào được giao cho bạn.'));
   });
-  UI.acts.supp = d => { const k = S().cases.find(x => x.id === d.k), b = S().bookings.find(x => x.id === k.booking); b.handover.required.forEach(i => { if (!(b.handover.delivered[i] && b.handover.delivered[i].ok)) C.deliver(b.id, i, true, false); }); k.status = 'da_bo_sung'; C.ev(k, EID, 'Chuyên gia đã bổ sung các mục còn thiếu. Chờ khách xác nhận.'); C.notify(k.client, 'Chuyên gia đã bổ sung bàn giao', '#/lich-hen/' + k.booking, 'supp-' + k.id); C.save(); UI.render(true); };
+  UI.acts.supp = d => { const k = S().cases.find(x => x.id === d.k), b = S().bookings.find(x => x.id === k.booking); if (['can_kiem_tra', 'ket_thuc_khong_ban_giao'].includes(b.status)) { UI.toast('Lịch này đang Cần kiểm tra hoặc đã kết thúc không bàn giao nên chưa gửi bổ sung.'); return; } b.handover.required.forEach(i => { if (!(b.handover.delivered[i] && b.handover.delivered[i].ok)) C.deliver(b.id, i, true, false); }); k.status = 'da_bo_sung'; C.ev(k, EID, 'Chuyên gia đã bổ sung các mục còn thiếu. Chờ khách xác nhận.'); C.notify(k.client, 'Chuyên gia đã bổ sung bàn giao', '#/lich-hen/' + k.booking, 'supp-' + k.id); C.save(); UI.render(true); };
   UI.route('cg/cai-dat', EX, () => {
     const ex = S().expert[EID];
     return '<h1 id="h1" tabindex="-1">Cài đặt nhận lịch</h1>' + UI.note('Đổi cài đặt <b>không đổi</b> lịch đã chốt. Chỉ áp cho đề nghị và lịch mới.', 'pub') + '<div class="card"><label><input type="checkbox" id="st-active"' + (ex.active ? ' checked' : '') + ' data-act="st-active"> Đang nhận yêu cầu mới</label>' +

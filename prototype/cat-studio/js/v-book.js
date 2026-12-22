@@ -8,7 +8,7 @@
   const ST = { het_hieu_luc: ['Hết hiệu lực vì chuyên gia ngừng nhận', 'warn'], cho_phan_hoi: ['Chờ chuyên gia phản hồi', 'warn'], lam_ro: ['Chuyên gia cần bạn làm rõ', 'warn'], de_nghi: ['Có đề nghị lịch, chờ bạn chọn', 'pub'], da_chot: ['Đã xác nhận lịch', 'ok'], tu_choi: ['Chuyên gia chưa nhận được yêu cầu', 'err'], het_han: ['Yêu cầu hết hạn', 'err'], de_nghi_het_han: ['Đề nghị hết hạn', 'err'], rut: ['Bạn đã rút yêu cầu', ''] };
   const stChip = r => { const x = ST[r.status] || [r.status, '']; return UI.chip(x[0], x[1]); };
   UI.stChip = stChip; UI.TOPICS = TOPICS;
-  const SESS = { da_xac_nhan: 'Đã xác nhận', da_dien_ra: 'Buổi đã diễn ra, chờ bàn giao', da_ban_giao: 'Đã bàn giao' };
+  const SESS = { da_xac_nhan: 'Đã xác nhận', da_dien_ra: 'Buổi đã diễn ra, chờ bàn giao', da_ban_giao: 'Đã bàn giao', can_kiem_tra: 'Cần kiểm tra', ket_thuc_khong_ban_giao: 'Kết thúc không bàn giao' };
 
   UI.route('chuyen-gia', ALL, (r) => {
     const tu = tuId(r.q.get('tu'));
@@ -113,6 +113,9 @@
       const left = Math.max(...b.handover.required.map(k => b.handover.delivered[k].at)) + b.pkg.clarifyDays * 24 * H - now;
       h += (fu ? '<div class="note"><b>Câu hỏi làm rõ của bạn:</b> ' + esc(fu.q) + '<br>' + (fu.a ? '<b>Chuyên gia trả lời:</b> ' + esc(fu.a) : 'Đang chờ chuyên gia trả lời.') + '</div>' : (left > 0 ? '<label for="fu-q">Hỏi làm rõ một lần (còn ' + Math.ceil(left / (24 * H)) + ' ngày)</label><textarea id="fu-q"></textarea><button class="btn sm2" data-act="follow-ask" data-b="' + b.id + '">Gửi câu hỏi làm rõ</button>' : '<p class="sm">Đã hết thời hạn hỏi làm rõ.</p>')) + '<p>' + UI.btn('Lưu tổng kết vào ghi chú riêng', 'sum-save', { b: b.id }, 'sec') + '</p>';
     }
+    if (b.status === 'can_kiem_tra') h += '<div class="note warn"><b>Cần kiểm tra.</b> Bạn đã phản đối rằng buổi này không diễn ra: “' + esc(b.dispute.text) + '”. Lịch sử gốc được giữ. Điều phối sẽ xem xét thủ công qua thông tin lịch tối thiểu.</div>';
+    if (b.status === 'ket_thuc_khong_ban_giao') h += '<div class="note warn"><b>Kết thúc không bàn giao.</b> Lý do: ' + esc(b.endReason) + '. Lịch này không được ghi là “Đã bàn giao”. Bản thử không xử lý hoàn tiền hay khoản nào.</div>';
+    if (['da_dien_ra', 'da_ban_giao'].includes(b.status)) { const left = b.end + C.DISPUTE_DAYS * 24 * H - now; h += left > 0 ? '<p class="sm">Nếu buổi này thực ra không diễn ra, bạn có thể phản đối trong ' + Math.ceil(left / (24 * H)) + ' ngày nữa. ' + UI.btn('Buổi này không diễn ra', 'dispute', { b: b.id }, 'sm2 sec') + '</p>' : '<p class="sm">Đã quá 7 ngày kể từ khi buổi kết thúc, không còn phản đối được việc buổi có diễn ra.</p>'; }
     if (cs) h += '<div class="note ' + (cs.status === 'dong' ? 'ok' : 'warn') + '"><b>Vụ việc ' + esc(cs.id) + ':</b> ' + ({ moi: 'Đã ghi nhận, chờ điều phối nhận việc', dang_xu_ly: 'Đang xử lý', da_bo_sung: 'Chuyên gia đã bổ sung, chờ bạn xác nhận', dong: 'Đã đóng' }[cs.status]) + '<ul>' + cs.events.map(e => '<li>' + UI.fmtTs(e.ts) + ' · ' + esc(e.text) + '</li>').join('') + '</ul>' + (cs.status === 'da_bo_sung' ? UI.btn('Đã đủ, đóng vụ việc', 'case-close', { k: cs.id }) + ' <span class="sm">Bổ sung không tự đóng vụ. Chỉ bạn xác nhận.</span>' : '') + '</div>';
     return h + '</section>';
   }
@@ -135,6 +138,7 @@
   UI.acts['case-open'] = d => {
     UI.confirm('Báo vấn đề với bàn giao', '<label for="cs-t">Loại vấn đề</label><select id="cs-t"><option value="thieu">Nhận thiếu mục</option><option value="hong">Tệp hỏng, không mở được</option><option value="sai">Gửi nhầm người hoặc sai nội dung</option><option value="khac">Khác</option></select><label for="cs-x">Mô tả ngắn</label><textarea id="cs-x"></textarea><p class="sm">Báo vấn đề không làm mất quyền của bạn và không đóng bàn giao.</p>', 'Gửi báo cáo', () => { const r = C.openCase(me().id, d.b, UI.v('cs-t'), UI.v('cs-x') || '(không mô tả)'); UI.toast(r.dup ? 'Bạn đã có vụ việc đang mở cho lịch này.' : 'Đã ghi nhận. Điều phối sẽ nhận việc.'); UI.render(true); });
   };
+  UI.acts.dispute = d => UI.confirm('Phản đối: buổi không diễn ra', '<p>Lịch sẽ chuyển sang “Cần kiểm tra” và điều phối xem xét thủ công. Lịch sử gốc được giữ. Chỉ dùng khi buổi thật sự không diễn ra; việc khác hãy báo vấn đề với bàn giao.</p><label for="dp-t">Vì sao buổi không diễn ra?</label><textarea id="dp-t"></textarea>', 'Gửi phản đối', () => { const r = C.disputeSession(me().id, d.b, UI.v('dp-t')); if (r.err) { UI.toast(r.err); return 'keep'; } UI.toast('Đã chuyển sang Cần kiểm tra.'); UI.render(true); });
   UI.acts['case-close'] = d => { const k = S().cases.find(x => x.id === d.k); k.status = 'dong'; C.ev(k, me().id, 'Khách xác nhận đã đủ và đóng vụ việc.'); C.save(); UI.toast('Đã đóng vụ việc.'); UI.render(true); };
   UI.acts['sum-save'] = d => {
     const b = S().bookings.find(x => x.id === d.b); const own = 'Tổng kết buổi ' + B.fmtDate(b.start) + ' với ' + D.EXPERTS[b.expert].name + ' (gói ' + b.pkg.name + '). Các mục đã nhận: ' + b.handover.required.join(', ') + '.';

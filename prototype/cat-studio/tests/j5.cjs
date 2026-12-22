@@ -43,4 +43,23 @@ T('Trạng thái rỗng có lối bắt đầu; sau thao tác thấy điều v�
   await login(p, 'U1'); for (const [r, re] of [['#/lich-hen', 'Xem chuyên gia'], ['#/ho-so/ghi-chu', 'Mở Cộng đồng'], ['#/ho-so/la-so', 'Lập lá số'], ['#/hoi-ai', 'Hỏi câu mới']]) { await go(p, r); ok((await main(p)).includes(re), 'lối bắt đầu ở ' + r); }
   await go(p, '#/kham-pha'); has(await main(p), 'Bắt đầu'); await mk(p); await go(p, '#/kham-pha'); has(await main(p), 'Tiếp tục từ nơi bạn dừng');
 });
+T('Q-15 (F-11 ĐK 5, 7): phản đối buổi trong 7 ngày → Cần kiểm tra + vụ việc; ngày thứ 8 không phản đối được; Kết thúc không bàn giao có lý do', async p => {
+  const { req, booking } = await mk(p); await toDelivered(p);
+  await go(p, '#/lich-hen/' + req); has(await main(p), 'Buổi này không diễn ra'); has(await main(p), 'phản đối trong'); 
+  await p.click('[data-act="dispute"]'); await p.click('#dlg-ok'); await p.waitForTimeout(150); eq(await p.evaluate(() => CAT.state().bookings[0].status), 'da_dien_ra', 'thiếu lý do thì chưa chuyển');
+  eq(await p.evaluate(() => !!document.getElementById('dp-t')), true, 'hộp thoại giữ mở khi thiếu lý do');
+  await p.fill('#dp-t', 'Chuyên gia không vào phòng họp.'); await p.click('#dlg-ok'); await p.waitForTimeout(200);
+  eq(await p.evaluate(() => CAT.state().bookings[0].status), 'can_kiem_tra'); const m = await main(p); has(m, 'Cần kiểm tra'); has(m, 'Lịch sử gốc được giữ'); eq(await p.evaluate(() => CAT.state().cases.filter(k => k.booking === CAT.state().bookings[0].id).length), 1, 'có vụ việc cho điều phối');
+  eq(await p.evaluate(() => CAT.disputeSession('U2', CAT.state().bookings[0].id, 'Người khác thử phản đối.').err ? 'chặn' : 'lọt'), 'chặn', 'người khác không phản đối được');
+  // ngày thứ 8
+  const q = await mk(p); await p.evaluate(() => CATUI.LAB['clk-session'](), 0); const r8 = await p.evaluate(() => { const b = CAT.state().bookings.find(x => x.status === 'da_dien_ra'); if (!b) return 'không có lịch'; CAT.state().clockH += 24 * 8; CAT.tick(); return CAT.disputeSession('U1', b.id, 'Buổi này không diễn ra thật.').err || 'lọt'; });
+  has(r8, 'quá 7 ngày', 'ngày thứ 8');
+});
+T('Q-15 Kết thúc không bàn giao: chuyên gia chọn lý do, khách được báo, không ghi Đã bàn giao', async p => {
+  const { req } = await mk(p); await toDelivered(p); await p.evaluate(() => { CAT.login('E1'); }); await go(p, '#/cg/lich');
+  await p.click('[data-act="end-nh"]'); await p.selectOption('#en-r', 'thu_hoi'); await p.click('#dlg-ok'); await p.waitForTimeout(200);
+  const st = await p.evaluate(() => CAT.state().bookings[0]); eq(st.status, 'ket_thuc_khong_ban_giao'); has(st.endReason, 'thu hồi');
+  await p.evaluate(() => CAT.login('U1')); await go(p, '#/lich-hen/' + req); const m = await main(p); has(m, 'Kết thúc không bàn giao'); has(m, 'Lý do'); no(m, /Đã bàn giao đúng hạn/);
+  eq(await p.evaluate(() => CAT.endNoHandover('E2', CAT.state().bookings[0].id, 'thu_hoi', '').err ? 'chặn' : 'lọt'), 'chặn');
+});
 H.done();
