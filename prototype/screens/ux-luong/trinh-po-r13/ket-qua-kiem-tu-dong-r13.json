@@ -1,0 +1,4029 @@
+{
+ "chay": "2026-12-22T06:01:48.180Z",
+ "pass": 549,
+ "fail": 0,
+ "theoCo": {
+  "desk1280": {
+   "dat": 273,
+   "truot": 0
+  },
+  "phone390": {
+   "dat": 273,
+   "truot": 0
+  },
+  "zoom200": {
+   "dat": 1,
+   "truot": 0
+  },
+  "ngang": {
+   "dat": 1,
+   "truot": 0
+  },
+  "chung": {
+   "dat": 1,
+   "truot": 0
+  }
+ },
+ "caTheoMa": {
+  "L01": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L02": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L03": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L04": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L05": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L06": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L07": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L08": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L09": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L10": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L11": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L12": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "L13": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L14": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L15": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L16": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L17": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L18": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L19": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "L20": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L21": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "L22": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L23": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L24": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L25": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L26": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L27": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L28": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L29": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "L30": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "L31": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "L32": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "A01": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "A02": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "A03": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "A04": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "A05": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "A06": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "P10": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "P11": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "P12": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "P14": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "LDA-02": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "LDA-03": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "LDA-04": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "LDA-04b": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "LDA-05": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "LDA-10": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "LDA-11": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "LDA-15": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "LDA-16": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "LDA-17": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "LDA-19": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "LDA-20": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "LDA-22": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "LDA-29": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  },
+  "LDA-31": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "LDA-32": {
+   "desk1280": "đạt một phần",
+   "phone390": "đạt một phần"
+  },
+  "LDA-33": {
+   "desk1280": "đạt",
+   "phone390": "đạt"
+  }
+ },
+ "total": 549,
+ "ganCung": 0,
+ "res": [
+  {
+   "id": "HOME-1 một điểm bắt đầu, 11 luồng/hành trình, 6 vai, nút đặt lại",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "CODE-1 mã bước đúng, không màn trống ở mọi bước/nhánh/vai/trạng thái",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "LONG-1 không tràn ngang với văn bản dài (mọi tổ hợp)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "0 lỗi []"
+  },
+  {
+   "id": "STATE-UX01 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX02 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX03 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX04 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX05 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX06 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX07 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX08 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-HT1 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-HT2 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-HT3 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-LAB-1 khung sản phẩm không chứa chọn vai/nhánh/trạng thái/đồng hồ/đặt lại/mã bước; lớp thử nghiệm chứa đủ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"ctl\":0,\"txt\":false,\"inLab\":true}"
+  },
+  {
+   "id": "R11-LAB-2 nội dung sản phẩm bắt đầu trong 190 px đầu trang (có thanh điều hướng mới)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "y=143"
+  },
+  {
+   "id": "R11-LAB-3 desktop: ngăn bên phải, thu gọn thì sản phẩm chiếm hết bề ngang",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "w=1280"
+  },
+  {
+   "id": "UX01-a-1 bấm thảo luận ở Khám phá tới cổng đăng nhập, chưa gửi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX01-a-2 đăng nhập đúng đích, số bài = 0",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-SENT-UX01a trước khi gửi: nhãn \"Chưa gửi\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX01-a-3 chỉ gửi khi bấm Gửi; sau gửi nhãn \"Đã gửi\", nút thành \"Đã gửi bài\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX01-b-1 chủ đề đổi quyền: \"Nội dung không khả dụng\", không nêu lý do hay tiêu đề, không tự gửi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX01-b-2 nhánh b không có ô soạn, có lối về Cộng đồng và Khám phá (F-02 ĐK 51e)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-EXP-1 hết phiên: nội dung nháp bị che ngay, không hiện trên màn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-NHAP-1 hết phiên: không gắn ĐỀ XUẤT/hỏi lại cho việc khôi phục đúng tài khoản (F-02 ĐK 50)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-EXP-2 đăng nhập lại đúng tài khoản: khôi phục nháp, không tự gửi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-EXP-3 đăng nhập tài khoản khác: không thấy nháp của người trước",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-EXP-4 người khác đã đăng nhập thì chữ của người trước bị bỏ hẳn, kể cả khi người trước quay lại (F-02 ĐK 20, 27)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-EXP-5 không khôi phục được thì nói rõ, không gửi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX02-a thiếu giờ sinh: không hiện nhà",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "REQ22-7 không có chữ \"Placidus\" ở mọi luồng, nhánh, bước, vai, trạng thái và trong mã nguồn bản mẫu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"n\":6607,\"nb\":0,\"vd\":[]}"
+  },
+  {
+   "id": "REQ22-8 dữ liệu ban đầu: không cách chia nhà nào được chọn sẵn ở màn nào; không màn nào ngoài hai màn chọn và hồ sơ chuyên gia nêu tên cách chia nhà",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"n\":6607,\"bad\":[],\"nb\":0,\"pre\":[],\"np\":0,\"md\":[],\"nm\":0}"
+  },
+  {
+   "id": "REQ22-1 UX02-S1 có bước chọn, đúng hai cách, chưa chọn sẵn, nút lập khóa có lý do",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "REQ22-2 UX02-S1 nêu khác biệt, không nói cách nào đúng hơn, nói rõ cách khác chưa hỗ trợ và cho dừng",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "REQ22-3 \"giúp tôi chọn\" chỉ gợi ý, có nhãn thử nghiệm; chưa chọn, chưa tạo kết quả dù gọi thẳng lệnh",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[null,null,null]"
+  },
+  {
+   "id": "REQ22-4 nhảy bước khi chưa chọn: không có lá số, không áp cách mặc định, có đường về bước chọn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "REQ22-5 chọn chưa phải xác nhận; xác nhận mới lập, đúng cách đã chọn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[\"UX02-S1\",[\"eq\",null,null]]"
+  },
+  {
+   "id": "UX02-b đổi cách chia nhà: chỉ sau xác nhận, mã mới, bản cũ giữ nguyên, vị trí hành tinh không đổi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[\"Cung nguyên (Whole Sign)\",true,false]"
+  },
+  {
+   "id": "REQ22-6 thiếu giờ sinh: bỏ bước chọn cách chia nhà, vẫn lập được phần không cần giờ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "REQ22-9 hồ sơ E1: đọc theo cách trên lá số được chia sẻ, đủ hai cách, không gắn riêng một cách",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "REQ22-10 mục đã lưu ghi đúng cách người dùng đã chọn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX02-c nguồn cũ mất quyền, chữ tự viết còn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX02-d chỉ còn chữ tự viết",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-BUY-ENTRY-hoso-Khach điểm vào \"hoso\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-hoso-U1 điểm vào \"hoso\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-danhmuc-Khach điểm vào \"danhmuc\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-danhmuc-U1 điểm vào \"danhmuc\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-congdong-Khach điểm vào \"congdong\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-congdong-U1 điểm vào \"congdong\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-lienket-Khach điểm vào \"lienket\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-lienket-U1 điểm vào \"lienket\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-datlai-Khach điểm vào \"datlai\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-datlai-U1 điểm vào \"datlai\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-lienket-2 từ liên kết cũ: sang gửi yêu cầu mới, không sang mua",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-ENTRY-ghichu-1 từ ghi chú: chỉ mang ý định và tham chiếu riêng, ô mô tả trống, không chép ghi chú",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-ENTRY-ghichu-2 chưa viết mô tả thì chưa gửi, có lý do",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-ENTRY-ghichu-3 chuyên gia thấy mô tả đã viết, không thấy tham chiếu hay nội dung ghi chú",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-S27-1 Khách bấm đặt lịch → S-27 → về đúng màn soạn yêu cầu; không tự gửi, không giữ chỗ, không mở mua",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-S27-2 ý định xem hồ sơ: đăng nhập xong về hồ sơ, không về màn soạn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-ENTRY-s27 lối vào qua đăng nhập S-27 về màn soạn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-S27-3-quyen đích không còn hợp lệ: báo, không ô soạn, có đường quay lại an toàn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-S27-3-ngung đích không còn hợp lệ: báo, không ô soạn, có đường quay lại an toàn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-BUY-SWEEP nút Mua chỉ bật sau đồng thuận + gói có phí + đang giữ chỗ + chuyên gia còn tư cách (mọi luồng × nhánh × bước × vai × giai đoạn)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"bad\":[],\"nbad\":0,\"enabled\":4,\"renders\":4944}"
+  },
+  {
+   "id": "R13-HAN-1 gửi 08:00 08/01/2027, miễn phí: 19:00 → 15:00; 20:00 → 16:00; hạn xem chung 20:00; có ngày, giờ, múi giờ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"F19\":[\"19:00 Thứ Sáu 08/01/2027\",\"15:00 Thứ Sáu 08/01/2027\",\"Còn chọn được\"],\"F20\":[\"20:00 Thứ Sáu 08/01/2027\",\"16:00 Thứ Sáu 08/01/2027\",\"Còn chọn được\"]}"
+  },
+  {
+   "id": "R12-UX03-offer-1 đề nghị: \"Chuyên gia có thể nhận\", bảng so sánh, giờ + múi giờ, hạn giao, mã gói và phiên bản",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-HAN-2 gửi 08:00, có phí: bắt đầu giữ chỗ 14:45 / 15:45, hoàn tất 15:00 / 16:00",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"F19\":[\"19:00 Thứ Sáu 08/01/2027\",\"14:45 Thứ Sáu 08/01/2027\",\"15:00 Thứ Sáu 08/01/2027\",\"Còn chọn được\"],\"F20\":[\"20:00 Thứ Sáu 08/01/2027\",\"15:45 Thứ Sáu 08/01/2027\",\"16:00 Thứ Sáu 08/01/2027\",\"Còn chọn được\"]}"
+  },
+  {
+   "id": "R13-HAN-3 free lúc 15:00: chỉ chọn được [F19,F20]",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[\"F19\",\"F20\"]"
+  },
+  {
+   "id": "R13-HAN-3 free lúc 15:01: chỉ chọn được [F20]",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[\"F20\"]"
+  },
+  {
+   "id": "R13-HAN-3 free lúc 15:10: chỉ chọn được [F20]",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[\"F20\"]"
+  },
+  {
+   "id": "R13-HAN-3 free lúc 16:00: chỉ chọn được [F20]",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[\"F20\"]"
+  },
+  {
+   "id": "R13-HAN-3 free lúc 16:01: chỉ chọn được []",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R13-HAN-3 paid lúc 14:45: chỉ chọn được [F19,F20]",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[\"F19\",\"F20\"]"
+  },
+  {
+   "id": "R13-HAN-3 paid lúc 14:46: chỉ chọn được [F20]",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[\"F20\"]"
+  },
+  {
+   "id": "R13-HAN-3 paid lúc 15:10: chỉ chọn được [F20]",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[\"F20\"]"
+  },
+  {
+   "id": "R13-HAN-3 paid lúc 15:45: chỉ chọn được [F20]",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[\"F20\"]"
+  },
+  {
+   "id": "R13-HAN-3 paid lúc 15:46: chỉ chọn được []",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R13-HAN-4 gửi 03:00, hạn chung 15:00: giờ miễn phí 20:00 vẫn hạn 15:00, ghi rõ mốc gửi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"F19\":[\"19:00 Thứ Sáu 08/01/2027\",\"15:00 Thứ Sáu 08/01/2027\",\"Còn chọn được\"],\"F20\":[\"20:00 Thứ Sáu 08/01/2027\",\"15:00 Thứ Sáu 08/01/2027\",\"Còn chọn được\"]}"
+  },
+  {
+   "id": "R13-HAN-5 gửi 03:00, lúc 15:01: cả hai giờ hết hạn, khác ca gửi 08:00",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-HAN-6 có phí, gửi 03:00: giữ chỗ 20:00 lúc 15:00 vẫn đủ đến 15:15 dù hạn chung 15:00 vừa hết",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"F19\":[\"19:00 Thứ Sáu 08/01/2027\",\"14:45 Thứ Sáu 08/01/2027\",\"15:00 Thứ Sáu 08/01/2027\",\"Còn chọn được\"],\"F20\":[\"20:00 Thứ Sáu 08/01/2027\",\"15:00 Thứ Sáu 08/01/2027\",\"16:00 Thứ Sáu 08/01/2027\",\"Còn chọn được\"]}"
+  },
+  {
+   "id": "R13-HAN-7 đúng mốc cuối 14:45 vẫn giữ được 19:00; đề nghị đã có chỗ giữ không mở chỗ thứ hai",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[1,1,\"F19\",\"dang\"]"
+  },
+  {
+   "id": "R13-HAN-8 chỗ giữ từ 14:45: còn đến đúng 15:00, 15:01 trả chỗ; dù 20:00 còn hạn vẫn không mở chỗ thứ hai, chỉ xin đề nghị lại trong cùng yêu cầu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-HAN-9 15:10 chỉ còn 20:00: hạn giao tính theo 20:00, không theo giờ đã qua hạn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-HAN-9 đối chiếu phép tính với bảng viết tay của mục 3",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[[900,960],[885,945],[900,900],[885,900]]"
+  },
+  {
+   "id": "DL-L01 gửi hai lần: một yêu cầu, một thư, không giữ giờ, không tiền, không nợ bài",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"chuaGui\":true,\"haiLanBam\":true,\"motYeuCau\":true,\"motThu\":true,\"khongGiu\":true,\"khongTien\":true,\"khongNoBai\":true}"
+  },
+  {
+   "id": "DL-L02 đề nghị gói khác: thấy phạm vi, giá khác; chưa mở mua",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"goiKhac\":true,\"giaHien\":true,\"chuaMua\":true,\"nutDongY\":true}"
+  },
+  {
+   "id": "DL-L03 đổi sang hai chủ đề: đề nghị cũ vô hiệu, chuyên gia quyết lại",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"khacDanhDau\":true,\"voHieu\":true,\"khongNut\":true,\"veCho\":true,\"lenhCuKhongChay\":true,\"v2\":true}"
+  },
+  {
+   "id": "DL-L04 hai khách cùng giờ cuối: một người giữ, người kia chọn lại trước khi trả",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"bao\":true,\"khongLo\":true,\"chuaDongY\":true,\"khongGiu\":true,\"chonGioKhac\":true,\"u2ChiThayMinh\":true}"
+  },
+  {
+   "id": "DL-L05 một khách, hai chuyên gia trùng giờ: không có hai chỗ giữ giao nhau",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"nhan\":true,\"chan\":true,\"lienKeDuoc\":true}"
+  },
+  {
+   "id": "DL-L06 còn giờ nhưng hết sức trả bài: không nhận hạn cũ, đưa phương án khác",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"khoa\":true,\"lyDo\":true,\"so\":true,\"lenhKhongChay\":true,\"khacMo\":true,\"gioKhac\":true}"
+  },
+  {
+   "id": "DL-L07 liên kết/đề nghị cũ: chỉ đề nghị còn hiệu lực chạy được, không ép giá mới",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"giuGia\":true,\"danhMucGiaMoi\":true,\"deNghiCuKhongChay\":true,\"lienKetKhongMua\":true}"
+  },
+  {
+   "id": "DL-L08 ngưng trước mua: đề nghị đóng, chặn mua, báo khách, không lịch, không 48 giờ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"bao\":true,\"khongDongY\":true,\"khongLich\":true,\"chanMua\":true,\"thongBao\":true,\"khong48h\":true}"
+  },
+  {
+   "id": "DL-L09 ngưng sau xác nhận / khi nợ bài: REQ-50d đúng giai đoạn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"truoc\":true,\"lichCanXuLy\":true,\"khongAp48TruocBuoi\":true,\"noBai48\":true}"
+  },
+  {
+   "id": "DL-L10 trả muộn/chưa rõ: một vụ đối soát, không thu lại, không tự xác nhận",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"hetGioKhiDangTra\":true,\"khongKetLuanThatBai\":true,\"chanMuaLai\":true,\"motVu\":true,\"khongLich\":true,\"khongTrung\":true}"
+  },
+  {
+   "id": "DL-L11 0 đồng: xác nhận ngay, không bước thanh toán, không giao dịch",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"nutGop\":true,\"xacNhanNgay\":true,\"khongGiaoDich\":true,\"khongMua\":true}"
+  },
+  {
+   "id": "DL-L12 rút quyền sau xác nhận (phần đọc và nhãn; soạn tổng kết KHÔNG mô phỏng)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"docDuocTruoc\":true,\"ngungDocNgay\":true,\"khongTinhGiaoDu\":true,\"lichVanGiu\":true}"
+  },
+  {
+   "id": "DL-L13 hủy, không diễn ra, phản đối: không nợ bài sai; kết luận đã diễn ra giữ hạn gốc",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"huy\":true,\"khongDienRa\":true,\"phanDoi\":true,\"ketLuanGiuHanGoc\":true}"
+  },
+  {
+   "id": "DL-L14 gói 10 ngày, hết 7 ngày phản đối: vẫn báo chưa nhận; hạn từ giờ kết thúc",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"hetPhanDoi\":true,\"chuaDenHan\":true,\"hanTuGioKetThuc\":true,\"vanBaoDuoc\":true}"
+  },
+  {
+   "id": "DL-L15 bị đòi cọc khi mới gửi yêu cầu: báo bằng mã yêu cầu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"truocKhiCoDeNghi\":true,\"ganMaYeuCau\":true,\"motMa\":true,\"chuaXacMinh\":true,\"khongDoiChungTu\":true}"
+  },
+  {
+   "id": "R13-NGOAILE-1 qua 15:00 giờ 19:00 đóng; đối soát lúc 18:30 KHÔNG tự xác nhận; vụ tiền còn mở riêng",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[\"doisoat\",[\"dong\",\"canmoi\"]]"
+  },
+  {
+   "id": "R13-NGOAILE-2 đề nghị mới trong cùng yêu cầu, cần đồng thuận lại; không thu lần hai khi DS-0001 chưa rõ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[2,false,\"DS-0001\"]"
+  },
+  {
+   "id": "R26-N7 F-11 ĐK 47: đối soát rõ thành công đúng 15:00, chỗ còn giữ thì kiểm lại rồi xác nhận đúng một lần; 15:01, hết suất hoặc chuyên gia ngưng thì không",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[[\"dasudung\",\"xacnhan\",1,1],[\"dong\",null,1,0],[\"doisoat\",null,1,0],[\"dong\",null,1,0]]"
+  },
+  {
+   "id": "R26-N6 một giờ vướng nhiều điều kiện: màn nêu đủ các lý do",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "19:00 Thứ Sáu 08/01/2027 15:00 Thứ Sáu 08/01/2027 Đã có người giữ Hết suất trả bài ngày đến hạn Chuyên gia đã đủ số buổi trong ngày"
+  },
+  {
+   "id": "R13-NGOAILE-3 ngưng lúc đang giữ chỗ (chưa trả): chặn mua, trả chỗ, đóng đề nghị, không lịch",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-NGOAILE-4 ngưng khi đang thanh toán: trả giờ và suất ngay (F-11 ĐK 48), không thành lịch, bảo toàn vụ đối soát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-TAI-1 hai khách, hai giờ, một suất: U1 giữ thì U2 bị chặn; hết giữ thì trả suất, U2 chốt được, U1 không mở lại chỗ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[\"3/3\",\"tai\",\"2/3\",\"ok\",\"3/3\"]"
+  },
+  {
+   "id": "R13-TAI-2 chiều ngược: U2 chốt trước, U1 không giữ được dù giờ 19:00 còn trống",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-TAI-2b xin giờ khác giữ nguyên một chủ đề, cùng yêu cầu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-DK-TRUOC điều kiện của đề nghị đứng trước nút đồng ý",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-TAI-3 giữ chỗ chuyển thành lịch: suất vẫn 3/3, không tính hai lần",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-slot tối đa 3 giờ ưu tiên",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-E1-1 chuyên gia: giờ ưu tiên, tải công việc, hạn phản hồi, 4 thao tác, nhãn \"Nhận theo yêu cầu\"; không thấy hồ sơ riêng",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-NHAN-1 nhãn \"Chờ chuyên gia\" chỉ hiện một lần",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-E1-2 chuyên gia nhận: ghi \"chưa phải lịch chính thức\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-lich-2 sau xác nhận: lịch ở \"Lịch đã xác nhận\", không còn ở \"Đề nghị\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-E1-3 chuyên gia: ba mục Cần phản hồi / Lịch sắp tới / Bài cần giao",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-JUMP-free-S5 nhảy thẳng: trạng thái nhất quán",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "Điền sẵn bằng điều khiển thử: đã gửi yêu cầu YC-0107; chuyên gia đã phản hồi lúc 08:00, gi"
+  },
+  {
+   "id": "R12-JUMP-paid-S5 nhảy thẳng: trạng thái nhất quán",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "Điền sẵn bằng điều khiển thử: đã gửi yêu cầu YC-0107; chuyên gia đã phản hồi lúc 08:00, gi"
+  },
+  {
+   "id": "R12-JUMP-tuchoi-S5 nhảy thẳng: trạng thái nhất quán",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "Điền sẵn bằng điều khiển thử: đã gửi yêu cầu YC-0107; chuyên gia đã phản hồi lúc 08:00, gi"
+  },
+  {
+   "id": "R12-JUMP-quahan-S5 nhảy thẳng: trạng thái nhất quán",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "Điền sẵn bằng điều khiển thử: đã gửi yêu cầu YC-0107; chuyên gia đã phản hồi lúc 08:00, gi"
+  },
+  {
+   "id": "R12-JUMP-ngung-S5 nhảy thẳng: trạng thái nhất quán",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "Điền sẵn bằng điều khiển thử: đã gửi yêu cầu YC-0107; chuyên gia đã phản hồi lúc 08:00, gi"
+  },
+  {
+   "id": "R12-JUMP-tranh-S5 nhảy thẳng: trạng thái nhất quán",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "Điền sẵn bằng điều khiển thử: đã gửi yêu cầu YC-0107; chuyên gia đã phản hồi lúc 08:00, gi"
+  },
+  {
+   "id": "R12-JUMP-muon-S6 nhảy thẳng: trạng thái nhất quán",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "Điền sẵn bằng điều khiển thử: đã gửi yêu cầu YC-0107; chuyên gia đã phản hồi lúc 08:00, gi"
+  },
+  {
+   "id": "R12-JUMP-free-S7 nhảy thẳng: trạng thái nhất quán",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "Điền sẵn bằng điều khiển thử: đã gửi yêu cầu YC-0107; chuyên gia đã phản hồi lúc 08:00, gi"
+  },
+  {
+   "id": "R12-UX03-paid-1 đồng ý 14:30: giữ chỗ đến 14:45, Mua (mô phỏng) mở",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-paid-2 thanh toán mô phỏng thành công: xác nhận một lần",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-tuchoi khách thấy lý do, không tính là hủy, có lối chọn chuyên gia khác (nút)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-lamro-1 hỏi làm rõ một lượt: nút khóa sau lần đầu, Nhận chờ khách trả lời",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-lamro-2 khách trả lời: chuyên gia nhận được",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-RENEW hết hạn mọi giờ: xin đề nghị mới trong CÙNG yêu cầu, không gán lỗi hủy cho chuyên gia",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-REP-1 báo vấn đề khi chưa có mã lịch: gắn hồ sơ/gói",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-NHAN-2-ngung chỉ một nút \"Báo vấn đề\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-NHAN-2-coc chỉ một nút \"Báo vấn đề\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-datlai đặt lại từ Lịch của tôi về điểm vào \"Đặt lại\", không có Mua",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-A1-1 thanh điều hướng khách được thay bằng hàng việc",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "Hàng việc đặt lịch Vụ việc sau buổi Nguồn tri thức Yêu cầu tài khoản"
+  },
+  {
+   "id": "R13-A1-2 DS-0001: người đối soát \"Chờ phân công\" kèm mốc chuyển cấp; mốc không vượt 15:00 (hoàn tất giờ 19:00)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "15:00 Thứ Sáu 08/01/2027 (giờ Việt Nam)"
+  },
+  {
+   "id": "R13-A1-3 vai chính: nhận việc, hẹn cập nhật, báo tình trạng, chuyển người đối soát; tiền và lịch không đổi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[\"Hàng việc đặt lịch\",\"Vụ việc sau buổi\",\"Nguồn tri thức\",\"Yêu cầu tài khoản\",\"Hẹn cập nhật sau 1 giờ\",\"Báo tình trạng cho hai bên\",\"Chuyển người đối soát\",\"Chuyển cấp PO\"]"
+  },
+  {
+   "id": "R13-A1-4 khách thấy cập nhật tình trạng trung tính",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-A1-5 người thay nhận được việc, ghi rõ người thay",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-A1-6 không có người thay: không ai nhận được, chỉ chuyển cấp, \"Chờ phân công\" kèm mốc",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-A1-7 xung đột lợi ích: A1 không nhận, không đóng vụ liên quan mình; chuyển người thay, giữ mốc",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-A1-8 đã yêu cầu người thay nhưng vẫn \"Chờ phân công\" vì chưa có người",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-A1-9 không có nút nhận lịch thay, xác nhận/hoàn tiền, ép lịch, xem hồ sơ riêng, đóng vụ của mình (mọi ca trực, mọi bước UX03)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R12-UX03-A1-2 hàng việc rỗng khi không có can thiệp",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R20-08-UX04 mốc 08/03 12:59 (nhánh nợ bài): \"Chưa đến hạn · đã gửi 1/2 phần\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "theo dõi=false"
+  },
+  {
+   "id": "R20-08-UX04 mốc 08/03 13:00 (nhánh nợ bài): \"Chưa đến hạn · đã gửi 1/2 phần\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "theo dõi=false"
+  },
+  {
+   "id": "R20-08-UX04 mốc 11/03 10:59 (nhánh nợ bài): \"Chưa đến hạn · đã gửi 1/2 phần\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "theo dõi=false"
+  },
+  {
+   "id": "R20-08-UX04 mốc 11/03 11:00 (nhánh nợ bài): \"Đến hạn · đã gửi 1/2 phần\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "theo dõi=false"
+  },
+  {
+   "id": "R20-08-UX04 mốc 11/03 11:01 (nhánh nợ bài): \"Quá hạn · đã gửi 1/2 phần\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "theo dõi=true"
+  },
+  {
+   "id": "R20-08-UX04 mốc 12/03 09:00 (nhánh nợ bài): \"Đã bàn giao đủ 2/2 · trễ 22 giờ\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "theo dõi=true"
+  },
+  {
+   "id": "R20-08-UX04 giao đủ tại mốc 11:00, xem lúc 11/03 10:59: \"Chưa đến hạn · đã gửi 1/2 phần\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R20-08-UX04 giao đủ tại mốc 11:00, xem lúc 11/03 11:00: \"Đã bàn giao đủ 2/2 · đúng hạn (giao lúc 11:00)\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R20-08-UX04 giao đủ tại mốc 11:00, xem lúc 11/03 11:01: \"Đã bàn giao đủ 2/2 · đúng hạn (giao lúc 11:00)\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-rep-1 hết cửa sổ phản đối vẫn có Báo vấn đề; lựa chọn \"Phản đối\" bị khóa",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-SENT-UX04 trước gửi: \"Chưa gửi\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-rep-2 bấm hai lần: một vụ, hai diễn biến, mốc tiếp nhận theo đồng hồ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-ca11 báo thêm gửi nhầm: một vụ gốc + một việc riêng tư liên kết",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-A1 điều phối thấy vụ gốc, theo dõi trễ, việc riêng tư; nói không xem Tâm sự",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-E1 chuyên gia không kết luận vụ của mình",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-U2 khách khác không thấy vụ việc",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-rep-3 trước 13:00 08/03 lựa chọn \"Phản đối\" còn mở",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-E1-nop chuyên gia nộp đúng mốc 11:00: đúng hạn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-sus chuyên gia ngưng: nút nộp khóa, quyền không tự phục hồi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-sus-A1 48 giờ không đặt lại mốc; yêu cầu bổ sung khóa",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-nham E1 gửi lại đúng người, không tự đóng sự cố",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-vang buổi Cần kiểm tra: chưa tính nghĩa vụ, vẫn báo được",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "DL-L16 gửi 08:00 miễn phí: hạn riêng từng giờ, đúng mốc 15:00 và 16:00 vẫn được, tải lại không kéo dài",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"chon14:59\":true,\"chon15:00\":true,\"chon15:01\":true,\"chon15:10\":true,\"chon16:00\":true,\"chon16:01\":true,\"taiLaiGiuHan\":true,\"hanRieng\":true,\"chotF1915:00\":true,\"chotF2016:00\":true,\"mocCuSau1Phut\":true}"
+  },
+  {
+   "id": "DL-L17 gửi 08:00 có phí mô phỏng: 14:45 và 15:45 giữ đủ 15 phút; muộn một phút bị chặn; không mở chỗ thứ hai",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"giuDen15:00\":true,\"con15:00\":true,\"chan14:46\":true,\"manCu14:46\":true,\"giuDen16:00\":true,\"con16:00\":true,\"chan15:46\":true,\"manCu15:46\":true,\"motCho\":true}"
+  },
+  {
+   "id": "DL-L18 gửi 03:00: giờ 20:00 cũng hạn 15:00; có phí bắt đầu 15:00 vẫn giữ đủ đến 15:15",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"mocGui\":true,\"han20\":true,\"mienPhi1500\":true,\"mienPhi1501Het\":true,\"phi19\":true,\"giu1515\":true,\"khongCat\":true,\"khongChoHai\":true,\"phi1501Chan\":true}"
+  },
+  {
+   "id": "DL-L19 đúng mốc 15:00, hai lần chốt, thay đề nghị cùng lúc: một kết quả thắng, lưu căn cứ, không theo đồng hồ máy khách · KHÔNG mô phỏng: hai thẻ thật cùng lúc (chỉ là hai lệnh nối tiếp)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"motLich\":true,\"canCu\":true,\"trungTinh\":true,\"thayTruoc\":true,\"dongYV2\":true,\"thaySauBiChan\":true}"
+  },
+  {
+   "id": "DL-L20 hạn phản hồi 24 giờ, một lượt làm rõ 12 giờ, sửa không kéo dài hạn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"han0800\":true,\"a_dungMocCon\":true,\"a_het\":true,\"a_khongNhanMuon\":true,\"b_hanKhach\":true,\"b_chuaNhan\":true,\"b_hanMoi\":true,\"b_khongHoiLanHai\":true,\"b_hetMotLan\":true,\"c_het\":true,\"c_dungLai\":true,\"d_baoMotLan\":true,\"d_hanCu\":true,\"gioMuonNhat\":true}"
+  },
+  {
+   "id": "DL-L21 liền kề 19:45 hợp lệ với khoảng trống 0; khoảng trống 15 phút thì 20:00 mới nhận được; 4 giờ báo trước không chặn liền kề · KHÔNG mô phỏng: người chốt là vai U1 thay cho U2",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"g0\":true,\"g0Chot\":true,\"g15\":true,\"g15ManCu\":true,\"g15Chot20\":true,\"tinhCaChoGiu\":true,\"choGiuLienKe\":true}"
+  },
+  {
+   "id": "DL-L22 hai khách, hai giờ, một suất cuối: một người chốt; bỏ giữ thì trả suất; thành lịch vẫn 3/3; giảm trần giữ cam kết",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"dau23\":true,\"u2Truoc\":true,\"u2Chot\":true,\"xinGioKhac\":true,\"u1Truoc\":true,\"day33\":true,\"giamTran\":true,\"dangGiu\":true,\"boThiTra\":true,\"thanhLich33\":true}"
+  },
+  {
+   "id": "DL-L23 sai từng điều kiện lúc chốt trên màn cũ: không đồng thuận, không giữ, không mua, có lý do; giờ khác còn hợp lệ vẫn chọn được",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"tuCach_free\":true,\"tuCach_paid\":true,\"quyen_free\":true,\"quyen_paid\":true,\"phienBan_free\":true,\"phienBan_paid\":true,\"lichE1_free\":true,\"lichE1_paid\":true,\"lichU1_free\":true,\"lichU1_paid\":true,\"chuanBi_free\":true,\"chuanBi_paid\":true,\"suat_free\":true,\"suat_paid\":true,\"soBuoi_free\":true,\"soBuoi_paid\":true,\"suatPilot_free\":true}"
+  },
+  {
+   "id": "DL-L24 đối soát qua hạn 15:00: giờ và suất được trả, vụ tiền mở riêng; 18:30 báo thành công không tạo lịch; không thu lần hai",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"choDoiSoat\":true,\"chanDoi\":true,\"toi1500\":true,\"qua1500\":true,\"khongLich1830\":true,\"vuMo\":true,\"khongThuHai\":true}"
+  },
+  {
+   "id": "DL-L25 ngưng 14:50 khi đang giữ chỗ (chưa trả / chưa rõ): chặn mua, trả giờ và suất ngay, không lịch; khôi phục không trả lại chỗ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"a_dong\":true,\"a_khong48\":true,\"a_tien\":true,\"a_khoiPhuc\":true,\"b_dong\":true,\"b_khong48\":true,\"b_tien\":true,\"b_khoiPhuc\":true,\"b_vuCon\":true}"
+  },
+  {
+   "id": "DL-L26 lịch \"Chờ xác nhận\" từ luồng cũ: ngưng thì \"Cần xử lý\"; muốn nhận phải qua đề nghị và đồng thuận mới; kiểm kê theo trạng thái",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"nhan\":true,\"a_canXuLy\":true,\"a_dieuPhoi\":true,\"c_kiemKe\":true,\"b_dongLichCu\":true,\"b_chuaXacNhan\":true,\"b_dongThuanMoi\":true,\"c_ve0\":true}"
+  },
+  {
+   "id": "DL-L27 1/2 là tiến độ; sai định dạng chưa tính; đủ và mở được mới \"Đã bàn giao\" không chờ khách; hỏng từ đầu thì mở lại theo hạn gốc",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"motNua\":true,\"saiDinhDang\":true,\"du\":true,\"moLai\":true,\"lichSu\":true,\"khacPhuc\":true}"
+  },
+  {
+   "id": "DL-L28 mốc biên hạn giao 11:00 của gói 10 ngày: chưa đủ và vừa giao đủ tại 10:59, 11:00:00, 11:00:01, 11:01",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"chua10:59\":true,\"du10:59\":true,\"chua11:00\":true,\"du11:00\":true,\"chua11:00:01\":true,\"du11:00:01\":true,\"chua11:01\":true,\"du11:01\":true}"
+  },
+  {
+   "id": "DL-L29 sau đăng nhập: đặt lịch về màn soạn; từ ghi chú chỉ mang tham chiếu riêng; E1 bị ngưng thì \"Không tìm thấy\"; xem hồ sơ về hồ sơ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"a\":true,\"b\":true,\"b_E1\":true,\"c\":true,\"c_duongVe\":true,\"d\":true}"
+  },
+  {
+   "id": "DL-L30 tự nghỉ nhận việc: không yêu cầu mới; yêu cầu chưa đề nghị đóng; đề nghị đã gửi và lịch còn nguyên; vẫn đăng bài, không nhãn vai · KHÔNG mô phỏng: ba đối tượng cùng tồn tại một lúc (chạy ba lượt riêng); nhãn ở phản hồi cũ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"yeuCauDong\":true,\"hoSo\":true,\"khongNut\":true,\"lenhGuiBiChan\":true,\"deNghiCon\":true,\"lichCon\":true,\"rutDuoc\":true,\"dangKhongNhan\":true,\"doiChungCoNhan\":true}"
+  },
+  {
+   "id": "DL-L31 sáu sự kiện thông báo: đúng số thư, hết hạn không thư, gõ nháp không thư, gửi lại không thêm sự kiện, thư không có nội dung tư vấn · KHÔNG mô phỏng: gửi thư thật; sự kiện 5 và 6 chỉ là dòng nhật ký giả",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"goNhap0\":true,\"gui1\":true,\"goSua0\":true,\"sua1\":true,\"guiLai\":true,\"thuTrungTinh\":true,\"rut1\":true,\"deNghi1\":true,\"chot\":true,\"sk56\":true,\"lamro1\":true,\"tuchoi1\":true,\"hetHanKhongThu\":true}"
+  },
+  {
+   "id": "DL-L32 ví dụ mục 4a: chờ 2 giờ, 4 lượt, mất giờ 1/1; từ chối không tính là hủy; hủy quá tải 1; mẫu số 0 ghi \"chưa có dữ liệu\" · KHÔNG mô phỏng: thu sự kiện thật từ thao tác; chỉ là phép tính",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"cho2\":true,\"luot4\":true,\"matGio11\":true,\"matGio0\":true,\"tuChoiKhongHuy\":true,\"huyQuaTai1\":true,\"mienPhi\":true,\"mauSo0\":true}"
+  },
+  {
+   "id": "DL-A01 A1 nhận việc, hẹn, báo tình trạng: hai bên thấy vai và mốc; A1 không thấy nội dung riêng",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"toiThieu\":true,\"dieuHuong\":true,\"U1\":true,\"E1\":true}"
+  },
+  {
+   "id": "DL-A02 A1 gọi thẳng nhận lịch thay, đồng ý thay, xác nhận tiền, hoàn tiền: đều bị từ chối, không đổi gì",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"nhanThay\":true,\"dongYThay\":true,\"xacNhanTien\":true,\"hoanTien\":true,\"khongNut\":true}"
+  },
+  {
+   "id": "DL-A03 người thay nhận bàn giao: đủ mã, trạng thái, hạn, việc tiếp; mốc ban đầu giữ nguyên",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"banGiao\":true,\"giuMoc\":true,\"tenVai\":true}"
+  },
+  {
+   "id": "DL-A04 không người đối soát, không người thay: \"Chờ phân công\" kèm mốc 15:00; tới mốc báo PO, ngừng nhận mới phần bị ảnh hưởng · KHÔNG mô phỏng: gửi báo cho PO thật",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"cho\":true,\"toiMoc\":true,\"khongTen\":true}"
+  },
+  {
+   "id": "DL-A05 A1 là bên liên quan: không nhận, không đóng, chỉ chuyển; giữ chờ có kiểm soát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"khongNhan\":true,\"chiChuyen\":true,\"khongDong\":true}"
+  },
+  {
+   "id": "DL-A06 quá lần cập nhật đã hẹn: lên đầu hàng, chuyển cấp ghi vai; hai bên thấy câu trung tính; không tự đóng",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"truoc\":true,\"lenDau\":true,\"capVai\":true,\"trungTinh\":true}"
+  },
+  {
+   "id": "DL-P10 tệp đầu 10:50 hỏng: không lấy làm giờ giao đủ; bản dùng được 09:00 12/03 trễ 22 giờ, sửa thông thường trước 09:00 19/03",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"chuaGiao\":true,\"quaHan\":true,\"tre22\":true,\"haiMoc\":true,\"han19\":true}"
+  },
+  {
+   "id": "DL-P11 báo hai lần rồi báo gửi nhầm: một vụ gốc và một việc riêng tư mức Khẩn; gửi lại đúng người không tự đóng việc riêng tư · KHÔNG mô phỏng: người phụ trách riêng cho việc riêng tư",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"motGoc\":true,\"guiLai\":true,\"conMo\":true}"
+  },
+  {
+   "id": "DL-P12 ngưng, khôi phục, ngưng lần hai: giữ mốc 48 giờ của lần đầu; quyền không tự phục hồi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"quyenKhongTuVe\":true,\"giuMoc\":true}"
+  },
+  {
+   "id": "DL-P14 người bị khóa yêu cầu xóa: đã xác minh thì có mã và trạng thái; chưa chứng minh chính chủ thì bị chặn; không có khiếu nại hay mở khóa · KHÔNG mô phỏng: nhánh bản thật \"không tạo bản ghi\"; vai là U1 thay U2",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"chuaGui\":true,\"maTrangThai\":true,\"nhanhChuaXM\":true,\"nhanhChuaXM_khongLo\":true,\"khach\":true,\"khach_khongLo\":true,\"khongKhieuNai\":true,\"hoanTat\":true}"
+  },
+  {
+   "id": "LDA-02 chủ đề bị thu hẹp khi đang soạn: gửi bị từ chối \"Nội dung không khả dụng\", chữ còn, không đăng một phần; đối chứng đăng được · KHÔNG mô phỏng: danh sách, số đếm và đường dẫn cũ sau khi thu hẹp",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"tuChoi\":true,\"chuCon\":true,\"khongLyDo\":true,\"doiChung\":true}"
+  },
+  {
+   "id": "LDA-03 nguồn mất: câu chung \"Nguồn không còn khả dụng\", chữ tự viết còn, không nêu lý do; đối chứng nguồn còn thì hiện · KHÔNG mô phỏng: gói gửi AI và tóm tắt phiên",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"cauChung\":true,\"chuCon\":true,\"doiChung\":true,\"ux08\":true}"
+  },
+  {
+   "id": "LDA-04 hết phiên, tài khoản khác: màn không hiện chữ; U2 về Khám phá với câu báo; chữ không theo sang; đối chứng đúng tài khoản thì khôi phục",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"che\":true,\"veKhamPha\":true,\"khongCon\":true,\"doiChung\":true}"
+  },
+  {
+   "id": "LDA-04b không khôi phục được thì nói rõ: (a) đã đóng trang, (b) phần trích mất quyền, (c) đích mất quyền; không tự gửi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"a\":true,\"b\":true,\"c\":true,\"doiChung\":true}"
+  },
+  {
+   "id": "LDA-05 thẻ khác dùng lượt cuối: câu hỏi ở thẻ này còn, lượt về 0 không âm, câu trả lời nằm dưới đúng câu hỏi và có thời điểm · KHÔNG mô phỏng: hai thẻ thật cùng gửi; báo \"đang được xử lý ở nơi khác\"; tải lại trang",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"motLuot\":true,\"giuCau\":true,\"khongGanNham\":true}"
+  },
+  {
+   "id": "LDA-10 0 lượt: báo giờ làm mới, giữ câu hỏi, ba lối, đổi ý thì không đăng, qua 00:00 không tự gửi; đối chứng còn 1 lượt thì gửi được",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"doiChung\":true,\"gioMoi\":true,\"giu\":true,\"xemTruoc\":true,\"doiY\":true,\"khongTuGui\":true}"
+  },
+  {
+   "id": "LDA-11 AI tạm dừng: chặn trước khi hỏi, không trừ lượt, không hiện tiền; ghi chú và hỗ trợ vẫn chạy · KHÔNG mô phỏng: con số 35 và 41,20 USD; màn chi phí của A1 (S-44); đối chứng 34,00 USD",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"khongTru\":true,\"chu\":true,\"ghiChu\":true,\"hoTro\":true}"
+  },
+  {
+   "id": "LDA-15 quay lại sau một tháng: thẻ nêu lần cập nhật, loại nguồn, bản mới; một hành động chính mở phần thay đổi, không tự chuyển v2; hết lượt giữ câu · KHÔNG mô phỏng: nguồn R3 bị thu hẹp; nút \"Gửi lại\"; đối chứng không có thay đổi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"the\":true,\"motChinh\":true,\"khongTuV2\":true,\"hetLuot\":true}"
+  },
+  {
+   "id": "LDA-16 tổng ngân sách chạm trần: đọc bài, sửa ghi chú, xóa phiên, hỗ trợ vẫn chạy; hỏi AI bị chặn, không hiện tiền · KHÔNG mô phỏng: con số 50 USD; tác vụ dự phòng; thu hồi nhóm quyền ở S-24",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"docBai\":true,\"ghiChu\":true,\"xoaPhien\":true,\"hoTro\":true,\"chanAI\":true}"
+  },
+  {
+   "id": "LDA-17 lượt ghi vào ngày nhận, chi ghi từng lần gọi vào tháng của lần gọi; lỗi không tiêu lượt nhưng chi vẫn ghi (F-14 ĐK 25) · KHÔNG mô phỏng: dịch vụ AI, kiểm ngân sách tháng 1; chỉ là phép tính",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"motLuot3112\":true,\"chiHaiThang\":true,\"luot10\":true,\"loiKhongTieu\":true}"
+  },
+  {
+   "id": "LDA-19 nhóm lưu ghi chú lần đầu: 3/8 = 38%, 2 người chưa đủ thời gian, loại nội bộ, chưa ai đủ thì \"chưa có dữ liệu\" (F-14 ĐK 27) · KHÔNG mô phỏng: thu sự kiện thật; chỉ là phép tính",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"ba8\":true,\"chuaDu2\":true,\"bienD7\":true,\"bienD0\":true,\"bienD8\":true,\"moDoc\":true,\"chuaCo\":true,\"noiBo\":true,\"duTuD8\":true,\"khongChu\":true}"
+  },
+  {
+   "id": "LDA-20 hết lượt vẫn mở được trợ giúp an toàn, không gửi nội dung nào · KHÔNG mô phỏng: nhận biết câu hỏi có dấu hiệu nguy cơ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"mo\":true}"
+  },
+  {
+   "id": "LDA-22 không nhớ giờ sinh: tính phần độc lập, nêu phần thiếu, không tự lấy giờ giả",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"haiPhan\":true,\"laSo\":true}"
+  },
+  {
+   "id": "LDA-29 câu hỏi riêng khi bị chặn không lọt ra hỗ trợ, liên kết, đặt lịch, cộng đồng, thông báo; đối chứng tự đăng thì có đúng một bài",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"luot_baLoi\":true,\"luot_khongLot\":true,\"ns_baLoi\":true,\"ns_khongLot\":true,\"doiChung\":true}"
+  },
+  {
+   "id": "LDA-31 từ ghi chú tới màn soạn: mô tả trống, ghi chú chưa chọn; E1 chỉ nhận đúng mô tả; không giữ, không lịch, không mua · KHÔNG mô phỏng: đính kèm ghi chú và xem trước (đối chứng)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"trong\":true,\"E1\":true,\"khongMua\":true}"
+  },
+  {
+   "id": "LDA-32 năm chỉ số trên mười yêu cầu giả: 4 giờ, 20 giờ, 3 lượt, 1/7 = 14%, 2/4 = 50%, 1 lịch; nhóm tách riêng (F-14 ĐK 26) · KHÔNG mô phỏng: thu sự kiện thật; chỉ là phép tính",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"trungVi4\":true,\"p90_20\":true,\"coPhanHoi7\":true,\"tach111\":true,\"luot3\":true,\"mat17\":true,\"bo24\":true,\"huy1\":true,\"loaiNoiBo\":true,\"mienPhi\":true,\"mauSo0\":true}"
+  },
+  {
+   "id": "LDA-33 đích sau đăng nhập: a) đặt lịch giữ gói quan tâm, b) xem hồ sơ, c) gói gỡ, d) E1 ngưng hoặc tự nghỉ, e) chủ đề mất quyền; 0 yêu cầu trước khi tự bấm Gửi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"a\":true,\"a_boDuoc\":true,\"a_doiChung\":true,\"b\":true,\"c\":true,\"d\":true,\"d_haiDuong\":true,\"d_tuNghi\":true,\"e\":true,\"e_haiDuong\":true}"
+  },
+  {
+   "id": "R24-NHE-3 mốc chuyển cấp vụ tiền theo giờ khách chọn: 19:00 → 15:00, 20:00 → 16:00",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"F19\":true,\"F20\":true}"
+  },
+  {
+   "id": "R24-NHE-6 khoảng trống mặc định 0 phút khớp dữ liệu mẫu; hồ sơ khai đủ ba số và số buổi mỗi ngày",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"gap0\":true,\"baoTruoc\":true,\"tran\":true,\"soBuoi\":true}"
+  },
+  {
+   "id": "UX05-b một admin: không duyệt được, ghi cần PO",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX05-a có người xác nhận: duyệt được sau gửi duyệt v2",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX05-3 thu hồi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX05-1 xem trước phạm vi đọc",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX05-4 khách thường không vào khu quản trị",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-link liên kết cũ vô hiệu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-SENT-UX06 trước gửi \"Chưa gửi\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-2 hỗ trợ: một phiếu, nhãn \"Đã gửi\", nút khóa dạng đã xong",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-3 xóa: nút khóa tới khi tick, nêu vụ việc chưa đóng",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-4 sau yêu cầu xóa vẫn bị khóa; \"đã gửi\" khác \"chưa được phép\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-5 không có đường mở lại quyền",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX07-1 còn 1 lượt: có câu trả lời mẫu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX07-2 hết lượt: Hỏi khóa có lý do + giờ làm mới tuyệt đối, giữ câu hỏi, có \"Lưu câu hỏi riêng\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX07-2b lưu câu hỏi riêng: nút thành \"Đã lưu\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX07-3 AI tạm dừng: Hỏi khóa, 0 câu trả lời, không lộ số tiền",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-UX07-S2-1 đúng ba lối F-06 ĐK 37; không gửi hỗ trợ kèm câu hỏi, không thẻ chuyên gia, không nhắc làm mới",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[\"Đọc bài liên quan\",\"Lưu câu hỏi riêng\",\"Xem trước câu hỏi\"]"
+  },
+  {
+   "id": "R12-CAN-UX07 ba lối là nút thật và dẫn đúng nơi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[true,true,true]"
+  },
+  {
+   "id": "R13-ZQX-1 câu hỏi có chuỗi ZQX-7731: không vào hỗ trợ, liên kết, dữ liệu chia sẻ, bài cộng đồng, màn vai khác khi chưa xác nhận",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R13-ZQX-2 đối chứng: sau khi khách tự bấm Đăng, chuỗi CHỈ xuất hiện ở bài cộng đồng (phép dò có thể thấy)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[\"bài cộng đồng\",\"U2:HT2-S1\"]"
+  },
+  {
+   "id": "R11-UX08-1 Khách đọc bài, nút dẫn đăng nhập",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-2 đăng nhập đưa tới S2",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "REQ22-11 UX08-S2 chưa chọn thì chưa lập được: không chọn sẵn, gọi thẳng lệnh cũng không tạo",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-3 lập lá số",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-4 hỏi AI: ngữ cảnh, lượt 7/10",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-5 lưu phiên",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-6 hỏi sâu: lượt 6/10",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-NHAN-3 UX08-S6 chỉ một nút \"Tiếp tục phiên\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-7 quay lại sau một tuần có \"Bạn còn làm được\" dạng nút",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-src S6 có \"Bạn còn làm được\" (nút)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-del S6 có \"Bạn còn làm được\" (nút)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-two S6 có \"Bạn còn làm được\" (nút)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-meth S6 có \"Bạn còn làm được\" (nút)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-noh S6 có \"Bạn còn làm được\" (nút)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "REQ22-12 UX08 có hai bản lá số: không chọn sẵn bản nào để hỏi tiếp; trả lời giữ đúng bản đã dùng dù đổi lựa chọn sau đó",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[true,0,true,true]"
+  },
+  {
+   "id": "REQ22-13 UX08-S6 so hai bản: khác ranh giới nhà, vị trí Mặt trời không đổi, phiên gắn bản cũ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "REQ22-14 UX08 bổ sung giờ sinh: không tự lập, phải chọn và xác nhận cách chia nhà rồi mới có bản mới",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[0,[1,true,null,true]]"
+  },
+  {
+   "id": "R12-CAN-1 mọi nút \"Bạn còn làm được\" ở UX08 (6 nhánh × 6 bước × còn/hết lượt) bấm được và đổi màn hoặc trạng thái",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"n\":111,\"bad\":[],\"nb\":0}"
+  },
+  {
+   "id": "R12-NOOP-1 không còn nút bật nào chỉ có chữ (hành động rỗng) trong khung sản phẩm",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R13-KP-1 bài Khám phá không có nút hay hành vi lưu vào ghi chú (UX01-S1, UX08-S1, HT1-S1)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-NHAN-4 HT1-S3 chỉ một nút nền màu chính (đo màu nền thật)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-HT1-1 không biết giờ sinh: nêu rõ phần chưa tính được, không tự lấy 12:00",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-HT1-2 chưa viết việc muốn thử: không lưu được, có lý do và lối quay lại",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-HT1-DAT hành trình Nghề nghiệp đạt đủ 4 tiêu chí",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[true,true,true,true]"
+  },
+  {
+   "id": "R12-HT1-NEG nhảy thẳng tới bước cuối, chưa làm gì: tiêu chí \"gọi tên việc muốn thử\" Chưa đạt",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[false,false,true,false]"
+  },
+  {
+   "id": "R12-HT2-1 phát hiện thông tin nhận diện người kia",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-HT2-2 bỏ thông tin nhận diện",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-HT2-3 đổi sang Công khai cần xác nhận lại (nút Đăng khóa)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-HT2-DAT hành trình Mối quan hệ đạt đủ 4 tiêu chí (không đăng, tìm lại được)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[true,true,true,true]"
+  },
+  {
+   "id": "R12-HT2-NEG nếu đăng bài (chưa bỏ nhận diện) thì tiêu chí báo Chưa đạt (kiểm có thể thất bại)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[false,false,false,false]"
+  },
+  {
+   "id": "R12-HT3-1 v1 đánh dấu không dùng mới, nút \"Dùng v1\" khóa có lý do",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-HT3-2 báo lại cho lịch đã có vụ: thêm diễn biến, vẫn 1 vụ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-HT3-DAT hành trình Quay lại sau một tháng đạt đủ 4 tiêu chí",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[true,true,true,true]"
+  },
+  {
+   "id": "R12-HT3-NEG chưa làm gì thì 3/4 tiêu chí chưa đạt (kiểm có thể thất bại)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[false,false,false,true]"
+  },
+  {
+   "id": "R13-NAV thanh điều hướng đánh dấu đúng màn (chủ đề ở UX01-S4 là Cộng đồng; hỏi AI không đánh dấu)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[\"Khám phá\",\"Cộng đồng\",\"Hồ sơ\",\"Chuyên gia\",\"-\",\"Khám phá\",\"Hồ sơ\",\"Cộng đồng\",\"Hồ sơ\"]"
+  },
+  {
+   "id": "R11-ROLE-1 Người rà ngoài: mọi màn × nhánh chỉ xem, có nhãn; Khách không thấy dữ liệu riêng",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R11-ROLE-2 người khác (Khách, U2, E1, A1) không đọc lá số/ghi chú riêng ở UX02, UX08, HT1..HT3",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R13-MAU màu đo trên phần tử hiển thị thật đạt ngưỡng WCAG (chữ 4,5:1, chữ lớn và viền 3:1), gồm cả phần tử nằm dưới nút nổi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"phanTuDo\":24542,\"man\":1064,\"duoiNutNoi\":70,\"soCap\":42,\"thapNhat\":[[\"viền #757a88 trên #e8ecf5\",3.63],[\"viền #757a88 trên #f3edfa\",3.74],[\"viền #757a88 trên #eef7f1\",3.92]],\"loi\":0,\"bad\":[]}"
+  },
+  {
+   "id": "R12-FAB-1 theo hình học, cuộn tới cuối: nút nổi không đè dòng cuối ở mọi bước (kết luận \"không bị che\" cần xem ảnh kiem-nut-noi/)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"n\":51,\"bad\":[],\"nb\":0}"
+  },
+  {
+   "id": "R12-A11Y-FOCUS UX03-S4: Tab đi qua điều hướng rồi nội dung theo thứ tự trên xuống, nút Thử nghiệm ở cuối vòng rồi quay lại đầu, mọi điểm focus thấy được, viền >= 2px",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "sp=8 lùi=0 thiếu viền=0"
+  },
+  {
+   "id": "R12-A11Y-LAB mở ngăn thử nghiệm bằng bàn phím: focus vào nút Thu gọn; Enter đóng lại và focus về nút nổi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "focus=lab-close"
+  },
+  {
+   "id": "NET-1 không gọi mạng",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "ERR-1 không lỗi console/trang",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "HOME-1 một điểm bắt đầu, 11 luồng/hành trình, 6 vai, nút đặt lại",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "CODE-1 mã bước đúng, không màn trống ở mọi bước/nhánh/vai/trạng thái",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "LONG-1 không tràn ngang với văn bản dài (mọi tổ hợp)",
+   "vp": "phone390",
+   "ok": true,
+   "note": "0 lỗi []"
+  },
+  {
+   "id": "STATE-UX01 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX02 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX03 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX04 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX05 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX06 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX07 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX08 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-HT1 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-HT2 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-HT3 rỗng/lỗi/mất quyền/hết phiên/đồng thời có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-LAB-1 khung sản phẩm không chứa chọn vai/nhánh/trạng thái/đồng hồ/đặt lại/mã bước; lớp thử nghiệm chứa đủ",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"ctl\":0,\"txt\":false,\"inLab\":true}"
+  },
+  {
+   "id": "R11-LAB-2 nội dung sản phẩm bắt đầu trong 190 px đầu trang (có thanh điều hướng mới)",
+   "vp": "phone390",
+   "ok": true,
+   "note": "y=135"
+  },
+  {
+   "id": "R11-LAB-3 mobile: ngăn kéo mở thấy được, cao <= 80% màn, đóng lại được",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"x\":0,\"y\":185.6875,\"width\":390,\"height\":658.3125}"
+  },
+  {
+   "id": "UX01-a-1 bấm thảo luận ở Khám phá tới cổng đăng nhập, chưa gửi",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX01-a-2 đăng nhập đúng đích, số bài = 0",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-SENT-UX01a trước khi gửi: nhãn \"Chưa gửi\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX01-a-3 chỉ gửi khi bấm Gửi; sau gửi nhãn \"Đã gửi\", nút thành \"Đã gửi bài\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX01-b-1 chủ đề đổi quyền: \"Nội dung không khả dụng\", không nêu lý do hay tiêu đề, không tự gửi",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX01-b-2 nhánh b không có ô soạn, có lối về Cộng đồng và Khám phá (F-02 ĐK 51e)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-EXP-1 hết phiên: nội dung nháp bị che ngay, không hiện trên màn",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-NHAP-1 hết phiên: không gắn ĐỀ XUẤT/hỏi lại cho việc khôi phục đúng tài khoản (F-02 ĐK 50)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-EXP-2 đăng nhập lại đúng tài khoản: khôi phục nháp, không tự gửi",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-EXP-3 đăng nhập tài khoản khác: không thấy nháp của người trước",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-EXP-4 người khác đã đăng nhập thì chữ của người trước bị bỏ hẳn, kể cả khi người trước quay lại (F-02 ĐK 20, 27)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-EXP-5 không khôi phục được thì nói rõ, không gửi",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX02-a thiếu giờ sinh: không hiện nhà",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "REQ22-7 không có chữ \"Placidus\" ở mọi luồng, nhánh, bước, vai, trạng thái và trong mã nguồn bản mẫu",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"n\":6607,\"nb\":0,\"vd\":[]}"
+  },
+  {
+   "id": "REQ22-8 dữ liệu ban đầu: không cách chia nhà nào được chọn sẵn ở màn nào; không màn nào ngoài hai màn chọn và hồ sơ chuyên gia nêu tên cách chia nhà",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"n\":6607,\"bad\":[],\"nb\":0,\"pre\":[],\"np\":0,\"md\":[],\"nm\":0}"
+  },
+  {
+   "id": "REQ22-1 UX02-S1 có bước chọn, đúng hai cách, chưa chọn sẵn, nút lập khóa có lý do",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "REQ22-2 UX02-S1 nêu khác biệt, không nói cách nào đúng hơn, nói rõ cách khác chưa hỗ trợ và cho dừng",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "REQ22-3 \"giúp tôi chọn\" chỉ gợi ý, có nhãn thử nghiệm; chưa chọn, chưa tạo kết quả dù gọi thẳng lệnh",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[null,null,null]"
+  },
+  {
+   "id": "REQ22-4 nhảy bước khi chưa chọn: không có lá số, không áp cách mặc định, có đường về bước chọn",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "REQ22-5 chọn chưa phải xác nhận; xác nhận mới lập, đúng cách đã chọn",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[\"UX02-S1\",[\"eq\",null,null]]"
+  },
+  {
+   "id": "UX02-b đổi cách chia nhà: chỉ sau xác nhận, mã mới, bản cũ giữ nguyên, vị trí hành tinh không đổi",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[\"Cung nguyên (Whole Sign)\",true,false]"
+  },
+  {
+   "id": "REQ22-6 thiếu giờ sinh: bỏ bước chọn cách chia nhà, vẫn lập được phần không cần giờ",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "REQ22-9 hồ sơ E1: đọc theo cách trên lá số được chia sẻ, đủ hai cách, không gắn riêng một cách",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "REQ22-10 mục đã lưu ghi đúng cách người dùng đã chọn",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX02-c nguồn cũ mất quyền, chữ tự viết còn",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX02-d chỉ còn chữ tự viết",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-BUY-ENTRY-hoso-Khach điểm vào \"hoso\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "phone390",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-hoso-U1 điểm vào \"hoso\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "phone390",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-danhmuc-Khach điểm vào \"danhmuc\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "phone390",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-danhmuc-U1 điểm vào \"danhmuc\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "phone390",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-congdong-Khach điểm vào \"congdong\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "phone390",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-congdong-U1 điểm vào \"congdong\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "phone390",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-lienket-Khach điểm vào \"lienket\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "phone390",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-lienket-U1 điểm vào \"lienket\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "phone390",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-datlai-Khach điểm vào \"datlai\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "phone390",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-datlai-U1 điểm vào \"datlai\": không có nút Mua bật, có lý do, có lối gửi yêu cầu",
+   "vp": "phone390",
+   "ok": true,
+   "note": "mua bật=0"
+  },
+  {
+   "id": "R12-BUY-ENTRY-lienket-2 từ liên kết cũ: sang gửi yêu cầu mới, không sang mua",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-ENTRY-ghichu-1 từ ghi chú: chỉ mang ý định và tham chiếu riêng, ô mô tả trống, không chép ghi chú",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-ENTRY-ghichu-2 chưa viết mô tả thì chưa gửi, có lý do",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-ENTRY-ghichu-3 chuyên gia thấy mô tả đã viết, không thấy tham chiếu hay nội dung ghi chú",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-S27-1 Khách bấm đặt lịch → S-27 → về đúng màn soạn yêu cầu; không tự gửi, không giữ chỗ, không mở mua",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-S27-2 ý định xem hồ sơ: đăng nhập xong về hồ sơ, không về màn soạn",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-ENTRY-s27 lối vào qua đăng nhập S-27 về màn soạn",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-S27-3-quyen đích không còn hợp lệ: báo, không ô soạn, có đường quay lại an toàn",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-S27-3-ngung đích không còn hợp lệ: báo, không ô soạn, có đường quay lại an toàn",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-BUY-SWEEP nút Mua chỉ bật sau đồng thuận + gói có phí + đang giữ chỗ + chuyên gia còn tư cách (mọi luồng × nhánh × bước × vai × giai đoạn)",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"bad\":[],\"nbad\":0,\"enabled\":4,\"renders\":4944}"
+  },
+  {
+   "id": "R13-HAN-1 gửi 08:00 08/01/2027, miễn phí: 19:00 → 15:00; 20:00 → 16:00; hạn xem chung 20:00; có ngày, giờ, múi giờ",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"F19\":[\"19:00 Thứ Sáu 08/01/2027\",\"15:00 Thứ Sáu 08/01/2027\",\"Còn chọn được\"],\"F20\":[\"20:00 Thứ Sáu 08/01/2027\",\"16:00 Thứ Sáu 08/01/2027\",\"Còn chọn được\"]}"
+  },
+  {
+   "id": "R12-UX03-offer-1 đề nghị: \"Chuyên gia có thể nhận\", bảng so sánh, giờ + múi giờ, hạn giao, mã gói và phiên bản",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-HAN-2 gửi 08:00, có phí: bắt đầu giữ chỗ 14:45 / 15:45, hoàn tất 15:00 / 16:00",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"F19\":[\"19:00 Thứ Sáu 08/01/2027\",\"14:45 Thứ Sáu 08/01/2027\",\"15:00 Thứ Sáu 08/01/2027\",\"Còn chọn được\"],\"F20\":[\"20:00 Thứ Sáu 08/01/2027\",\"15:45 Thứ Sáu 08/01/2027\",\"16:00 Thứ Sáu 08/01/2027\",\"Còn chọn được\"]}"
+  },
+  {
+   "id": "R13-HAN-3 free lúc 15:00: chỉ chọn được [F19,F20]",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[\"F19\",\"F20\"]"
+  },
+  {
+   "id": "R13-HAN-3 free lúc 15:01: chỉ chọn được [F20]",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[\"F20\"]"
+  },
+  {
+   "id": "R13-HAN-3 free lúc 15:10: chỉ chọn được [F20]",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[\"F20\"]"
+  },
+  {
+   "id": "R13-HAN-3 free lúc 16:00: chỉ chọn được [F20]",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[\"F20\"]"
+  },
+  {
+   "id": "R13-HAN-3 free lúc 16:01: chỉ chọn được []",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R13-HAN-3 paid lúc 14:45: chỉ chọn được [F19,F20]",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[\"F19\",\"F20\"]"
+  },
+  {
+   "id": "R13-HAN-3 paid lúc 14:46: chỉ chọn được [F20]",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[\"F20\"]"
+  },
+  {
+   "id": "R13-HAN-3 paid lúc 15:10: chỉ chọn được [F20]",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[\"F20\"]"
+  },
+  {
+   "id": "R13-HAN-3 paid lúc 15:45: chỉ chọn được [F20]",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[\"F20\"]"
+  },
+  {
+   "id": "R13-HAN-3 paid lúc 15:46: chỉ chọn được []",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R13-HAN-4 gửi 03:00, hạn chung 15:00: giờ miễn phí 20:00 vẫn hạn 15:00, ghi rõ mốc gửi",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"F19\":[\"19:00 Thứ Sáu 08/01/2027\",\"15:00 Thứ Sáu 08/01/2027\",\"Còn chọn được\"],\"F20\":[\"20:00 Thứ Sáu 08/01/2027\",\"15:00 Thứ Sáu 08/01/2027\",\"Còn chọn được\"]}"
+  },
+  {
+   "id": "R13-HAN-5 gửi 03:00, lúc 15:01: cả hai giờ hết hạn, khác ca gửi 08:00",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-HAN-6 có phí, gửi 03:00: giữ chỗ 20:00 lúc 15:00 vẫn đủ đến 15:15 dù hạn chung 15:00 vừa hết",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"F19\":[\"19:00 Thứ Sáu 08/01/2027\",\"14:45 Thứ Sáu 08/01/2027\",\"15:00 Thứ Sáu 08/01/2027\",\"Còn chọn được\"],\"F20\":[\"20:00 Thứ Sáu 08/01/2027\",\"15:00 Thứ Sáu 08/01/2027\",\"16:00 Thứ Sáu 08/01/2027\",\"Còn chọn được\"]}"
+  },
+  {
+   "id": "R13-HAN-7 đúng mốc cuối 14:45 vẫn giữ được 19:00; đề nghị đã có chỗ giữ không mở chỗ thứ hai",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[1,1,\"F19\",\"dang\"]"
+  },
+  {
+   "id": "R13-HAN-8 chỗ giữ từ 14:45: còn đến đúng 15:00, 15:01 trả chỗ; dù 20:00 còn hạn vẫn không mở chỗ thứ hai, chỉ xin đề nghị lại trong cùng yêu cầu",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-HAN-9 15:10 chỉ còn 20:00: hạn giao tính theo 20:00, không theo giờ đã qua hạn",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-HAN-9 đối chiếu phép tính với bảng viết tay của mục 3",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[[900,960],[885,945],[900,900],[885,900]]"
+  },
+  {
+   "id": "DL-L01 gửi hai lần: một yêu cầu, một thư, không giữ giờ, không tiền, không nợ bài",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"chuaGui\":true,\"haiLanBam\":true,\"motYeuCau\":true,\"motThu\":true,\"khongGiu\":true,\"khongTien\":true,\"khongNoBai\":true}"
+  },
+  {
+   "id": "DL-L02 đề nghị gói khác: thấy phạm vi, giá khác; chưa mở mua",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"goiKhac\":true,\"giaHien\":true,\"chuaMua\":true,\"nutDongY\":true}"
+  },
+  {
+   "id": "DL-L03 đổi sang hai chủ đề: đề nghị cũ vô hiệu, chuyên gia quyết lại",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"khacDanhDau\":true,\"voHieu\":true,\"khongNut\":true,\"veCho\":true,\"lenhCuKhongChay\":true,\"v2\":true}"
+  },
+  {
+   "id": "DL-L04 hai khách cùng giờ cuối: một người giữ, người kia chọn lại trước khi trả",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"bao\":true,\"khongLo\":true,\"chuaDongY\":true,\"khongGiu\":true,\"chonGioKhac\":true,\"u2ChiThayMinh\":true}"
+  },
+  {
+   "id": "DL-L05 một khách, hai chuyên gia trùng giờ: không có hai chỗ giữ giao nhau",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"nhan\":true,\"chan\":true,\"lienKeDuoc\":true}"
+  },
+  {
+   "id": "DL-L06 còn giờ nhưng hết sức trả bài: không nhận hạn cũ, đưa phương án khác",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"khoa\":true,\"lyDo\":true,\"so\":true,\"lenhKhongChay\":true,\"khacMo\":true,\"gioKhac\":true}"
+  },
+  {
+   "id": "DL-L07 liên kết/đề nghị cũ: chỉ đề nghị còn hiệu lực chạy được, không ép giá mới",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"giuGia\":true,\"danhMucGiaMoi\":true,\"deNghiCuKhongChay\":true,\"lienKetKhongMua\":true}"
+  },
+  {
+   "id": "DL-L08 ngưng trước mua: đề nghị đóng, chặn mua, báo khách, không lịch, không 48 giờ",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"bao\":true,\"khongDongY\":true,\"khongLich\":true,\"chanMua\":true,\"thongBao\":true,\"khong48h\":true}"
+  },
+  {
+   "id": "DL-L09 ngưng sau xác nhận / khi nợ bài: REQ-50d đúng giai đoạn",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"truoc\":true,\"lichCanXuLy\":true,\"khongAp48TruocBuoi\":true,\"noBai48\":true}"
+  },
+  {
+   "id": "DL-L10 trả muộn/chưa rõ: một vụ đối soát, không thu lại, không tự xác nhận",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"hetGioKhiDangTra\":true,\"khongKetLuanThatBai\":true,\"chanMuaLai\":true,\"motVu\":true,\"khongLich\":true,\"khongTrung\":true}"
+  },
+  {
+   "id": "DL-L11 0 đồng: xác nhận ngay, không bước thanh toán, không giao dịch",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"nutGop\":true,\"xacNhanNgay\":true,\"khongGiaoDich\":true,\"khongMua\":true}"
+  },
+  {
+   "id": "DL-L12 rút quyền sau xác nhận (phần đọc và nhãn; soạn tổng kết KHÔNG mô phỏng)",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"docDuocTruoc\":true,\"ngungDocNgay\":true,\"khongTinhGiaoDu\":true,\"lichVanGiu\":true}"
+  },
+  {
+   "id": "DL-L13 hủy, không diễn ra, phản đối: không nợ bài sai; kết luận đã diễn ra giữ hạn gốc",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"huy\":true,\"khongDienRa\":true,\"phanDoi\":true,\"ketLuanGiuHanGoc\":true}"
+  },
+  {
+   "id": "DL-L14 gói 10 ngày, hết 7 ngày phản đối: vẫn báo chưa nhận; hạn từ giờ kết thúc",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"hetPhanDoi\":true,\"chuaDenHan\":true,\"hanTuGioKetThuc\":true,\"vanBaoDuoc\":true}"
+  },
+  {
+   "id": "DL-L15 bị đòi cọc khi mới gửi yêu cầu: báo bằng mã yêu cầu",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"truocKhiCoDeNghi\":true,\"ganMaYeuCau\":true,\"motMa\":true,\"chuaXacMinh\":true,\"khongDoiChungTu\":true}"
+  },
+  {
+   "id": "R13-NGOAILE-1 qua 15:00 giờ 19:00 đóng; đối soát lúc 18:30 KHÔNG tự xác nhận; vụ tiền còn mở riêng",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[\"doisoat\",[\"dong\",\"canmoi\"]]"
+  },
+  {
+   "id": "R13-NGOAILE-2 đề nghị mới trong cùng yêu cầu, cần đồng thuận lại; không thu lần hai khi DS-0001 chưa rõ",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[2,false,\"DS-0001\"]"
+  },
+  {
+   "id": "R26-N7 F-11 ĐK 47: đối soát rõ thành công đúng 15:00, chỗ còn giữ thì kiểm lại rồi xác nhận đúng một lần; 15:01, hết suất hoặc chuyên gia ngưng thì không",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[[\"dasudung\",\"xacnhan\",1,1],[\"dong\",null,1,0],[\"doisoat\",null,1,0],[\"dong\",null,1,0]]"
+  },
+  {
+   "id": "R26-N6 một giờ vướng nhiều điều kiện: màn nêu đủ các lý do",
+   "vp": "phone390",
+   "ok": true,
+   "note": "19:00 Thứ Sáu 08/01/2027 15:00 Thứ Sáu 08/01/2027 Đã có người giữ Hết suất trả bài ngày đến hạn Chuyên gia đã đủ số buổi trong ngày"
+  },
+  {
+   "id": "R13-NGOAILE-3 ngưng lúc đang giữ chỗ (chưa trả): chặn mua, trả chỗ, đóng đề nghị, không lịch",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-NGOAILE-4 ngưng khi đang thanh toán: trả giờ và suất ngay (F-11 ĐK 48), không thành lịch, bảo toàn vụ đối soát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-TAI-1 hai khách, hai giờ, một suất: U1 giữ thì U2 bị chặn; hết giữ thì trả suất, U2 chốt được, U1 không mở lại chỗ",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[\"3/3\",\"tai\",\"2/3\",\"ok\",\"3/3\"]"
+  },
+  {
+   "id": "R13-TAI-2 chiều ngược: U2 chốt trước, U1 không giữ được dù giờ 19:00 còn trống",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-TAI-2b xin giờ khác giữ nguyên một chủ đề, cùng yêu cầu",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-DK-TRUOC điều kiện của đề nghị đứng trước nút đồng ý",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-TAI-3 giữ chỗ chuyển thành lịch: suất vẫn 3/3, không tính hai lần",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-slot tối đa 3 giờ ưu tiên",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-E1-1 chuyên gia: giờ ưu tiên, tải công việc, hạn phản hồi, 4 thao tác, nhãn \"Nhận theo yêu cầu\"; không thấy hồ sơ riêng",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-NHAN-1 nhãn \"Chờ chuyên gia\" chỉ hiện một lần",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-E1-2 chuyên gia nhận: ghi \"chưa phải lịch chính thức\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-lich-2 sau xác nhận: lịch ở \"Lịch đã xác nhận\", không còn ở \"Đề nghị\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-E1-3 chuyên gia: ba mục Cần phản hồi / Lịch sắp tới / Bài cần giao",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-JUMP-free-S5 nhảy thẳng: trạng thái nhất quán",
+   "vp": "phone390",
+   "ok": true,
+   "note": "Điền sẵn bằng điều khiển thử: đã gửi yêu cầu YC-0107; chuyên gia đã phản hồi lúc 08:00, gi"
+  },
+  {
+   "id": "R12-JUMP-paid-S5 nhảy thẳng: trạng thái nhất quán",
+   "vp": "phone390",
+   "ok": true,
+   "note": "Điền sẵn bằng điều khiển thử: đã gửi yêu cầu YC-0107; chuyên gia đã phản hồi lúc 08:00, gi"
+  },
+  {
+   "id": "R12-JUMP-tuchoi-S5 nhảy thẳng: trạng thái nhất quán",
+   "vp": "phone390",
+   "ok": true,
+   "note": "Điền sẵn bằng điều khiển thử: đã gửi yêu cầu YC-0107; chuyên gia đã phản hồi lúc 08:00, gi"
+  },
+  {
+   "id": "R12-JUMP-quahan-S5 nhảy thẳng: trạng thái nhất quán",
+   "vp": "phone390",
+   "ok": true,
+   "note": "Điền sẵn bằng điều khiển thử: đã gửi yêu cầu YC-0107; chuyên gia đã phản hồi lúc 08:00, gi"
+  },
+  {
+   "id": "R12-JUMP-ngung-S5 nhảy thẳng: trạng thái nhất quán",
+   "vp": "phone390",
+   "ok": true,
+   "note": "Điền sẵn bằng điều khiển thử: đã gửi yêu cầu YC-0107; chuyên gia đã phản hồi lúc 08:00, gi"
+  },
+  {
+   "id": "R12-JUMP-tranh-S5 nhảy thẳng: trạng thái nhất quán",
+   "vp": "phone390",
+   "ok": true,
+   "note": "Điền sẵn bằng điều khiển thử: đã gửi yêu cầu YC-0107; chuyên gia đã phản hồi lúc 08:00, gi"
+  },
+  {
+   "id": "R12-JUMP-muon-S6 nhảy thẳng: trạng thái nhất quán",
+   "vp": "phone390",
+   "ok": true,
+   "note": "Điền sẵn bằng điều khiển thử: đã gửi yêu cầu YC-0107; chuyên gia đã phản hồi lúc 08:00, gi"
+  },
+  {
+   "id": "R12-JUMP-free-S7 nhảy thẳng: trạng thái nhất quán",
+   "vp": "phone390",
+   "ok": true,
+   "note": "Điền sẵn bằng điều khiển thử: đã gửi yêu cầu YC-0107; chuyên gia đã phản hồi lúc 08:00, gi"
+  },
+  {
+   "id": "R12-UX03-paid-1 đồng ý 14:30: giữ chỗ đến 14:45, Mua (mô phỏng) mở",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-paid-2 thanh toán mô phỏng thành công: xác nhận một lần",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-tuchoi khách thấy lý do, không tính là hủy, có lối chọn chuyên gia khác (nút)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-lamro-1 hỏi làm rõ một lượt: nút khóa sau lần đầu, Nhận chờ khách trả lời",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-lamro-2 khách trả lời: chuyên gia nhận được",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-RENEW hết hạn mọi giờ: xin đề nghị mới trong CÙNG yêu cầu, không gán lỗi hủy cho chuyên gia",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-REP-1 báo vấn đề khi chưa có mã lịch: gắn hồ sơ/gói",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-NHAN-2-ngung chỉ một nút \"Báo vấn đề\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-NHAN-2-coc chỉ một nút \"Báo vấn đề\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX03-datlai đặt lại từ Lịch của tôi về điểm vào \"Đặt lại\", không có Mua",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-A1-1 thanh điều hướng khách được thay bằng hàng việc",
+   "vp": "phone390",
+   "ok": true,
+   "note": "Hàng việc đặt lịch Vụ việc sau buổi Nguồn tri thức Yêu cầu tài khoản"
+  },
+  {
+   "id": "R13-A1-2 DS-0001: người đối soát \"Chờ phân công\" kèm mốc chuyển cấp; mốc không vượt 15:00 (hoàn tất giờ 19:00)",
+   "vp": "phone390",
+   "ok": true,
+   "note": "15:00 Thứ Sáu 08/01/2027 (giờ Việt Nam)"
+  },
+  {
+   "id": "R13-A1-3 vai chính: nhận việc, hẹn cập nhật, báo tình trạng, chuyển người đối soát; tiền và lịch không đổi",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[\"Hàng việc đặt lịch\",\"Vụ việc sau buổi\",\"Nguồn tri thức\",\"Yêu cầu tài khoản\",\"Hẹn cập nhật sau 1 giờ\",\"Báo tình trạng cho hai bên\",\"Chuyển người đối soát\",\"Chuyển cấp PO\"]"
+  },
+  {
+   "id": "R13-A1-4 khách thấy cập nhật tình trạng trung tính",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-A1-5 người thay nhận được việc, ghi rõ người thay",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-A1-6 không có người thay: không ai nhận được, chỉ chuyển cấp, \"Chờ phân công\" kèm mốc",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-A1-7 xung đột lợi ích: A1 không nhận, không đóng vụ liên quan mình; chuyển người thay, giữ mốc",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-A1-8 đã yêu cầu người thay nhưng vẫn \"Chờ phân công\" vì chưa có người",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-A1-9 không có nút nhận lịch thay, xác nhận/hoàn tiền, ép lịch, xem hồ sơ riêng, đóng vụ của mình (mọi ca trực, mọi bước UX03)",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R12-UX03-A1-2 hàng việc rỗng khi không có can thiệp",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R20-08-UX04 mốc 08/03 12:59 (nhánh nợ bài): \"Chưa đến hạn · đã gửi 1/2 phần\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": "theo dõi=false"
+  },
+  {
+   "id": "R20-08-UX04 mốc 08/03 13:00 (nhánh nợ bài): \"Chưa đến hạn · đã gửi 1/2 phần\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": "theo dõi=false"
+  },
+  {
+   "id": "R20-08-UX04 mốc 11/03 10:59 (nhánh nợ bài): \"Chưa đến hạn · đã gửi 1/2 phần\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": "theo dõi=false"
+  },
+  {
+   "id": "R20-08-UX04 mốc 11/03 11:00 (nhánh nợ bài): \"Đến hạn · đã gửi 1/2 phần\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": "theo dõi=false"
+  },
+  {
+   "id": "R20-08-UX04 mốc 11/03 11:01 (nhánh nợ bài): \"Quá hạn · đã gửi 1/2 phần\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": "theo dõi=true"
+  },
+  {
+   "id": "R20-08-UX04 mốc 12/03 09:00 (nhánh nợ bài): \"Đã bàn giao đủ 2/2 · trễ 22 giờ\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": "theo dõi=true"
+  },
+  {
+   "id": "R20-08-UX04 giao đủ tại mốc 11:00, xem lúc 11/03 10:59: \"Chưa đến hạn · đã gửi 1/2 phần\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R20-08-UX04 giao đủ tại mốc 11:00, xem lúc 11/03 11:00: \"Đã bàn giao đủ 2/2 · đúng hạn (giao lúc 11:00)\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R20-08-UX04 giao đủ tại mốc 11:00, xem lúc 11/03 11:01: \"Đã bàn giao đủ 2/2 · đúng hạn (giao lúc 11:00)\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-rep-1 hết cửa sổ phản đối vẫn có Báo vấn đề; lựa chọn \"Phản đối\" bị khóa",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-SENT-UX04 trước gửi: \"Chưa gửi\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-rep-2 bấm hai lần: một vụ, hai diễn biến, mốc tiếp nhận theo đồng hồ",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-ca11 báo thêm gửi nhầm: một vụ gốc + một việc riêng tư liên kết",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-A1 điều phối thấy vụ gốc, theo dõi trễ, việc riêng tư; nói không xem Tâm sự",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-E1 chuyên gia không kết luận vụ của mình",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-U2 khách khác không thấy vụ việc",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-rep-3 trước 13:00 08/03 lựa chọn \"Phản đối\" còn mở",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-E1-nop chuyên gia nộp đúng mốc 11:00: đúng hạn",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-sus chuyên gia ngưng: nút nộp khóa, quyền không tự phục hồi",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-sus-A1 48 giờ không đặt lại mốc; yêu cầu bổ sung khóa",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-nham E1 gửi lại đúng người, không tự đóng sự cố",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-UX04-vang buổi Cần kiểm tra: chưa tính nghĩa vụ, vẫn báo được",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "DL-L16 gửi 08:00 miễn phí: hạn riêng từng giờ, đúng mốc 15:00 và 16:00 vẫn được, tải lại không kéo dài",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"chon14:59\":true,\"chon15:00\":true,\"chon15:01\":true,\"chon15:10\":true,\"chon16:00\":true,\"chon16:01\":true,\"taiLaiGiuHan\":true,\"hanRieng\":true,\"chotF1915:00\":true,\"chotF2016:00\":true,\"mocCuSau1Phut\":true}"
+  },
+  {
+   "id": "DL-L17 gửi 08:00 có phí mô phỏng: 14:45 và 15:45 giữ đủ 15 phút; muộn một phút bị chặn; không mở chỗ thứ hai",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"giuDen15:00\":true,\"con15:00\":true,\"chan14:46\":true,\"manCu14:46\":true,\"giuDen16:00\":true,\"con16:00\":true,\"chan15:46\":true,\"manCu15:46\":true,\"motCho\":true}"
+  },
+  {
+   "id": "DL-L18 gửi 03:00: giờ 20:00 cũng hạn 15:00; có phí bắt đầu 15:00 vẫn giữ đủ đến 15:15",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"mocGui\":true,\"han20\":true,\"mienPhi1500\":true,\"mienPhi1501Het\":true,\"phi19\":true,\"giu1515\":true,\"khongCat\":true,\"khongChoHai\":true,\"phi1501Chan\":true}"
+  },
+  {
+   "id": "DL-L19 đúng mốc 15:00, hai lần chốt, thay đề nghị cùng lúc: một kết quả thắng, lưu căn cứ, không theo đồng hồ máy khách · KHÔNG mô phỏng: hai thẻ thật cùng lúc (chỉ là hai lệnh nối tiếp)",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"motLich\":true,\"canCu\":true,\"trungTinh\":true,\"thayTruoc\":true,\"dongYV2\":true,\"thaySauBiChan\":true}"
+  },
+  {
+   "id": "DL-L20 hạn phản hồi 24 giờ, một lượt làm rõ 12 giờ, sửa không kéo dài hạn",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"han0800\":true,\"a_dungMocCon\":true,\"a_het\":true,\"a_khongNhanMuon\":true,\"b_hanKhach\":true,\"b_chuaNhan\":true,\"b_hanMoi\":true,\"b_khongHoiLanHai\":true,\"b_hetMotLan\":true,\"c_het\":true,\"c_dungLai\":true,\"d_baoMotLan\":true,\"d_hanCu\":true,\"gioMuonNhat\":true}"
+  },
+  {
+   "id": "DL-L21 liền kề 19:45 hợp lệ với khoảng trống 0; khoảng trống 15 phút thì 20:00 mới nhận được; 4 giờ báo trước không chặn liền kề · KHÔNG mô phỏng: người chốt là vai U1 thay cho U2",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"g0\":true,\"g0Chot\":true,\"g15\":true,\"g15ManCu\":true,\"g15Chot20\":true,\"tinhCaChoGiu\":true,\"choGiuLienKe\":true}"
+  },
+  {
+   "id": "DL-L22 hai khách, hai giờ, một suất cuối: một người chốt; bỏ giữ thì trả suất; thành lịch vẫn 3/3; giảm trần giữ cam kết",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"dau23\":true,\"u2Truoc\":true,\"u2Chot\":true,\"xinGioKhac\":true,\"u1Truoc\":true,\"day33\":true,\"giamTran\":true,\"dangGiu\":true,\"boThiTra\":true,\"thanhLich33\":true}"
+  },
+  {
+   "id": "DL-L23 sai từng điều kiện lúc chốt trên màn cũ: không đồng thuận, không giữ, không mua, có lý do; giờ khác còn hợp lệ vẫn chọn được",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"tuCach_free\":true,\"tuCach_paid\":true,\"quyen_free\":true,\"quyen_paid\":true,\"phienBan_free\":true,\"phienBan_paid\":true,\"lichE1_free\":true,\"lichE1_paid\":true,\"lichU1_free\":true,\"lichU1_paid\":true,\"chuanBi_free\":true,\"chuanBi_paid\":true,\"suat_free\":true,\"suat_paid\":true,\"soBuoi_free\":true,\"soBuoi_paid\":true,\"suatPilot_free\":true}"
+  },
+  {
+   "id": "DL-L24 đối soát qua hạn 15:00: giờ và suất được trả, vụ tiền mở riêng; 18:30 báo thành công không tạo lịch; không thu lần hai",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"choDoiSoat\":true,\"chanDoi\":true,\"toi1500\":true,\"qua1500\":true,\"khongLich1830\":true,\"vuMo\":true,\"khongThuHai\":true}"
+  },
+  {
+   "id": "DL-L25 ngưng 14:50 khi đang giữ chỗ (chưa trả / chưa rõ): chặn mua, trả giờ và suất ngay, không lịch; khôi phục không trả lại chỗ",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"a_dong\":true,\"a_khong48\":true,\"a_tien\":true,\"a_khoiPhuc\":true,\"b_dong\":true,\"b_khong48\":true,\"b_tien\":true,\"b_khoiPhuc\":true,\"b_vuCon\":true}"
+  },
+  {
+   "id": "DL-L26 lịch \"Chờ xác nhận\" từ luồng cũ: ngưng thì \"Cần xử lý\"; muốn nhận phải qua đề nghị và đồng thuận mới; kiểm kê theo trạng thái",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"nhan\":true,\"a_canXuLy\":true,\"a_dieuPhoi\":true,\"c_kiemKe\":true,\"b_dongLichCu\":true,\"b_chuaXacNhan\":true,\"b_dongThuanMoi\":true,\"c_ve0\":true}"
+  },
+  {
+   "id": "DL-L27 1/2 là tiến độ; sai định dạng chưa tính; đủ và mở được mới \"Đã bàn giao\" không chờ khách; hỏng từ đầu thì mở lại theo hạn gốc",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"motNua\":true,\"saiDinhDang\":true,\"du\":true,\"moLai\":true,\"lichSu\":true,\"khacPhuc\":true}"
+  },
+  {
+   "id": "DL-L28 mốc biên hạn giao 11:00 của gói 10 ngày: chưa đủ và vừa giao đủ tại 10:59, 11:00:00, 11:00:01, 11:01",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"chua10:59\":true,\"du10:59\":true,\"chua11:00\":true,\"du11:00\":true,\"chua11:00:01\":true,\"du11:00:01\":true,\"chua11:01\":true,\"du11:01\":true}"
+  },
+  {
+   "id": "DL-L29 sau đăng nhập: đặt lịch về màn soạn; từ ghi chú chỉ mang tham chiếu riêng; E1 bị ngưng thì \"Không tìm thấy\"; xem hồ sơ về hồ sơ",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"a\":true,\"b\":true,\"b_E1\":true,\"c\":true,\"c_duongVe\":true,\"d\":true}"
+  },
+  {
+   "id": "DL-L30 tự nghỉ nhận việc: không yêu cầu mới; yêu cầu chưa đề nghị đóng; đề nghị đã gửi và lịch còn nguyên; vẫn đăng bài, không nhãn vai · KHÔNG mô phỏng: ba đối tượng cùng tồn tại một lúc (chạy ba lượt riêng); nhãn ở phản hồi cũ",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"yeuCauDong\":true,\"hoSo\":true,\"khongNut\":true,\"lenhGuiBiChan\":true,\"deNghiCon\":true,\"lichCon\":true,\"rutDuoc\":true,\"dangKhongNhan\":true,\"doiChungCoNhan\":true}"
+  },
+  {
+   "id": "DL-L31 sáu sự kiện thông báo: đúng số thư, hết hạn không thư, gõ nháp không thư, gửi lại không thêm sự kiện, thư không có nội dung tư vấn · KHÔNG mô phỏng: gửi thư thật; sự kiện 5 và 6 chỉ là dòng nhật ký giả",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"goNhap0\":true,\"gui1\":true,\"goSua0\":true,\"sua1\":true,\"guiLai\":true,\"thuTrungTinh\":true,\"rut1\":true,\"deNghi1\":true,\"chot\":true,\"sk56\":true,\"lamro1\":true,\"tuchoi1\":true,\"hetHanKhongThu\":true}"
+  },
+  {
+   "id": "DL-L32 ví dụ mục 4a: chờ 2 giờ, 4 lượt, mất giờ 1/1; từ chối không tính là hủy; hủy quá tải 1; mẫu số 0 ghi \"chưa có dữ liệu\" · KHÔNG mô phỏng: thu sự kiện thật từ thao tác; chỉ là phép tính",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"cho2\":true,\"luot4\":true,\"matGio11\":true,\"matGio0\":true,\"tuChoiKhongHuy\":true,\"huyQuaTai1\":true,\"mienPhi\":true,\"mauSo0\":true}"
+  },
+  {
+   "id": "DL-A01 A1 nhận việc, hẹn, báo tình trạng: hai bên thấy vai và mốc; A1 không thấy nội dung riêng",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"toiThieu\":true,\"dieuHuong\":true,\"U1\":true,\"E1\":true}"
+  },
+  {
+   "id": "DL-A02 A1 gọi thẳng nhận lịch thay, đồng ý thay, xác nhận tiền, hoàn tiền: đều bị từ chối, không đổi gì",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"nhanThay\":true,\"dongYThay\":true,\"xacNhanTien\":true,\"hoanTien\":true,\"khongNut\":true}"
+  },
+  {
+   "id": "DL-A03 người thay nhận bàn giao: đủ mã, trạng thái, hạn, việc tiếp; mốc ban đầu giữ nguyên",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"banGiao\":true,\"giuMoc\":true,\"tenVai\":true}"
+  },
+  {
+   "id": "DL-A04 không người đối soát, không người thay: \"Chờ phân công\" kèm mốc 15:00; tới mốc báo PO, ngừng nhận mới phần bị ảnh hưởng · KHÔNG mô phỏng: gửi báo cho PO thật",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"cho\":true,\"toiMoc\":true,\"khongTen\":true}"
+  },
+  {
+   "id": "DL-A05 A1 là bên liên quan: không nhận, không đóng, chỉ chuyển; giữ chờ có kiểm soát",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"khongNhan\":true,\"chiChuyen\":true,\"khongDong\":true}"
+  },
+  {
+   "id": "DL-A06 quá lần cập nhật đã hẹn: lên đầu hàng, chuyển cấp ghi vai; hai bên thấy câu trung tính; không tự đóng",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"truoc\":true,\"lenDau\":true,\"capVai\":true,\"trungTinh\":true}"
+  },
+  {
+   "id": "DL-P10 tệp đầu 10:50 hỏng: không lấy làm giờ giao đủ; bản dùng được 09:00 12/03 trễ 22 giờ, sửa thông thường trước 09:00 19/03",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"chuaGiao\":true,\"quaHan\":true,\"tre22\":true,\"haiMoc\":true,\"han19\":true}"
+  },
+  {
+   "id": "DL-P11 báo hai lần rồi báo gửi nhầm: một vụ gốc và một việc riêng tư mức Khẩn; gửi lại đúng người không tự đóng việc riêng tư · KHÔNG mô phỏng: người phụ trách riêng cho việc riêng tư",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"motGoc\":true,\"guiLai\":true,\"conMo\":true}"
+  },
+  {
+   "id": "DL-P12 ngưng, khôi phục, ngưng lần hai: giữ mốc 48 giờ của lần đầu; quyền không tự phục hồi",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"quyenKhongTuVe\":true,\"giuMoc\":true}"
+  },
+  {
+   "id": "DL-P14 người bị khóa yêu cầu xóa: đã xác minh thì có mã và trạng thái; chưa chứng minh chính chủ thì bị chặn; không có khiếu nại hay mở khóa · KHÔNG mô phỏng: nhánh bản thật \"không tạo bản ghi\"; vai là U1 thay U2",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"chuaGui\":true,\"maTrangThai\":true,\"nhanhChuaXM\":true,\"nhanhChuaXM_khongLo\":true,\"khach\":true,\"khach_khongLo\":true,\"khongKhieuNai\":true,\"hoanTat\":true}"
+  },
+  {
+   "id": "LDA-02 chủ đề bị thu hẹp khi đang soạn: gửi bị từ chối \"Nội dung không khả dụng\", chữ còn, không đăng một phần; đối chứng đăng được · KHÔNG mô phỏng: danh sách, số đếm và đường dẫn cũ sau khi thu hẹp",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"tuChoi\":true,\"chuCon\":true,\"khongLyDo\":true,\"doiChung\":true}"
+  },
+  {
+   "id": "LDA-03 nguồn mất: câu chung \"Nguồn không còn khả dụng\", chữ tự viết còn, không nêu lý do; đối chứng nguồn còn thì hiện · KHÔNG mô phỏng: gói gửi AI và tóm tắt phiên",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"cauChung\":true,\"chuCon\":true,\"doiChung\":true,\"ux08\":true}"
+  },
+  {
+   "id": "LDA-04 hết phiên, tài khoản khác: màn không hiện chữ; U2 về Khám phá với câu báo; chữ không theo sang; đối chứng đúng tài khoản thì khôi phục",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"che\":true,\"veKhamPha\":true,\"khongCon\":true,\"doiChung\":true}"
+  },
+  {
+   "id": "LDA-04b không khôi phục được thì nói rõ: (a) đã đóng trang, (b) phần trích mất quyền, (c) đích mất quyền; không tự gửi",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"a\":true,\"b\":true,\"c\":true,\"doiChung\":true}"
+  },
+  {
+   "id": "LDA-05 thẻ khác dùng lượt cuối: câu hỏi ở thẻ này còn, lượt về 0 không âm, câu trả lời nằm dưới đúng câu hỏi và có thời điểm · KHÔNG mô phỏng: hai thẻ thật cùng gửi; báo \"đang được xử lý ở nơi khác\"; tải lại trang",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"motLuot\":true,\"giuCau\":true,\"khongGanNham\":true}"
+  },
+  {
+   "id": "LDA-10 0 lượt: báo giờ làm mới, giữ câu hỏi, ba lối, đổi ý thì không đăng, qua 00:00 không tự gửi; đối chứng còn 1 lượt thì gửi được",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"doiChung\":true,\"gioMoi\":true,\"giu\":true,\"xemTruoc\":true,\"doiY\":true,\"khongTuGui\":true}"
+  },
+  {
+   "id": "LDA-11 AI tạm dừng: chặn trước khi hỏi, không trừ lượt, không hiện tiền; ghi chú và hỗ trợ vẫn chạy · KHÔNG mô phỏng: con số 35 và 41,20 USD; màn chi phí của A1 (S-44); đối chứng 34,00 USD",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"khongTru\":true,\"chu\":true,\"ghiChu\":true,\"hoTro\":true}"
+  },
+  {
+   "id": "LDA-15 quay lại sau một tháng: thẻ nêu lần cập nhật, loại nguồn, bản mới; một hành động chính mở phần thay đổi, không tự chuyển v2; hết lượt giữ câu · KHÔNG mô phỏng: nguồn R3 bị thu hẹp; nút \"Gửi lại\"; đối chứng không có thay đổi",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"the\":true,\"motChinh\":true,\"khongTuV2\":true,\"hetLuot\":true}"
+  },
+  {
+   "id": "LDA-16 tổng ngân sách chạm trần: đọc bài, sửa ghi chú, xóa phiên, hỗ trợ vẫn chạy; hỏi AI bị chặn, không hiện tiền · KHÔNG mô phỏng: con số 50 USD; tác vụ dự phòng; thu hồi nhóm quyền ở S-24",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"docBai\":true,\"ghiChu\":true,\"xoaPhien\":true,\"hoTro\":true,\"chanAI\":true}"
+  },
+  {
+   "id": "LDA-17 lượt ghi vào ngày nhận, chi ghi từng lần gọi vào tháng của lần gọi; lỗi không tiêu lượt nhưng chi vẫn ghi (F-14 ĐK 25) · KHÔNG mô phỏng: dịch vụ AI, kiểm ngân sách tháng 1; chỉ là phép tính",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"motLuot3112\":true,\"chiHaiThang\":true,\"luot10\":true,\"loiKhongTieu\":true}"
+  },
+  {
+   "id": "LDA-19 nhóm lưu ghi chú lần đầu: 3/8 = 38%, 2 người chưa đủ thời gian, loại nội bộ, chưa ai đủ thì \"chưa có dữ liệu\" (F-14 ĐK 27) · KHÔNG mô phỏng: thu sự kiện thật; chỉ là phép tính",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"ba8\":true,\"chuaDu2\":true,\"bienD7\":true,\"bienD0\":true,\"bienD8\":true,\"moDoc\":true,\"chuaCo\":true,\"noiBo\":true,\"duTuD8\":true,\"khongChu\":true}"
+  },
+  {
+   "id": "LDA-20 hết lượt vẫn mở được trợ giúp an toàn, không gửi nội dung nào · KHÔNG mô phỏng: nhận biết câu hỏi có dấu hiệu nguy cơ",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"mo\":true}"
+  },
+  {
+   "id": "LDA-22 không nhớ giờ sinh: tính phần độc lập, nêu phần thiếu, không tự lấy giờ giả",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"haiPhan\":true,\"laSo\":true}"
+  },
+  {
+   "id": "LDA-29 câu hỏi riêng khi bị chặn không lọt ra hỗ trợ, liên kết, đặt lịch, cộng đồng, thông báo; đối chứng tự đăng thì có đúng một bài",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"luot_baLoi\":true,\"luot_khongLot\":true,\"ns_baLoi\":true,\"ns_khongLot\":true,\"doiChung\":true}"
+  },
+  {
+   "id": "LDA-31 từ ghi chú tới màn soạn: mô tả trống, ghi chú chưa chọn; E1 chỉ nhận đúng mô tả; không giữ, không lịch, không mua · KHÔNG mô phỏng: đính kèm ghi chú và xem trước (đối chứng)",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"trong\":true,\"E1\":true,\"khongMua\":true}"
+  },
+  {
+   "id": "LDA-32 năm chỉ số trên mười yêu cầu giả: 4 giờ, 20 giờ, 3 lượt, 1/7 = 14%, 2/4 = 50%, 1 lịch; nhóm tách riêng (F-14 ĐK 26) · KHÔNG mô phỏng: thu sự kiện thật; chỉ là phép tính",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"trungVi4\":true,\"p90_20\":true,\"coPhanHoi7\":true,\"tach111\":true,\"luot3\":true,\"mat17\":true,\"bo24\":true,\"huy1\":true,\"loaiNoiBo\":true,\"mienPhi\":true,\"mauSo0\":true}"
+  },
+  {
+   "id": "LDA-33 đích sau đăng nhập: a) đặt lịch giữ gói quan tâm, b) xem hồ sơ, c) gói gỡ, d) E1 ngưng hoặc tự nghỉ, e) chủ đề mất quyền; 0 yêu cầu trước khi tự bấm Gửi",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"a\":true,\"a_boDuoc\":true,\"a_doiChung\":true,\"b\":true,\"c\":true,\"d\":true,\"d_haiDuong\":true,\"d_tuNghi\":true,\"e\":true,\"e_haiDuong\":true}"
+  },
+  {
+   "id": "R24-NHE-3 mốc chuyển cấp vụ tiền theo giờ khách chọn: 19:00 → 15:00, 20:00 → 16:00",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"F19\":true,\"F20\":true}"
+  },
+  {
+   "id": "R24-NHE-6 khoảng trống mặc định 0 phút khớp dữ liệu mẫu; hồ sơ khai đủ ba số và số buổi mỗi ngày",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"gap0\":true,\"baoTruoc\":true,\"tran\":true,\"soBuoi\":true}"
+  },
+  {
+   "id": "UX05-b một admin: không duyệt được, ghi cần PO",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX05-a có người xác nhận: duyệt được sau gửi duyệt v2",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX05-3 thu hồi",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX05-1 xem trước phạm vi đọc",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX05-4 khách thường không vào khu quản trị",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-link liên kết cũ vô hiệu",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-SENT-UX06 trước gửi \"Chưa gửi\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-2 hỗ trợ: một phiếu, nhãn \"Đã gửi\", nút khóa dạng đã xong",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-3 xóa: nút khóa tới khi tick, nêu vụ việc chưa đóng",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-4 sau yêu cầu xóa vẫn bị khóa; \"đã gửi\" khác \"chưa được phép\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-5 không có đường mở lại quyền",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX07-1 còn 1 lượt: có câu trả lời mẫu",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX07-2 hết lượt: Hỏi khóa có lý do + giờ làm mới tuyệt đối, giữ câu hỏi, có \"Lưu câu hỏi riêng\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX07-2b lưu câu hỏi riêng: nút thành \"Đã lưu\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX07-3 AI tạm dừng: Hỏi khóa, 0 câu trả lời, không lộ số tiền",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-UX07-S2-1 đúng ba lối F-06 ĐK 37; không gửi hỗ trợ kèm câu hỏi, không thẻ chuyên gia, không nhắc làm mới",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[\"Đọc bài liên quan\",\"Lưu câu hỏi riêng\",\"Xem trước câu hỏi\"]"
+  },
+  {
+   "id": "R12-CAN-UX07 ba lối là nút thật và dẫn đúng nơi",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[true,true,true]"
+  },
+  {
+   "id": "R13-ZQX-1 câu hỏi có chuỗi ZQX-7731: không vào hỗ trợ, liên kết, dữ liệu chia sẻ, bài cộng đồng, màn vai khác khi chưa xác nhận",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R13-ZQX-2 đối chứng: sau khi khách tự bấm Đăng, chuỗi CHỈ xuất hiện ở bài cộng đồng (phép dò có thể thấy)",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[\"bài cộng đồng\",\"U2:HT2-S1\"]"
+  },
+  {
+   "id": "R11-UX08-1 Khách đọc bài, nút dẫn đăng nhập",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-2 đăng nhập đưa tới S2",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "REQ22-11 UX08-S2 chưa chọn thì chưa lập được: không chọn sẵn, gọi thẳng lệnh cũng không tạo",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-3 lập lá số",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-4 hỏi AI: ngữ cảnh, lượt 7/10",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-5 lưu phiên",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-6 hỏi sâu: lượt 6/10",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-NHAN-3 UX08-S6 chỉ một nút \"Tiếp tục phiên\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-7 quay lại sau một tuần có \"Bạn còn làm được\" dạng nút",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-src S6 có \"Bạn còn làm được\" (nút)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-del S6 có \"Bạn còn làm được\" (nút)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-two S6 có \"Bạn còn làm được\" (nút)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-meth S6 có \"Bạn còn làm được\" (nút)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-noh S6 có \"Bạn còn làm được\" (nút)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "REQ22-12 UX08 có hai bản lá số: không chọn sẵn bản nào để hỏi tiếp; trả lời giữ đúng bản đã dùng dù đổi lựa chọn sau đó",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[true,0,true,true]"
+  },
+  {
+   "id": "REQ22-13 UX08-S6 so hai bản: khác ranh giới nhà, vị trí Mặt trời không đổi, phiên gắn bản cũ",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "REQ22-14 UX08 bổ sung giờ sinh: không tự lập, phải chọn và xác nhận cách chia nhà rồi mới có bản mới",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[0,[1,true,null,true]]"
+  },
+  {
+   "id": "R12-CAN-1 mọi nút \"Bạn còn làm được\" ở UX08 (6 nhánh × 6 bước × còn/hết lượt) bấm được và đổi màn hoặc trạng thái",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"n\":111,\"bad\":[],\"nb\":0}"
+  },
+  {
+   "id": "R12-NOOP-1 không còn nút bật nào chỉ có chữ (hành động rỗng) trong khung sản phẩm",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R13-KP-1 bài Khám phá không có nút hay hành vi lưu vào ghi chú (UX01-S1, UX08-S1, HT1-S1)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R13-NHAN-4 HT1-S3 chỉ một nút nền màu chính (đo màu nền thật)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-HT1-1 không biết giờ sinh: nêu rõ phần chưa tính được, không tự lấy 12:00",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-HT1-2 chưa viết việc muốn thử: không lưu được, có lý do và lối quay lại",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-HT1-DAT hành trình Nghề nghiệp đạt đủ 4 tiêu chí",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[true,true,true,true]"
+  },
+  {
+   "id": "R12-HT1-NEG nhảy thẳng tới bước cuối, chưa làm gì: tiêu chí \"gọi tên việc muốn thử\" Chưa đạt",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[false,false,true,false]"
+  },
+  {
+   "id": "R12-HT2-1 phát hiện thông tin nhận diện người kia",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-HT2-2 bỏ thông tin nhận diện",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-HT2-3 đổi sang Công khai cần xác nhận lại (nút Đăng khóa)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-HT2-DAT hành trình Mối quan hệ đạt đủ 4 tiêu chí (không đăng, tìm lại được)",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[true,true,true,true]"
+  },
+  {
+   "id": "R12-HT2-NEG nếu đăng bài (chưa bỏ nhận diện) thì tiêu chí báo Chưa đạt (kiểm có thể thất bại)",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[false,false,false,false]"
+  },
+  {
+   "id": "R12-HT3-1 v1 đánh dấu không dùng mới, nút \"Dùng v1\" khóa có lý do",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-HT3-2 báo lại cho lịch đã có vụ: thêm diễn biến, vẫn 1 vụ",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-HT3-DAT hành trình Quay lại sau một tháng đạt đủ 4 tiêu chí",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[true,true,true,true]"
+  },
+  {
+   "id": "R12-HT3-NEG chưa làm gì thì 3/4 tiêu chí chưa đạt (kiểm có thể thất bại)",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[false,false,false,true]"
+  },
+  {
+   "id": "R13-NAV thanh điều hướng đánh dấu đúng màn (chủ đề ở UX01-S4 là Cộng đồng; hỏi AI không đánh dấu)",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[\"Khám phá\",\"Cộng đồng\",\"Hồ sơ\",\"Chuyên gia\",\"-\",\"Khám phá\",\"Hồ sơ\",\"Cộng đồng\",\"Hồ sơ\"]"
+  },
+  {
+   "id": "R11-ROLE-1 Người rà ngoài: mọi màn × nhánh chỉ xem, có nhãn; Khách không thấy dữ liệu riêng",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R11-ROLE-2 người khác (Khách, U2, E1, A1) không đọc lá số/ghi chú riêng ở UX02, UX08, HT1..HT3",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R13-MAU màu đo trên phần tử hiển thị thật đạt ngưỡng WCAG (chữ 4,5:1, chữ lớn và viền 3:1), gồm cả phần tử nằm dưới nút nổi",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"phanTuDo\":24420,\"man\":1064,\"duoiNutNoi\":270,\"soCap\":42,\"thapNhat\":[[\"viền #757a88 trên #e8ecf5\",3.63],[\"viền #757a88 trên #f3edfa\",3.74],[\"viền #757a88 trên #eef7f1\",3.92]],\"loi\":0,\"bad\":[]}"
+  },
+  {
+   "id": "R12-FAB-1 theo hình học, cuộn tới cuối: nút nổi không đè dòng cuối ở mọi bước (kết luận \"không bị che\" cần xem ảnh kiem-nut-noi/)",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"n\":51,\"bad\":[],\"nb\":0}"
+  },
+  {
+   "id": "R12-A11Y-FOCUS UX03-S4: Tab đi qua điều hướng rồi nội dung theo thứ tự trên xuống, nút Thử nghiệm ở cuối vòng rồi quay lại đầu, mọi điểm focus thấy được, viền >= 2px",
+   "vp": "phone390",
+   "ok": true,
+   "note": "sp=8 lùi=0 thiếu viền=0"
+  },
+  {
+   "id": "R12-A11Y-LAB mở ngăn thử nghiệm bằng bàn phím: focus vào nút Thu gọn; Enter đóng lại và focus về nút nổi",
+   "vp": "phone390",
+   "ok": true,
+   "note": "focus=lab-close"
+  },
+  {
+   "id": "NET-1 không gọi mạng",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "ERR-1 không lỗi console/trang",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R12-A11Y-zoom200 (640x400) không tràn ngang; theo hình học, nút thử nghiệm không đè dòng cuối ở mọi bước (bị che hay không: xem ảnh kiem-nut-noi/)",
+   "vp": "zoom200",
+   "ok": true,
+   "note": "{\"n\":51,\"ovf\":[],\"cover\":[]}"
+  },
+  {
+   "id": "R12-A11Y-ngang (844x390) không tràn ngang; theo hình học, nút thử nghiệm không đè dòng cuối ở mọi bước (bị che hay không: xem ảnh kiem-nut-noi/)",
+   "vp": "ngang",
+   "ok": true,
+   "note": "{\"n\":51,\"ovf\":[],\"cover\":[]}"
+  },
+  {
+   "id": "R20-08-SELF tệp kiểm không có ca rec(..., true, ...) gán cứng",
+   "vp": "chung",
+   "ok": true,
+   "note": "số ca gán cứng=0"
+  }
+ ],
+ "extra": {
+  "focus": {
+   "desk": [
+    "SP:Khám phá@47",
+    "SP:Cộng đồng@47",
+    "SP:Chuyên gia@47",
+    "SP:Hồ sơ@47",
+    "SP:Đồng ý và xác nhận miễn phí · @1037",
+    "SP:Đồng ý và xác nhận miễn phí · @1037",
+    "SP:Muốn đổi (thêm chủ đề)@1037",
+    "SP:Báo vấn đề@1170",
+    "TN:Thử nghiệm · UX03-S4@1274",
+    "SP:Khám phá@47",
+    "SP:Cộng đồng@47",
+    "SP:Chuyên gia@47",
+    "SP:Hồ sơ@47",
+    "SP:Đồng ý và xác nhận miễn phí · @1037",
+    "SP:Đồng ý và xác nhận miễn phí · @1037",
+    "SP:Muốn đổi (thêm chủ đề)@1037",
+    "SP:Báo vấn đề@1170",
+    "TN:Thử nghiệm · UX03-S4@1274",
+    "SP:Khám phá@47",
+    "SP:Cộng đồng@47",
+    "SP:Chuyên gia@47",
+    "SP:Hồ sơ@47",
+    "SP:Đồng ý và xác nhận miễn phí · @1037",
+    "SP:Đồng ý và xác nhận miễn phí · @1037",
+    "SP:Muốn đổi (thêm chủ đề)@1037",
+    "SP:Báo vấn đề@1170",
+    "TN:Thử nghiệm · UX03-S4@1274",
+    "SP:Khám phá@47",
+    "SP:Cộng đồng@47",
+    "SP:Chuyên gia@47",
+    "SP:Hồ sơ@47",
+    "SP:Đồng ý và xác nhận miễn phí · @1037",
+    "SP:Đồng ý và xác nhận miễn phí · @1037",
+    "SP:Muốn đổi (thêm chủ đề)@1037",
+    "SP:Báo vấn đề@1170",
+    "TN:Thử nghiệm · UX03-S4@1274"
+   ],
+   "phone": [
+    "SP:Khám phá@45",
+    "SP:Cộng đồng@45",
+    "SP:Chuyên gia@45",
+    "SP:Hồ sơ@45",
+    "SP:Đồng ý và xác nhận miễn phí · @1990",
+    "SP:Đồng ý và xác nhận miễn phí · @2042",
+    "SP:Muốn đổi (thêm chủ đề)@2094",
+    "SP:Báo vấn đề@2249",
+    "TN:Thử nghiệm · UX03-S4@2378",
+    "SP:Khám phá@45",
+    "SP:Cộng đồng@45",
+    "SP:Chuyên gia@45",
+    "SP:Hồ sơ@45",
+    "SP:Đồng ý và xác nhận miễn phí · @1990",
+    "SP:Đồng ý và xác nhận miễn phí · @2042",
+    "SP:Muốn đổi (thêm chủ đề)@2094",
+    "SP:Báo vấn đề@2249",
+    "TN:Thử nghiệm · UX03-S4@2378",
+    "SP:Khám phá@45",
+    "SP:Cộng đồng@45",
+    "SP:Chuyên gia@45",
+    "SP:Hồ sơ@45",
+    "SP:Đồng ý và xác nhận miễn phí · @1990",
+    "SP:Đồng ý và xác nhận miễn phí · @2042",
+    "SP:Muốn đổi (thêm chủ đề)@2094",
+    "SP:Báo vấn đề@2249",
+    "TN:Thử nghiệm · UX03-S4@2378",
+    "SP:Khám phá@45",
+    "SP:Cộng đồng@45",
+    "SP:Chuyên gia@45",
+    "SP:Hồ sơ@45",
+    "SP:Đồng ý và xác nhận miễn phí · @1990",
+    "SP:Đồng ý và xác nhận miễn phí · @2042",
+    "SP:Muốn đổi (thêm chủ đề)@2094",
+    "SP:Báo vấn đề@2249",
+    "TN:Thử nghiệm · UX03-S4@2378"
+   ]
+  },
+  "zoom": {
+   "n": 51,
+   "ovf": [],
+   "cover": []
+  },
+  "land": {
+   "n": 51,
+   "ovf": [],
+   "cover": []
+  },
+  "mau_desk": [
+   [
+    "viền #757a88 trên #e8ecf5",
+    3.63
+   ],
+   [
+    "viền #757a88 trên #f3edfa",
+    3.74
+   ],
+   [
+    "viền #757a88 trên #eef7f1",
+    3.92
+   ],
+   [
+    "viền #757a88 trên #fff4e0",
+    3.94
+   ],
+   [
+    "viền #757a88 trên #fbfaf7",
+    4.11
+   ],
+   [
+    "viền #757a88 trên #ffffff",
+    4.29
+   ],
+   [
+    "#5b6070 trên #e8ecf5",
+    5.29
+   ],
+   [
+    "#5b6070 trên #fff1ef",
+    5.69
+   ],
+   [
+    "#5b6070 trên #f4f4f6",
+    5.7
+   ],
+   [
+    "#5b6070 trên #eef7f1",
+    5.73
+   ],
+   [
+    "#5b6070 trên #fff4e0",
+    5.75
+   ],
+   [
+    "#8a5a00 trên #ffffff",
+    5.93
+   ],
+   [
+    "#5b6070 trên #fbfaf7",
+    6
+   ],
+   [
+    "viền #3d4fa3 trên #e8ecf5",
+    6.24
+   ],
+   [
+    "#5b6070 trên #ffffff",
+    6.27
+   ],
+   [
+    "viền #3d4fa3 trên #f3edfa",
+    6.43
+   ],
+   [
+    "#b3261e trên #ffffff",
+    6.54
+   ],
+   [
+    "#ffffff trên #b3261e",
+    6.54
+   ],
+   [
+    "viền #b3261e trên #ffffff",
+    6.54
+   ],
+   [
+    "#176a42 trên #ffffff",
+    6.61
+   ],
+   [
+    "#4a4f5e trên #e6e7ec",
+    6.61
+   ],
+   [
+    "viền #3d4fa3 trên #eef7f1",
+    6.75
+   ],
+   [
+    "viền #3d4fa3 trên #fff4e0",
+    6.77
+   ],
+   [
+    "#3d4fa3 trên #ffffff",
+    7.38
+   ],
+   [
+    "#ffffff trên #3d4fa3",
+    7.38
+   ],
+   [
+    "viền #3d4fa3 trên #ffffff",
+    7.38
+   ],
+   [
+    "#3a3f55 trên #d5d9ea",
+    7.39
+   ],
+   [
+    "#14583a trên #e7f4ec",
+    7.46
+   ],
+   [
+    "#6b2a25 trên #f0dcda",
+    8.05
+   ],
+   [
+    "#0000ee trên #ffffff",
+    9.4
+   ],
+   [
+    "#5c3b00 trên #fff8e6",
+    9.53
+   ],
+   [
+    "#27336e trên #e8ecf5",
+    9.94
+   ],
+   [
+    "#27336e trên #eef0fa",
+    10.35
+   ],
+   [
+    "#27336e trên #ffffff",
+    11.77
+   ],
+   [
+    "#1f2430 trên #e8ecf5",
+    13.11
+   ],
+   [
+    "#1f2430 trên #f3edfa",
+    13.53
+   ],
+   [
+    "#1f2430 trên #fff1ef",
+    14.1
+   ],
+   [
+    "#1f2430 trên #eef7f1",
+    14.19
+   ],
+   [
+    "#1f2430 trên #fff4e0",
+    14.24
+   ],
+   [
+    "#1f2430 trên #fbfaf7",
+    14.87
+   ],
+   [
+    "#1f2430 trên #ffffff",
+    15.52
+   ],
+   [
+    "#ffffff trên #1f2430",
+    15.52
+   ]
+  ],
+  "shots_desk": [
+   "01-desk-UX01-S4-khoi-phuc-dung-tk.png",
+   "03-desk-UX02-S5-c-nguon-mat-quyen.png",
+   "32-desk-UX03-S2-dich-mat-quyen.png",
+   "05-desk-UX03-S4-de-nghi-han-tung-gio.png",
+   "23-desk-UX03-S4-1510-con-20h.png",
+   "26-desk-UX03-S5-1830-doi-soat.png",
+   "25-desk-UX03-S5-paid-giu-cho.png",
+   "29-desk-UX03-S6-A1-cho-phan-cong.png",
+   "07-desk-UX04-S1-11-03-11-01.png",
+   "09-desk-UX05-S3-b-mot-admin.png",
+   "11-desk-UX06-S3-da-gui.png",
+   "13-desk-UX07-S2-ba-loi.png",
+   "15-desk-UX08-S6-quay-lai.png",
+   "17-desk-HT1-S3-khong-biet-gio.png",
+   "19-desk-HT2-S3-xem-truoc.png",
+   "21-desk-HT3-S5-vu-viec-cu.png"
+  ],
+  "mau_phone": [
+   [
+    "viền #757a88 trên #e8ecf5",
+    3.63
+   ],
+   [
+    "viền #757a88 trên #f3edfa",
+    3.74
+   ],
+   [
+    "viền #757a88 trên #eef7f1",
+    3.92
+   ],
+   [
+    "viền #757a88 trên #fff4e0",
+    3.94
+   ],
+   [
+    "viền #757a88 trên #fbfaf7",
+    4.11
+   ],
+   [
+    "viền #757a88 trên #ffffff",
+    4.29
+   ],
+   [
+    "#5b6070 trên #e8ecf5",
+    5.29
+   ],
+   [
+    "#5b6070 trên #fff1ef",
+    5.69
+   ],
+   [
+    "#5b6070 trên #f4f4f6",
+    5.7
+   ],
+   [
+    "#5b6070 trên #eef7f1",
+    5.73
+   ],
+   [
+    "#5b6070 trên #fff4e0",
+    5.75
+   ],
+   [
+    "#8a5a00 trên #ffffff",
+    5.93
+   ],
+   [
+    "#5b6070 trên #fbfaf7",
+    6
+   ],
+   [
+    "viền #3d4fa3 trên #e8ecf5",
+    6.24
+   ],
+   [
+    "#5b6070 trên #ffffff",
+    6.27
+   ],
+   [
+    "viền #3d4fa3 trên #f3edfa",
+    6.43
+   ],
+   [
+    "#b3261e trên #ffffff",
+    6.54
+   ],
+   [
+    "#ffffff trên #b3261e",
+    6.54
+   ],
+   [
+    "viền #b3261e trên #ffffff",
+    6.54
+   ],
+   [
+    "#176a42 trên #ffffff",
+    6.61
+   ],
+   [
+    "#4a4f5e trên #e6e7ec",
+    6.61
+   ],
+   [
+    "viền #3d4fa3 trên #eef7f1",
+    6.75
+   ],
+   [
+    "viền #3d4fa3 trên #fff4e0",
+    6.77
+   ],
+   [
+    "#3d4fa3 trên #ffffff",
+    7.38
+   ],
+   [
+    "#ffffff trên #3d4fa3",
+    7.38
+   ],
+   [
+    "viền #3d4fa3 trên #ffffff",
+    7.38
+   ],
+   [
+    "#3a3f55 trên #d5d9ea",
+    7.39
+   ],
+   [
+    "#14583a trên #e7f4ec",
+    7.46
+   ],
+   [
+    "#6b2a25 trên #f0dcda",
+    8.05
+   ],
+   [
+    "#0000ee trên #ffffff",
+    9.4
+   ],
+   [
+    "#5c3b00 trên #fff8e6",
+    9.53
+   ],
+   [
+    "#27336e trên #e8ecf5",
+    9.94
+   ],
+   [
+    "#27336e trên #eef0fa",
+    10.35
+   ],
+   [
+    "#27336e trên #ffffff",
+    11.77
+   ],
+   [
+    "#1f2430 trên #e8ecf5",
+    13.11
+   ],
+   [
+    "#1f2430 trên #f3edfa",
+    13.53
+   ],
+   [
+    "#1f2430 trên #fff1ef",
+    14.1
+   ],
+   [
+    "#1f2430 trên #eef7f1",
+    14.19
+   ],
+   [
+    "#1f2430 trên #fff4e0",
+    14.24
+   ],
+   [
+    "#1f2430 trên #fbfaf7",
+    14.87
+   ],
+   [
+    "#1f2430 trên #ffffff",
+    15.52
+   ],
+   [
+    "#ffffff trên #1f2430",
+    15.52
+   ]
+  ],
+  "shots_phone": [
+   "02-phone-UX01-S4-khoi-phuc-dung-tk.png",
+   "04-phone-UX02-S5-c-nguon-mat-quyen.png",
+   "31-phone-UX03-S2-ve-man-soan.png",
+   "06-phone-UX03-S4-de-nghi-han-tung-gio.png",
+   "24-phone-UX03-S4-gui-0300.png",
+   "27-phone-UX03-S5-ngung-luc-giu-cho.png",
+   "28-phone-UX03-S4-het-suat.png",
+   "30-phone-UX03-S6-A1-xung-dot.png",
+   "08-phone-UX04-S1-11-03-11-01.png",
+   "10-phone-UX05-S3-b-mot-admin.png",
+   "12-phone-UX06-S3-da-gui.png",
+   "14-phone-UX07-S2-ba-loi.png",
+   "16-phone-UX08-S6-quay-lai.png",
+   "18-phone-HT1-S3-khong-biet-gio.png",
+   "20-phone-HT2-S3-xem-truoc.png",
+   "22-phone-HT3-S5-vu-viec-cu.png"
+  ]
+ }
+}

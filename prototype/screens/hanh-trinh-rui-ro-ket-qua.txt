@@ -1,0 +1,22 @@
+ĐẠT J6 34,90+0,08+0,03>35 bị chặn
+ĐẠT J6 gọi 0,02 đủ 35,00 được
+ĐẠT J6 lượt không bị trừ
+ĐẠT J6 dự phòng giữ nguyên
+ĐẠT J6 tri thức đã duyệt vẫn dùng được
+ĐẠT J5 phiên 20 phút → 10
+ĐẠT J5 phiên 60 phút → 15
+ĐẠT J5 phiên 30 phút → 15
+ĐẠT J5 phiên 29 phút → 14,5
+ĐẠT T-06 hạn giao = 15h ngày 11
+ĐẠT T-06 hạn phản đối = 17h ngày 17
+ĐẠT J1 khách thấy R1,R3
+ĐẠT J1 thành viên thấy 4
+ĐẠT J1 sau thu hẹp R3 khách thấy R1 (không ân hạn truy cập mới)
+ĐẠT J1 thành viên thấy 3
+ĐẠT J1 ghi chú mất nguồn: chỉ còn lời tự viết
+ĐẠT Q1 cùng tài khoản/trang/quyền: khôi phục, không tự gửi
+ĐẠT Q1 đổi tài khoản: bỏ chữ
+ĐẠT Phiên 23h59 còn
+ĐẠT Phiên 24h00 hết
+ĐẠT Phiên 7 ngày hết dù hoạt động
+TẤT CẢ ĐẠT 21 kiểm tra quy tắc

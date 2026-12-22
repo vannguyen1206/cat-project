@@ -1,0 +1,642 @@
+{
+ "pass": 106,
+ "fail": 0,
+ "res": [
+  {
+   "id": "R11-LAB-1 khung sản phẩm không chứa chọn vai/nhánh/trạng thái/đặt lại/mã bước; lớp thử nghiệm chứa đủ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "{\"ctl\":0,\"txt\":false,\"inLab\":true}"
+  },
+  {
+   "id": "R11-LAB-2 nội dung sản phẩm bắt đầu trong 170 px đầu trang (R-17 ghi ~450 px)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "y=91"
+  },
+  {
+   "id": "R11-LAB-3 desktop: ngăn thử nghiệm bên phải, thu gọn/mở lại được",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-LAB-3b desktop: thu gọn thì sản phẩm chiếm hết bề ngang, mở lại được",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "w=1280"
+  },
+  {
+   "id": "R11-FIX-1 hết phiên hiện chữ đang soạn đã giữ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-FIX-1b chữ gõ dở còn khi quay lại",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-FIX-2 nút xóa: \"chưa được phép\" khác \"đã gửi\" bằng chữ, kiểu và lý do",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "Gửi yêu cầu xóa | ✓ Đã gửi yêu cầu xóa"
+  },
+  {
+   "id": "R11-FIX-2b mở lại quyền: ghi \"Chưa được phép\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-FIX-3 UX05-S4 nhánh có người xác nhận thứ hai: không còn câu của nhánh một admin (R19-5b)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-FIX-3b nhánh một admin vẫn có câu đó",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-FIX-4 mốc tiếp nhận theo đồng hồ đã chọn (10:59), không gán cứng 11:01 (R19-5c)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-FIX-4b mốc 11:00 hiện đúng cách ghi biên trên màn phản ánh",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX04-clock 10:59/11:00/11:01 cho ba dòng khác nhau",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "xem ảnh"
+  },
+  {
+   "id": "R11-UX04-vang-1 chưa gặp chuyên gia: vẫn có form phản ánh, gắn ĐỀ XUẤT, nói rõ CAT không tự hoàn tiền",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX04-vang-2 A1 thấy vụ việc kèm \"chưa xác nhận diễn ra\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX04-vang-3 E1 không nộp được, có lý do",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX04-vang-4 Khách: được dẫn tới đăng nhập, không thấy vụ việc",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-ROLE-1 Người rà ngoài: mọi màn × mọi nhánh chỉ xem (không điều khiển bật), có nhãn; Khách không thấy dữ liệu riêng, không màn trống",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R11-ROLE-2 người khác (Khách, U2, E1, A1) không đọc lá số/ghi chú riêng ở UX02 và UX08",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R11-ROLE-3 Khách ở UX02: dẫn tới đăng nhập, bấm đăng nhập thì thành U1 và vẫn ở đúng màn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-ROLE-3b sau đăng nhập ở đúng màn UX02-S1",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-UX01 đồng thời/hết lượt/hết ngân sách có chữ, lối thoát, nhãn ĐỀ XUẤT (đồng thời)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-UX02 đồng thời/hết lượt/hết ngân sách có chữ, lối thoát, nhãn ĐỀ XUẤT (đồng thời)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-UX03 đồng thời/hết lượt/hết ngân sách có chữ, lối thoát, nhãn ĐỀ XUẤT (đồng thời)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-UX04 đồng thời/hết lượt/hết ngân sách có chữ, lối thoát, nhãn ĐỀ XUẤT (đồng thời)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-UX05 đồng thời/hết lượt/hết ngân sách có chữ, lối thoát, nhãn ĐỀ XUẤT (đồng thời)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-UX06 đồng thời/hết lượt/hết ngân sách có chữ, lối thoát, nhãn ĐỀ XUẤT (đồng thời)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-UX07 đồng thời/hết lượt/hết ngân sách có chữ, lối thoát, nhãn ĐỀ XUẤT (đồng thời)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-UX08 đồng thời/hết lượt/hết ngân sách có chữ, lối thoát, nhãn ĐỀ XUẤT (đồng thời)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-AI giữ câu hỏi và hiện việc còn làm được khi hết lượt/ngân sách",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-nonAI màn không dùng AI: nói không bị ảnh hưởng, nội dung vẫn có",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-LONG-1 tên chuyên gia dài ở UX03-S1 không tràn ngang",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-LONG-2 email dài ở UX06-S2 không tràn ngang và hiện đủ (xuống dòng, không cắt trong ô)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-1 Khách đọc bài, nút dẫn đăng nhập, chưa lưu gì",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-2 đăng nhập đưa tới S2 đúng chỗ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-3 lập lá số: hiện kết quả, nút thành \"Đã lập\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-4 hỏi AI: có trả lời kèm ngữ cảnh, lượt 7/10",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-5 lưu: nút lưu mở khi có câu hỏi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-5b đã lưu: nút \"Đã lưu phiên\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-6 hỏi sâu: ngữ cảnh giữ, có trả lời, lượt 6/10",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-7 quay lại sau một tuần: lá số, phiên, ghi chú, việc còn làm được",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-8 chưa có câu hỏi: nút lưu khóa kèm lý do",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-9 chưa lập lá số: nút Hỏi khóa kèm lý do",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-src S5/S6 nêu đúng tình huống và \"Bạn còn làm được\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-del S5/S6 nêu đúng tình huống và \"Bạn còn làm được\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-two S5/S6 nêu đúng tình huống và \"Bạn còn làm được\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-meth S5/S6 nêu đúng tình huống và \"Bạn còn làm được\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-noh S5/S6 nêu đúng tình huống và \"Bạn còn làm được\"",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-del-2 phiên đã xóa: bắt đầu phiên mới mở ô hỏi, không tái tạo ngầm",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-meth-2 đổi phương pháp: chọn phiên mới thì trả lời theo Whole Sign, không trộn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-two-2 hai lá số: câu trả lời ghi rõ hỏi về lá số B",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-quota hết lượt ở UX08: nút Hỏi khóa, câu hỏi giữ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-TAP-1 nút trong khung sản phẩm cao >= 36 px ở mọi bước (U1/A1)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R11-LAB-1 khung sản phẩm không chứa chọn vai/nhánh/trạng thái/đặt lại/mã bước; lớp thử nghiệm chứa đủ",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"ctl\":0,\"txt\":false,\"inLab\":true}"
+  },
+  {
+   "id": "R11-LAB-2 nội dung sản phẩm bắt đầu trong 170 px đầu trang (R-17 ghi ~450 px)",
+   "vp": "phone390",
+   "ok": true,
+   "note": "y=113"
+  },
+  {
+   "id": "R11-LAB-3 mobile: ngăn thử nghiệm đóng sẵn, mở bằng nút, đóng lại được",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-LAB-3b mobile: ngăn kéo mở thấy được, cao <= 80% màn",
+   "vp": "phone390",
+   "ok": true,
+   "note": "{\"x\":0,\"y\":185.6875,\"width\":390,\"height\":658.3125}"
+  },
+  {
+   "id": "R11-FIX-1 hết phiên hiện chữ đang soạn đã giữ",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-FIX-1b chữ gõ dở còn khi quay lại",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-FIX-2 nút xóa: \"chưa được phép\" khác \"đã gửi\" bằng chữ, kiểu và lý do",
+   "vp": "phone390",
+   "ok": true,
+   "note": "Gửi yêu cầu xóa | ✓ Đã gửi yêu cầu xóa"
+  },
+  {
+   "id": "R11-FIX-2b mở lại quyền: ghi \"Chưa được phép\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-FIX-3 UX05-S4 nhánh có người xác nhận thứ hai: không còn câu của nhánh một admin (R19-5b)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-FIX-3b nhánh một admin vẫn có câu đó",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-FIX-4 mốc tiếp nhận theo đồng hồ đã chọn (10:59), không gán cứng 11:01 (R19-5c)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-FIX-4b mốc 11:00 hiện đúng cách ghi biên trên màn phản ánh",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX04-clock 10:59/11:00/11:01 cho ba dòng khác nhau",
+   "vp": "phone390",
+   "ok": true,
+   "note": "xem ảnh"
+  },
+  {
+   "id": "R11-UX04-vang-1 chưa gặp chuyên gia: vẫn có form phản ánh, gắn ĐỀ XUẤT, nói rõ CAT không tự hoàn tiền",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX04-vang-2 A1 thấy vụ việc kèm \"chưa xác nhận diễn ra\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX04-vang-3 E1 không nộp được, có lý do",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX04-vang-4 Khách: được dẫn tới đăng nhập, không thấy vụ việc",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-ROLE-1 Người rà ngoài: mọi màn × mọi nhánh chỉ xem (không điều khiển bật), có nhãn; Khách không thấy dữ liệu riêng, không màn trống",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R11-ROLE-2 người khác (Khách, U2, E1, A1) không đọc lá số/ghi chú riêng ở UX02 và UX08",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "R11-ROLE-3 Khách ở UX02: dẫn tới đăng nhập, bấm đăng nhập thì thành U1 và vẫn ở đúng màn",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-ROLE-3b sau đăng nhập ở đúng màn UX02-S1",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-UX01 đồng thời/hết lượt/hết ngân sách có chữ, lối thoát, nhãn ĐỀ XUẤT (đồng thời)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-UX02 đồng thời/hết lượt/hết ngân sách có chữ, lối thoát, nhãn ĐỀ XUẤT (đồng thời)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-UX03 đồng thời/hết lượt/hết ngân sách có chữ, lối thoát, nhãn ĐỀ XUẤT (đồng thời)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-UX04 đồng thời/hết lượt/hết ngân sách có chữ, lối thoát, nhãn ĐỀ XUẤT (đồng thời)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-UX05 đồng thời/hết lượt/hết ngân sách có chữ, lối thoát, nhãn ĐỀ XUẤT (đồng thời)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-UX06 đồng thời/hết lượt/hết ngân sách có chữ, lối thoát, nhãn ĐỀ XUẤT (đồng thời)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-UX07 đồng thời/hết lượt/hết ngân sách có chữ, lối thoát, nhãn ĐỀ XUẤT (đồng thời)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-UX08 đồng thời/hết lượt/hết ngân sách có chữ, lối thoát, nhãn ĐỀ XUẤT (đồng thời)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-AI giữ câu hỏi và hiện việc còn làm được khi hết lượt/ngân sách",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-STATE-nonAI màn không dùng AI: nói không bị ảnh hưởng, nội dung vẫn có",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-LONG-1 tên chuyên gia dài ở UX03-S1 không tràn ngang",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-LONG-2 email dài ở UX06-S2 không tràn ngang và hiện đủ (xuống dòng, không cắt trong ô)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-1 Khách đọc bài, nút dẫn đăng nhập, chưa lưu gì",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-2 đăng nhập đưa tới S2 đúng chỗ",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-3 lập lá số: hiện kết quả, nút thành \"Đã lập\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-4 hỏi AI: có trả lời kèm ngữ cảnh, lượt 7/10",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-5 lưu: nút lưu mở khi có câu hỏi",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-5b đã lưu: nút \"Đã lưu phiên\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-6 hỏi sâu: ngữ cảnh giữ, có trả lời, lượt 6/10",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-7 quay lại sau một tuần: lá số, phiên, ghi chú, việc còn làm được",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-8 chưa có câu hỏi: nút lưu khóa kèm lý do",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-9 chưa lập lá số: nút Hỏi khóa kèm lý do",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-src S5/S6 nêu đúng tình huống và \"Bạn còn làm được\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-del S5/S6 nêu đúng tình huống và \"Bạn còn làm được\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-two S5/S6 nêu đúng tình huống và \"Bạn còn làm được\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-meth S5/S6 nêu đúng tình huống và \"Bạn còn làm được\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-nhanh-noh S5/S6 nêu đúng tình huống và \"Bạn còn làm được\"",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-del-2 phiên đã xóa: bắt đầu phiên mới mở ô hỏi, không tái tạo ngầm",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-meth-2 đổi phương pháp: chọn phiên mới thì trả lời theo Whole Sign, không trộn",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-two-2 hai lá số: câu trả lời ghi rõ hỏi về lá số B",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-UX08-quota hết lượt ở UX08: nút Hỏi khóa, câu hỏi giữ",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "R11-TAP-1 nút trong khung sản phẩm cao >= 36 px ở mọi bước (U1/A1)",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[]"
+  }
+ ]
+}

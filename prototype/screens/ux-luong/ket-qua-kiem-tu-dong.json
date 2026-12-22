@@ -1,0 +1,714 @@
+{
+ "pass": 118,
+ "fail": 0,
+ "res": [
+  {
+   "id": "HOME-1 một điểm bắt đầu, 8 luồng, 6 vai, nút đặt lại",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "CODE-1 mã bước đúng ở mọi bước/nhánh/vai/trạng thái",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "LONG-1 không tràn ngang với văn bản dài (mọi tổ hợp)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": "0 lỗi []"
+  },
+  {
+   "id": "STATE-UX01 rỗng/lỗi/mất quyền/hết phiên có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX02 rỗng/lỗi/mất quyền/hết phiên có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX03 rỗng/lỗi/mất quyền/hết phiên có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX04 rỗng/lỗi/mất quyền/hết phiên có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX05 rỗng/lỗi/mất quyền/hết phiên có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX06 rỗng/lỗi/mất quyền/hết phiên có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX07 rỗng/lỗi/mất quyền/hết phiên có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX08 rỗng/lỗi/mất quyền/hết phiên có chữ và lối thoát",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX01-a-1 bấm thảo luận ở Khám phá tới cổng đăng nhập, chưa gửi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX01-a-2 đăng nhập đúng đích, số bài = 0",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX01-a-3 chỉ gửi khi bấm Gửi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX01-b-1 chủ đề đổi quyền: báo mất quyền, không tự gửi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX01-b-2 nhánh b không có ô soạn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX02-a thiếu giờ sinh: không hiện nhà",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX02-b đổi phương pháp: kết quả cũ giữ nhãn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX02-c nguồn cũ mất quyền, chữ tự viết còn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX02-d chỉ còn chữ tự viết",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX03-b-1 gói đổi: nút xác nhận khóa tới khi xem lại",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX03-b-2 sau xem lại, mở khóa",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX03-b-3 ghi nhận v2",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX03-a gói giữ nguyên: xác nhận bản v1",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX03-a-2 ghi v1",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX03-1 điều kiện: tiền trả cho ai, hủy, hỏi tiếp",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX03-share mặc định không chia sẻ, chọn riêng từng việc",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-1 cùng P1 qua ba vai khác nhau, U2 không thấy",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-2 mốc 11:00 ghi quy tắc biên chưa chốt",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-2b 11:01",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-3 nợ bài: đã gửi ≠ đủ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-4 bấm hai lần: một vụ việc, một mốc",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-5 U2 không thấy vụ việc",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-6 E1 không duyệt vụ việc của mình",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-7 A1 xử lý, trạng thái đổi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-8 giao đủ: không có form phản ánh",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-8b giao đủ nhãn",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-9 E1 bị ngưng: nút nộp khóa, quyền không tự phục hồi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-10a đổi nhánh đặt lại vụ việc, không mang trạng thái cũ",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-10 ngưng: A1 không thể yêu cầu E1 nộp thêm, nêu không hoàn tiền",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-11 người rà ngoài: nút thao tác khóa",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX05-b một admin: không duyệt được, ghi cần PO",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX05-a có người xác nhận: duyệt được sau gửi duyệt v2",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX05-3 thu hồi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX05-1 xem trước phạm vi đọc",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX05-4 khách thường không vào khu quản trị",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-link liên kết cũ vô hiệu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-2 hỗ trợ: một phiếu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-3 xóa: nút khóa tới khi tick, nêu vụ việc chưa đóng",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-4 sau yêu cầu xóa vẫn bị khóa",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-5 không có đường mở lại quyền (nút khóa vĩnh viễn)",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-6 vụ việc đã đóng: nội dung khác",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX07-1 còn 1 lượt: có câu trả lời mẫu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX07-2 hết lượt: nút Hỏi khóa (R19-5a), có lý do, không thêm câu trả lời, giữ câu hỏi",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX07-3 hết ngân sách: nút Hỏi khóa, 0 câu trả lời",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX07-4 lối hỗ trợ còn, một phiếu",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "RESET-1 đặt lại xóa dữ liệu, về điểm bắt đầu, vai Khách",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "NET-1 không gọi mạng",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "ERR-1 không lỗi console/trang",
+   "vp": "desk1280",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "HOME-1 một điểm bắt đầu, 8 luồng, 6 vai, nút đặt lại",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "CODE-1 mã bước đúng ở mọi bước/nhánh/vai/trạng thái",
+   "vp": "phone390",
+   "ok": true,
+   "note": "[]"
+  },
+  {
+   "id": "LONG-1 không tràn ngang với văn bản dài (mọi tổ hợp)",
+   "vp": "phone390",
+   "ok": true,
+   "note": "0 lỗi []"
+  },
+  {
+   "id": "STATE-UX01 rỗng/lỗi/mất quyền/hết phiên có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX02 rỗng/lỗi/mất quyền/hết phiên có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX03 rỗng/lỗi/mất quyền/hết phiên có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX04 rỗng/lỗi/mất quyền/hết phiên có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX05 rỗng/lỗi/mất quyền/hết phiên có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX06 rỗng/lỗi/mất quyền/hết phiên có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX07 rỗng/lỗi/mất quyền/hết phiên có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "STATE-UX08 rỗng/lỗi/mất quyền/hết phiên có chữ và lối thoát",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX01-a-1 bấm thảo luận ở Khám phá tới cổng đăng nhập, chưa gửi",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX01-a-2 đăng nhập đúng đích, số bài = 0",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX01-a-3 chỉ gửi khi bấm Gửi",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX01-b-1 chủ đề đổi quyền: báo mất quyền, không tự gửi",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX01-b-2 nhánh b không có ô soạn",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX02-a thiếu giờ sinh: không hiện nhà",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX02-b đổi phương pháp: kết quả cũ giữ nhãn",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX02-c nguồn cũ mất quyền, chữ tự viết còn",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX02-d chỉ còn chữ tự viết",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX03-b-1 gói đổi: nút xác nhận khóa tới khi xem lại",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX03-b-2 sau xem lại, mở khóa",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX03-b-3 ghi nhận v2",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX03-a gói giữ nguyên: xác nhận bản v1",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX03-a-2 ghi v1",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX03-1 điều kiện: tiền trả cho ai, hủy, hỏi tiếp",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX03-share mặc định không chia sẻ, chọn riêng từng việc",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-1 cùng P1 qua ba vai khác nhau, U2 không thấy",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-2 mốc 11:00 ghi quy tắc biên chưa chốt",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-2b 11:01",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-3 nợ bài: đã gửi ≠ đủ",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-4 bấm hai lần: một vụ việc, một mốc",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-5 U2 không thấy vụ việc",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-6 E1 không duyệt vụ việc của mình",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-7 A1 xử lý, trạng thái đổi",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-8 giao đủ: không có form phản ánh",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-8b giao đủ nhãn",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-9 E1 bị ngưng: nút nộp khóa, quyền không tự phục hồi",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-10a đổi nhánh đặt lại vụ việc, không mang trạng thái cũ",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-10 ngưng: A1 không thể yêu cầu E1 nộp thêm, nêu không hoàn tiền",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX04-11 người rà ngoài: nút thao tác khóa",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX05-b một admin: không duyệt được, ghi cần PO",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX05-a có người xác nhận: duyệt được sau gửi duyệt v2",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX05-3 thu hồi",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX05-1 xem trước phạm vi đọc",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX05-4 khách thường không vào khu quản trị",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-link liên kết cũ vô hiệu",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-2 hỗ trợ: một phiếu",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-3 xóa: nút khóa tới khi tick, nêu vụ việc chưa đóng",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-4 sau yêu cầu xóa vẫn bị khóa",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-5 không có đường mở lại quyền (nút khóa vĩnh viễn)",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX06-6 vụ việc đã đóng: nội dung khác",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX07-1 còn 1 lượt: có câu trả lời mẫu",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX07-2 hết lượt: nút Hỏi khóa (R19-5a), có lý do, không thêm câu trả lời, giữ câu hỏi",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX07-3 hết ngân sách: nút Hỏi khóa, 0 câu trả lời",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "UX07-4 lối hỗ trợ còn, một phiếu",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "RESET-1 đặt lại xóa dữ liệu, về điểm bắt đầu, vai Khách",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "NET-1 không gọi mạng",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "id": "ERR-1 không lỗi console/trang",
+   "vp": "phone390",
+   "ok": true,
+   "note": ""
+  }
+ ]
+}
