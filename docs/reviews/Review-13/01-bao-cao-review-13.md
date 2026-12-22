@@ -38,3 +38,6 @@ Không commit, không push, không dịch vụ thật, không tiền thật, kh�
 - **Sắp xếp thư mục theo SDD:** 10 tệp lịch sử chuyển vào `docs/changes/lich-su-review/` (không xóa, không đổi nội dung); sửa đường dẫn trong 44 tệp; mục lục `docs/README.md`. F-01 bản 3 và `requirements.md` không bị sửa. F-02 đổi md5 `171edd94…` → `3050bc82…` chỉ vì đường dẫn; bảng cũ/mới: `docs/handover/md5-doi-lien-ket-2026-12-22.md`. Do điều phối chọn, chưa phải PO duyệt, đảo lại được. `design-check` vẫn "tất cả kiểm tra ĐẠT".
 - **Đã làm thêm:** sửa lỗi Nhẹ R-29; R28-N3 đến N9; kiểm kê ảnh `ux-luong` (480 tệp); F11-40f; mô phỏng thêm DL-L30, DL-L32 (phép tính), LDA-02, 05, 17, 32 (phép tính); DL-P11 và DL-P14 không mô phỏng (lý do ở `04-anh-xa-phu-luc-E.md`).
 - **Rà độc lập lượt hai R-30** (AI): 0 Nghiêm trọng, 1 Nặng, 5 Trung bình, 7 Nhẹ; đã sửa, có kiểm hồi quy. Chưa có lượt ba.
+
+## Bổ sung ngày 2026-12-22 (chiều): đối chiếu với đặc tả F-01 đến F-14
+Đã có bảng đối chiếu bản mẫu với điều kiện hoàn thành từng tính năng: `06-doi-chieu-spec-F01-F14.md` (AI làm, không phải người rà; không phải phê duyệt). Đã sửa 7 chỗ bản mẫu lệch đặc tả; còn các khoảng trống lớn (phạm vi đăng bài, S-24, Nhật ký, F-12, F-13, màn F-14) và 4 câu hỏi Q-13 đến Q-16 để PO quyết. Sau các sửa này: 75/75 kiểm tra trình duyệt, 35 đặt lịch, 24 + 480 thiên văn.
