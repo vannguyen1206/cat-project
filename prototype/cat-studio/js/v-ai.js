@@ -14,13 +14,19 @@
     UI.go('#/hoi-ai/' + s.id);
   };
   UI.acts['ai-new'] = () => { const s = C.newAI(me().id, 'Câu hỏi chung', []); UI.go('#/hoi-ai/' + s.id); };
+  const cleanRef = r => { if (!r || !r.fromNoteId) return r; const o = Object.assign({}, r); delete o.fromNoteId; return o; };
   UI.acts['ai-from-note'] = d => {
     const u = me(), n = S().notes.find(x => x.id === d.id); if (!u || !n) return;
-    if (!n.aiUse) { UI.toast('Bạn đã tắt quyền cho AI dùng ghi chú này. Bật lại nếu muốn hỏi tiếp.'); return; }
+    if(n.owner!==u.id)return; if (!n.aiUse) { UI.toast('Bạn đã tắt quyền cho AI dùng ghi chú này. Bật lại nếu muốn hỏi tiếp.'); return; }
     const src = [];
     if (n.own) src.push({ viaNote: n.id, ref: { t: 'note', id: n.id, ver: n.ver, part: 'own' }, label: 'Chữ bạn tự viết trong ghi chú', text: n.own, full: n.own, sel: C.sentences(n.own).map((_, i) => i), kind: 'own' });
     (n.quotes || []).forEach(q => { if (q.text !== null && !C.blocked(C.resolve(q.ref).state)) src.push({ viaNote: n.id, ref: q.ref, label: 'Lời gốc của ' + q.authorName + ' · bản ' + q.ver + ' (bạn đã lưu)', text: q.text, full: q.text, sel: C.sentences(q.text).map((_, i) => i), kind: 'quote' }); });
     if (n.insight) src.push({ viaNote: n.id, ref: { t: 'chart', id: n.refs[0].id, ver: n.refs[0].ver, key: n.insight.key }, label: 'Ý đã chọn từ lá số: ' + n.insight.title, text: n.insight.claim, full: n.insight.claim, sel: [0], kind: 'insight' });
+    if(n.ai?.text && n.ai.turnRef && C.resolve(n.ai.turnRef,u.id).state==='ok' && (n.ai.refs||[]).every(r=>!C.blocked(C.resolve(r,u.id).state))){
+      const text=n.ai.text.replace(/^Phản hồi mẫu do bản thử tạo [^.]*[.] /,'').replace(/ [(]Lượt [0-9]+ trong phiên[.]?[)]$/,'');
+      src.unshift({viaNote:n.id,ref:n.ai.turnRef,label:'Câu trả lời AI đã lưu · mẫu',text,full:text,sel:C.sentences(text).map((_,i)=>i),kind:'savedAI'});
+    }
+    if(!src.length)return UI.toast('Không còn nội dung được phép dùng cho lượt hỏi này.');
     const s = C.newAI(u.id, 'Hỏi tiếp từ ghi chú ' + n.id, src); s.fromNote = n.id; C.save(); UI.go('#/hoi-ai/' + s.id);
   };
 
@@ -65,8 +71,8 @@
       '<label for="ai-q">' + (intent === 'own' ? 'Câu hỏi của bạn' : 'Điều bạn muốn hỏi thêm (tùy chọn)') + '</label><textarea id="ai-q" data-draft="ai:' + id + ':q">' + esc(q) + '</textarea><div class="err-t" id="ai-err" role="alert">' + esc(aiMsg) + '</div>' +
       '<p class="sm">Còn ' + left + '/' + C.QUOTA + ' lượt hôm nay (giờ Việt Nam). Chỉ lượt thành công mới bị tính.</p><button class="btn acc" id="ai-send" data-act="ai-send" data-s="' + id + '"' + (pending ? ' disabled' : '') + '>Gửi câu hỏi</button></section>';
   });
-  UI.acts['ai-intent'] = d => { C.draft('ai:' + d.s + ':intent', d.i); UI.render(true); };
-  UI.acts['ai-src-update'] = d => {
+  UI.acts['ai-intent'] = d => { UI.acts['ai-src-update'](d,null,true); C.draft('ai:' + d.s + ':intent', d.i); UI.render(true); };
+  UI.acts['ai-src-update'] = (d,el,silent) => {
     const s = S().ai.find(x => x.id === d.s); let changed = [];
     s.sources.forEach(src => {
       if (src.text === null) return;
@@ -76,15 +82,15 @@
       src.sel = sel; src.text = sentenceIdx(src.full, sel); src.use = useV;
       if (!sel.length) src.use = false;
     });
-    if (changed.length) { s.log = (s.log || []).concat([{ before: s.turns.length, text: 'Nguồn đã đổi từ lượt ' + (s.turns.length + 1) + ': ' + changed.join('; ') + '.' }]); UI.toast('Nguồn đã cập nhật. Lượt hỏi tới dùng đúng phần bạn chọn.'); } else UI.toast('Nguồn không thay đổi.');
-    C.save(); UI.render(true);
+    if (changed.length) { s.log = (s.log || []).concat([{ before: s.turns.length, text: 'Nguồn đã đổi từ lượt ' + (s.turns.length + 1) + ': ' + changed.join('; ') + '.' }]); UI.toast('Nguồn đã cập nhật. Lượt hỏi tới dùng đúng phần bạn chọn.'); } else if (silent !== true) UI.toast('Nguồn không thay đổi.');
+    C.save(); if (silent !== true) UI.render(true);
   };
   UI.acts['ai-send'] = d => {
     const q = UI.v('ai-q'); const s = S().ai.find(x => x.id === d.s), intent = C.draft('ai:' + d.s + ':intent') || 'explain';
     const err = document.getElementById('ai-err');
     if (intent === 'own' && q.trim().length < 3) { err.textContent = 'Viết câu hỏi của bạn trước khi gửi.'; document.getElementById('ai-q').focus(); return; }
     if (!s.sources.some(x => x.use !== false && x.text) && s.sources.length) { /* hỏi không kèm nguồn: cho phép nhưng nói rõ */ }
-    const res = C.askAI(d.s, q || (INTENTS.find(i => i[0] === intent) || [0, ''])[1], intent);
+    UI.acts['ai-src-update'](d,null,true); const res = C.askAI(d.s, q || (INTENTS.find(i => i[0] === intent) || [0, ''])[1], intent);
     if (res.err) { UI.aiMsg = res.err; UI.aiExit = res.exit ? d.s : null; UI.render(true); const e2 = document.getElementById('ai-err'); if (e2) e2.textContent = res.err; return; }
     C.draft('ai:' + d.s + ':q', null); UI.aiExit = null; UI.render(true);
     clearTimeout(UI.T['ai' + res.t.id]); UI.T['ai' + res.t.id] = setTimeout(() => { C.finishAI(d.s, res.t.id); UI.render(true); const e = document.getElementById('ai-q'); }, 1100);
@@ -98,8 +104,8 @@
     UI.confirm('Lưu vào ghi chú riêng', '<p>Ghi chú sẽ riêng tư. Chọn phần cần lưu:</p><label style="font-weight:400"><input type="radio" name="am" value="a" checked> Chỉ câu trả lời này (kèm nguồn tham chiếu)</label><label style="font-weight:400"><input type="radio" name="am" value="b"> Cả bộ: lời gốc đã dùng, câu hỏi, câu trả lời và nhận xét của tôi</label><label for="am-own">Nhận xét của tôi (tùy chọn)</label><textarea id="am-own"></textarea>', 'Lưu ghi chú', () => {
       const mode = (document.querySelector('input[name=am]:checked') || {}).value, own = UI.v('am-own');
       const refs = [{ t: 'ai', id: s.id, turn: t.id, ver: 1 }]; const quotes = [];
-      if (mode === 'b') s.sources.forEach(x => { if (x.ref && x.text !== null && x.kind !== 'own' && x.kind !== 'insight') { const rs = C.resolve(x.ref, s.owner); quotes.push({ ref: x.ref, text: x.text, authorName: (rs.c ? C.nameOf(rs.c.author) : 'nguồn'), ver: x.ref.ver, at: rs.c ? rs.c.ts : C.now() }); refs.push(x.ref); } });
-      const res = C.saveNote(me().id, { kind: mode === 'b' ? 'bundle' : 'ai', title: (mode === 'b' ? 'Bộ: ' : 'Trả lời AI: ') + t.q.slice(0, 40), topic: 'Hỏi AI', refs, quotes, ask: mode === 'b' ? t.q : '', own: own || '', ai: { text: t.a, refs: s.sources.filter(x => x.ref && x.kind !== 'own' && x.kind !== 'insight').map(x => x.ref), turnRef: { t: 'ai', id: s.id, turn: t.id, ver: 1 } } });
+      if (mode === 'b') s.sources.forEach(x => { const chosen=t.srcSnap?.find(z=>z.id===x.id); if (chosen?.text && x.ref && x.text !== null && x.kind !== 'own' && x.kind !== 'insight') { const rs = C.resolve(x.ref, s.owner); quotes.push({ ref: cleanRef(x.ref), text: chosen.text, authorName: (rs.c ? C.nameOf(rs.c.author) : 'nguồn'), ver: x.ref.ver, at: rs.c ? rs.c.ts : C.now() }); refs.push(cleanRef(x.ref)); } });
+      const res = C.saveNote(me().id, { kind: mode === 'b' ? 'bundle' : 'ai', title: (mode === 'b' ? 'Bộ: ' : 'Trả lời AI: ') + t.q.slice(0, 40), topic: 'Hỏi AI', refs, quotes, ask: mode === 'b' ? t.q : '', own: own || '', ai: { text: t.a, refs: s.sources.filter(x => x.ref && t.srcIds.includes(x.id)).map(x => cleanRef(x.ref)), turnRef: { t: 'ai', id: s.id, turn: t.id, ver: 1 } } });
       if (res.dup) UI.toast('Bạn đã lưu câu trả lời này rồi.'); else UI.toast('Đã lưu vào ghi chú riêng.'); UI.go('#/ho-so/ghi-chu/' + res.id);
     });
   };

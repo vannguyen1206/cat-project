@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T12:28:23.385Z",
+ "at": "2026-12-22T13:40:48.103Z",
  "files": {
   "j1": {
    "exit": 0,
@@ -71,6 +71,16 @@
    "pass": 17,
    "total": 17
   },
+  "j8": {
+   "exit": 0,
+   "tail": [
+    "ĐẠT   R-32 đổi phiên bản nguồn: bản sửa không giữ lời cũ trong lượt hỏi sau khi cập nhật; đổi người không mang nguồn",
+    "ĐẠT   R-32 câu trả lời AI giả bám câu hỏi hiện có: nhắc lại đúng câu hỏi nhưng KHÔNG giải đáp (chia nhà)",
+    "TỔNG: 7 đạt, 0 trượt / 7"
+   ],
+   "pass": 7,
+   "total": 7
+  },
   "label": {
    "exit": 0,
    "tail": [
@@ -92,8 +102,8 @@
    "total": 6
   }
  },
- "total": 78,
- "pass": 78,
+ "total": 85,
+ "pass": 85,
  "astro": [
   "oracle ephem: 480 giá trị, lệch hành tinh lớn nhất 0.01394° (2011-9-23 Neptune), ASC/MC 0.00135°, ngưỡng 0.02°, trượt 0",
   "kiểm logic: 24/24"

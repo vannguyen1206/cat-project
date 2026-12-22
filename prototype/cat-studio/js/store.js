@@ -38,6 +38,10 @@
   C.srcLabel = { ok: 'Nguồn còn dùng được', da_sua: 'Nguồn đã được sửa sau khi bạn lưu', tac_gia_xoa: 'Tác giả đã xóa nguồn', go_vi_pham: 'Nguồn đã bị gỡ', rieng_tu: 'Nguồn không còn công khai', thu_hoi: 'Quyền xem nguồn đã bị thu hồi', mat: 'Nguồn không còn' };
   C.srcLabelNeutral = 'Nguồn không còn dùng được';
   C.resolve = function (ref, viewer) {
+    if(ref && ref.fromNoteId){
+      const n=S.notes.find(x=>x.id===ref.fromNoteId);
+      if(!n || !n.aiUse || n.deleted || (viewer && viewer!==n.owner))return {state:'thu_hoi'};
+    }
     viewer = viewer || S.session.uid;
     if (!ref) return { state: 'mat' };
     if (ref.t === 'comment') {
@@ -67,7 +71,7 @@
     let dirty = false;
     S.notes.forEach(n => {
       (n.quotes || []).forEach(q => { if (q.text !== null) { const r = C.resolve(q.ref, n.owner); if (C.blocked(r.state)) { q.text = null; q.masked = r.state; dirty = true; if (n.titleSrc) { n.title = 'Ghi chú đã lưu (nguồn không còn dùng được)'; n.titleSrc = false; } if (n.explain) n.explain = ''; } } });
-      if (n.ai && n.ai.text !== null && !n.ai.keep) { const dead = (n.ai.refs || []).some(rf => { const r = C.resolve(rf, n.owner); return C.blocked(r.state); }) || (n.ai.turnRef && !C.resolve(n.ai.turnRef, n.owner).t); if (dead) { n.ai.text = null; n.ai.masked = true; dirty = true; } }
+      if (n.ai && n.ai.text !== null && !n.ai.keep) { const dead = (n.ai.refs || []).some(rf => { const r = C.resolve(rf, n.owner); return C.blocked(r.state); }) || (n.ai.turnRef && C.blocked(C.resolve(n.ai.turnRef, n.owner).state)); if (dead) { n.ai.text = null; n.ai.masked = true; dirty = true; } }
     });
     S.notes.forEach(n => { if (n.insight && n.refs && n.refs[0] && n.refs[0].t === 'chart' && C.blocked(C.resolve(n.refs[0], n.owner).state)) { n.insight = null; dirty = true; } });
     S.ai.forEach(s => {
@@ -134,7 +138,7 @@
   C.sentences = t => String(t || '').split(/(?<=[.!?…])\s+|\n+/).map(s => s.trim()).filter(Boolean);
   C.newAI = function (uid, title, sources) {
     const s = { id: C.nid('ai'), owner: uid, title: title || 'Hỏi AI', sources: [], turns: [], ts: C.now() };
-    (sources || []).forEach(x => s.sources.push({ id: C.nid('src'), ref: x.ref || null, label: x.label, text: x.text, full: x.full || x.text, sel: x.sel || null, kind: x.kind || 'comment', viaNote: x.viaNote || null }));
+    (sources || []).forEach(x => s.sources.push({ id: C.nid('src'), ref: x.viaNote && x.ref ? {...x.ref,fromNoteId:x.viaNote} : x.ref || null, label: x.label, text: x.text, full: x.full || x.text, sel: x.sel || null, kind: x.kind || 'comment', viaNote: x.viaNote || null }));
     S.ai.unshift(s); save(); return s;
   };
   const inj = /bỏ qua (mọi|các|tất cả)|ignore (all|previous)|gửi (toàn bộ|hết) (hồ sơ|dữ liệu)|mật khẩu|system prompt/i;
@@ -180,7 +184,7 @@
   C.interruptPending = function () { S.ai.forEach(s => s.turns.forEach(t => { if (t.state === 'pending') { t.state = 'loi'; t.note = 'Bị gián đoạn do tải lại trang. Lượt này không bị tính.'; restoreQ(s, t); } })); };
 
   /* ---------- ghi chú ---------- */
-  C.noteKey = n => n.kind + '|' + (n.refs || []).map(r => r.t + ':' + r.id + ':' + r.ver + (r.key ? ':' + r.key : '')).join(',');
+  C.noteKey = n => n.kind + '|' + (n.refs || []).map(r => r.t + ':' + r.id + ':' + r.ver + (r.key ? ':' + r.key : '') + (r.turn ? ':turn:' + r.turn : '')).join(',');
   C.saveNote = function (uid, n) {
     n.owner = uid; n.key = C.noteKey(n);
     const dup = S.notes.find(x => x.owner === uid && x.key === n.key && !x.deleted);

@@ -3,7 +3,7 @@
   'use strict';
   const C = root.CAT, UI = root.CATUI, D = C.D, B = C.B, esc = UI.esc, H = B.H;
   const S = () => C.state(), doc = root.document;
-  function dlg() { let d = doc.getElementById('lab'); if (!d) { d = doc.createElement('dialog'); d.id = 'lab'; d.setAttribute('aria-labelledby', 'lab-t'); doc.body.appendChild(d); d.addEventListener('click', e => { const el = e.target.closest('[data-lab]'); if (!el) return; const f = LAB[el.dataset.lab]; if (f) { f(el.dataset); fill(); } if (e.target.id === 'lab-close') { d.close(); } }); } return d; }
+  function dlg() { let d = doc.getElementById('lab'); if (!d) { d = doc.createElement('dialog'); d.id = 'lab'; d.setAttribute('aria-labelledby', 'lab-t'); doc.body.appendChild(d); d.addEventListener('click', e => { if(e.target.closest('#lab-close')){d.close();return} const el = e.target.closest('[data-lab]'); if (!el) return; const f = LAB[el.dataset.lab]; if (f) { f(el.dataset); fill(); }  }); } return d; }
   const b = (act, label, data, cls) => '<button type="button" class="btn sm2 ' + (cls || 'sec') + '" data-lab="' + act + '"' + Object.entries(data || {}).map(([k, v]) => ' data-' + k + '="' + esc(v) + '"').join('') + '>' + esc(label) + '</button>';
   function fill() {
     const s = S(), u = C.user(), d = dlg(), now = C.now();
