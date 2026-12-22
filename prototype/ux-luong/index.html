@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAT · Bản mẫu luồng UX01–UX08 và ba hành trình (dữ liệu giả)</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="stage" id="stage">
+  <!-- Lớp sản phẩm: chỉ nội dung người dùng thấy -->
+  <div class="prod" id="prod">
+    <header class="phead"><b class="brand">CAT</b><span class="lab pe">Dữ liệu giả</span><span class="acct" id="acct"></span><nav id="pnav" class="pnav" aria-label="Điều hướng sản phẩm"></nav></header>
+    <main id="m" tabindex="-1"></main>
+  </div>
+  <!-- Lớp thử nghiệm: không thuộc sản phẩm -->
+  <aside id="lab" class="labpanel" aria-label="Bảng điều khiển thử nghiệm (không thuộc sản phẩm)" hidden></aside>
+</div>
+<button id="lab-toggle" class="labtog" aria-controls="lab" aria-expanded="false">Thử nghiệm · <span class="code" id="code">HOME</span></button>
+<script src="app.js"></script></body></html>

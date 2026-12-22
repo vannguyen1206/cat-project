@@ -1,0 +1,41 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KM wireframe: 4 hành trình (dữ liệu giả, không phải CAT)</title>
+<style>body{font:14px system-ui;margin:12px;max-width:980px}table{border-collapse:collapse;width:100%;margin:8px 0}td,th{border:1px solid #bbb;padding:4px 6px;text-align:left;vertical-align:top}.bad{color:#a00}.ok{color:#060}.box{border:1px solid #888;padding:8px;margin:8px 0}button{margin:2px}.tag{background:#eee;padding:0 4px}@media(max-width:600px){body{font-size:13px}table{font-size:12px}}</style>
+<h2>Kho tri thức: 4 hành trình (DỮ LIỆU GIẢ, wireframe, không chứng minh cổng máy chủ)</h2>
+<div>Vai: <select id="role"><option value="admin">Quản trị viên</option><option value="expert">Người rà ngoài hệ thống (không có quyền đăng nhập)</option></select></div>
+<div id="denied" class="bad" hidden>Không khả dụng (từ chối như mã không có).</div>
+<div id="app">
+<div class="box"><b>Hành trình</b>
+<button id="j1">1. Nguồn S1 (đọc có, AI không) + nháp A</button>
+<button id="j2">2. Nháp B chưa xác nhận</button>
+<button id="j3">3. Mất quyền AI rồi quyền đọc của S2</button>
+<button id="j4">4. Bản đang công bố gán sai nhóm</button>
+<button id="reset">Đặt lại</button></div>
+<div id="log" class="box" aria-live="polite"></div>
+<h3>Nguồn (quyền theo mục đích)</h3><div id="src"></div>
+<h3>Nội dung (hai lớp: đã duyệt / được khai thác theo kênh)</h3><div id="units"></div>
+<h3>Cần xử lý</h3><div id="todo"></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+let S;
+function init(){S={log:[],src:{S1:{doc:true,ai:false,ext:'không',luu:'tệp CAT'},S2:{doc:true,ai:true,ext:'không',luu:'tệp CAT'}},
+ units:{UA:{nhom:'A',state:'nhap',src:['S1'],conf:null,v:1,tamNhom:null},UB:{nhom:'B',state:'nhap',src:['S2'],conf:null,v:1},UC:{nhom:'A',state:'nhap',src:['S2'],conf:null,v:1},UD:{nhom:'A',state:'nhap',src:['S1'],conf:null,v:1}},done:{}};render()}
+function gate(u){const m=[];if(u.src.some(s=>!S.src[s].doc&&!S.src[s].ai))m.push('nguồn không còn quyền');if(u.nhom!=='A'&&!(u.conf&&u.conf.ten&&u.conf.v===u.v&&u.conf.nguoi!=='An'))m.push('thiếu xác nhận chuyên môn đúng phiên bản');return m}
+function kenh(u){if(u.state!=='duyet')return{doc:false,ai:false};return{doc:u.src.every(s=>S.src[s].doc),ai:u.src.every(s=>S.src[s].ai)&&true}}
+function log(t,c){S.log.push([t,c||'']);}
+function approve(id){const u=S.units[id];const m=gate(u);if(m.length){log(id+': duyệt bị chặn: '+m.join('; '),'bad');return false}u.state='duyet';log(id+': đã duyệt'+(u.nhom==='A'?' (tự duyệt biên tập, không phải xác nhận chuyên môn)':''),'ok');return true}
+function render(){const a=$('src');a.innerHTML='<table><tr><th>Mã</th><th>Đọc</th><th>AI</th><th>Nơi lưu / xử lý ngoài CAT</th></tr>'+Object.entries(S.src).map(([k,s])=>`<tr id="s-${k}"><td>${k}</td><td>${s.doc?'có':'KHÔNG'}</td><td>${s.ai?'có':'KHÔNG'}</td><td>${s.luu} / ${s.ext}</td></tr>`).join('')+'</table>';
+$('units').innerHTML='<table><tr><th>Mã</th><th>Nhóm</th><th>Bản</th><th>Đã duyệt?</th><th>Người đọc thấy</th><th>AI dùng</th><th>Ghi chú</th></tr>'+Object.entries(S.units).map(([k,u])=>{const c=kenh(u);return `<tr id="u-${k}"><td>${k}</td><td>${u.nhom}</td><td>v${u.v}${u.v2?' (+v2 nháp: nhóm '+u.v2+')':''}</td><td>${u.state==='duyet'?'đã duyệt':u.state==='dung'?'dừng ngay':'nháp'}</td><td class="r">${c.doc?'có':'không'}</td><td class="a">${c.ai?'có':'không'}</td><td>${u.note||''}</td></tr>`}).join('')+'</table>';
+const t=Object.entries(S.units).filter(([k,u])=>u.state==='nhap'&&gate(u).length).map(([k,u])=>`<li id="t-${k}">${k}: ${gate(u).join('; ')} · người phụ trách: chưa phân công</li>`).join('');$('todo').innerHTML=t?'<ul>'+t+'</ul>':'<p>Không có việc.</p>';
+$('log').innerHTML=S.log.map(([t,c])=>`<div class="${c}">${t}</div>`).join('')||'Chưa có thao tác.'}
+$('j1').onclick=()=>{approve('UA');render()};
+$('j2').onclick=()=>{if(!approve('UB')){const u=S.units.UB;render();u.conf={ten:'REV-01 (bằng chứng GIẢ, demo)',nguoi:'REV-01',v:1};log('Ghi nhận xác nhận giả của REV-01 cho UB v1 (nhãn: bằng chứng giả, người ngoài hệ thống)');if(approve('UB')){}}render()};
+$('j3').onclick=()=>{approve('UA');approve('UB');approve('UC');const imp=Object.entries(S.units).filter(([k,u])=>u.src.includes('S2')).map(([k])=>k);S.src.S2.ai=false;log('S2 mất quyền AI. Tác động: '+imp.join(', ')+'. AI dừng ngay, đọc còn.','bad');render();
+ S.src.S2.doc=false;log('S2 mất quyền đọc. Phần phụ thuộc không hiện; UA (nguồn S1) không bị ảnh hưởng. Không tự chuyển lịch sử sang nguồn khác.','bad');render()};
+$('j4').onclick=()=>{approve('UA');approve('UD');const u=S.units.UD;u.v2='B';u.note='v2 nháp thêm luận điểm B: giữ nháp, v1 loại A vẫn dùng';log('UD v2 thêm luận điểm B: v2 giữ nháp, v1 vẫn hiệu lực (nếu v1 hợp lệ)','ok');
+ const w=S.units.UA;w.nhom='B';w.state='dung';w.note='phát hiện gán sai nhóm (là B, chưa xác nhận): dừng ngay bản đang công bố';log('UA bản đang công bố bị phát hiện gán sai nhóm: dừng ngay ở mọi kênh bị ảnh hưởng, giữ lịch sử','bad');render()};
+$('reset').onclick=()=>init();
+$('role').onchange=()=>{const adm=$('role').value==='admin';$('app').hidden=!adm;$('denied').hidden=adm};
+init();
+</script></html>

@@ -1,0 +1,106 @@
+{
+ "at": "2026-12-22T11:24:14.118Z",
+ "files": {
+  "j1": {
+   "exit": 0,
+   "tail": [
+    "ĐẠT   P02 đăng câu hỏi → hai nhân vật phản hồi → trả lời từng người → hỏi thêm → đúng bình luận con; không lẫn nháp",
+    "ĐẠT   P02 gửi hai lần, bài dài, gỡ bình luận, tải lại",
+    "TỔNG: 5 đạt, 0 trượt / 5"
+   ],
+   "pass": 5,
+   "total": 5
+  },
+  "j2": {
+   "exit": 0,
+   "tail": [
+    "ĐẠT   P08 thu hồi quyền AI từng ghi chú và xóa ghi chú hiện ảnh hưởng, vai khác không thấy",
+    "ĐẠT   P09 hết lượt / ngân sách / lỗi giữa chừng: giữ câu hỏi, ba lối đi, không đăng nội dung riêng, không tính lượt",
+    "TỔNG: 15 đạt, 0 trượt / 15"
+   ],
+   "pass": 15,
+   "total": 15
+  },
+  "j3": {
+   "exit": 0,
+   "tail": [
+    "ĐẠT   P05 phiên bản: sửa đầu vào, đổi phương pháp, CAT đính chính là ba lý do khác nhau, không ghi đè",
+    "ĐẠT   P05 mô tả luận giải đủ trường: dữ kiện, nhận định, trường phái, cách hiểu, biểu hiện, phản chứng, câu hỏi; nội dung mẫu ghi rõ chưa có nguồn",
+    "TỔNG: 9 đạt, 0 trượt / 9"
+   ],
+   "pass": 9,
+   "total": 9
+  },
+  "j4": {
+   "exit": 0,
+   "tail": [
+    "ĐẠT   P06 chốt thất bại: tranh suất, đề nghị cũ, chuyên gia ngưng, khóa tài khoản — một lý do hiển thị, không lộ người khác, không lịch, không tiền",
+    "ĐẠT   P06 đề nghị mới hiện phần thay đổi; năm lối mua tắt không có nút xác nhận; thử nhánh có phí giả lập: giữ 15 phút rồi thanh toán mô phỏng",
+    "TỔNG: 7 đạt, 0 trượt / 7"
+   ],
+   "pass": 7,
+   "total": 7
+  },
+  "j5": {
+   "exit": 0,
+   "tail": [
+    "ĐẠT   Đổi vai: kiểm lại quyền, không lộ dữ liệu vai trước, không reset khi đổi tab/vai/tải lại; đặt lại cần xác nhận và nêu phạm vi",
+    "ĐẠT   Trạng thái rỗng có lối bắt đầu; sau thao tác thấy điều vừa đổi, người đang chờ, hạn, bước tiếp theo",
+    "TỔNG: 6 đạt, 0 trượt / 6"
+   ],
+   "pass": 6,
+   "total": 6
+  },
+  "j6": {
+   "exit": 0,
+   "tail": [
+    "ĐẠT   LDA-05/17/02 (bản mẫu): hai câu hỏi tranh lượt cuối; lượt qua nửa đêm; đổi quyền khi người khác đang soạn",
+    "ĐẠT   DL-L30 (bản mẫu): Thảo ngừng nhận: yêu cầu mới bị chặn, yêu cầu chưa đề nghị hết hiệu lực, đề nghị đã gửi giữ nguyên, lịch giữ và đánh dấu Cần xử lý",
+    "TỔNG: 6 đạt, 0 trượt / 6"
+   ],
+   "pass": 6,
+   "total": 6
+  },
+  "j7": {
+   "exit": 0,
+   "tail": [
+    "ĐẠT   R29-18/19/21/23/24/25/26 các lỗi Nhẹ đã sửa",
+    "ĐẠT   R-30: tab khác đổi người không làm rò trạng thái; trạng thái yêu cầu; chỗ giữ của đề nghị đã rút; khôi phục câu hỏi mọi ý định",
+    "TỔNG: 15 đạt, 0 trượt / 15"
+   ],
+   "pass": 15,
+   "total": 15
+  },
+  "label": {
+   "exit": 0,
+   "tail": [
+    "ĐẠT   Nhãn Thử nghiệm ở đủ 3 vị trí · EQ · 1280px",
+    "ĐẠT   Nhãn Thử nghiệm ở lá số đã lưu trong Hồ sơ",
+    "TỔNG: 5 đạt, 0 trượt / 5"
+   ],
+   "pass": 5,
+   "total": 5
+  },
+  "a11y": {
+   "exit": 0,
+   "tail": [
+    "ĐẠT   Bàn phím: Tab tới mọi nút có focus nhìn thấy; Enter kích hoạt; Esc đóng hộp thoại",
+    "ĐẠT   Cuộn cuối trang: nút cuối không bị thanh dưới che (mobile)",
+    "TỔNG: 6 đạt, 0 trượt / 6"
+   ],
+   "pass": 6,
+   "total": 6
+  }
+ },
+ "total": 74,
+ "pass": 74,
+ "astro": [
+  "oracle ephem: 480 giá trị, lệch hành tinh lớn nhất 0.01394° (2011-9-23 Neptune), ASC/MC 0.00135°, ngưỡng 0.02°, trượt 0",
+  "kiểm logic: 24/24"
+ ],
+ "booking": [
+  "booking: 35 đạt, 0 trượt"
+ ],
+ "astroExit": 0,
+ "bookingExit": 0
+}

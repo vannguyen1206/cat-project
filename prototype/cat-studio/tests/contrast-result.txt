@@ -1,0 +1,16 @@
+Tương phản chữ/nền (WCAG, tính bằng script, ngưỡng 4.5):
+#222640 #faf8f4 13.95 ĐẠT
+#5a5e75 #faf8f4 6.01 ĐẠT
+#5a5e75 #ffffff 6.38 ĐẠT
+#fff #2f3566 11.53 ĐẠT
+#fff #a8512f 5.41 ĐẠT
+#8a5a00 #fff3d6 5.37 ĐẠT
+#1f6b45 #e6f3ec 5.67 ĐẠT
+#a3281f #fbe5e2 6.04 ĐẠT
+#4b3a7a #efe9fa 8.1 ĐẠT
+#1c5a74 #e3f1f7 6.58 ĐẠT
+#a8512f #fbe9dc 4.58 ĐẠT
+#2f3566 #fff 11.53 ĐẠT
+#a3281f #fff 7.29 ĐẠT
+#5a5e75 #f5f2ea 5.7 ĐẠT
+#a8512f #ffffff 5.41 ĐẠT

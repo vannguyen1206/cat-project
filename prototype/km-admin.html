@@ -1,0 +1,32 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>CAT Admin: Kho tri thức (wireframe dữ liệu giả)</title>
+<style>body{font:14px system-ui;margin:0;display:flex}nav{width:180px;background:#eef;padding:12px;min-height:100vh}nav a{display:block;padding:4px 0;color:#225}main{flex:1;padding:16px}.tabs button{margin-right:4px}.tabs .on{font-weight:700;border-bottom:2px solid #36c}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:4px 6px;text-align:left}.bad{color:#a00}.ok{color:#070}.box{border:1px solid #999;padding:8px;margin:8px 0}small{color:#555}</style></head><body>
+<nav><b>CAT Admin (giả)</b><a href="#">Việc cần xử lý</a><a href="#" id="nav-kho"><b>Kho tri thức</b></a><a href="#">Cộng đồng / Kiểm duyệt</a><a href="#">Chuyên gia</a><a href="#">Lịch hẹn cần xử lý</a><a href="#">AI & Vận hành</a><a href="#">Tài khoản & quyền</a><a href="#">Nhật ký</a></nav>
+<main><h2>Kho tri thức</h2><small>Dữ liệu giả. Không gọi dịch vụ thật. Không phải PASS phần mềm.</small>
+<div>Vai: <select id="role"><option value="admin">Admin (một người)</option><option value="user">Người dùng thường</option></select> <button id="empty">Danh sách rỗng</button> <button id="other">Người khác đang sửa</button></div>
+<div id="denied" class="bad" hidden>Không khả dụng (từ chối như mã không có).</div>
+<div id="app">
+<div class="tabs"><button data-t="nguon" class="on">Nguồn</button><button data-t="noidung">Nội dung</button><button data-t="cangxuly">Cần xử lý</button><button data-t="gap">Khoảng trống</button></div>
+<div id="pane"></div></div>
+<script>
+const S={tab:'nguon',empty:false,other:false,k:{id:'K-DEMO-001',nhom:'B',status:'Nháp',xn:false,quyenAI:true,quyenDoc:true,nhan:'Pythagoras (thử)',nguonRevoked:false,msg:''}};
+const src=[{id:'SRC-DEMO-01',v:'v1',quyen:'đọc: có; AI: có; trích dẫn: không',bai:['K-DEMO-001','kb-004']},{id:'SRC-DEMO-02',v:'v2',quyen:'chỉ đối chứng nội bộ',bai:[]}];
+function gate(k){const m=[];if(S.k.nguonRevoked)m.push('nguồn đã bị thu hồi');if(!k.nhan)m.push('thiếu nhãn phương pháp');if(!k.quyenAI)m.push('quyền AI chưa có');if((k.nhom==='B'||k.nhom==='C')&&!k.xn)m.push('thiếu xác nhận chuyên môn đúng phiên bản');return m}
+function render(){document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===S.tab));const p=document.getElementById('pane');let h='';
+if(S.other)h+='<div class="box bad" id="conflict">Người khác đang sửa: lưu sẽ báo xung đột, không ghi đè.</div>';
+if(S.tab==='nguon'){h+=S.empty?'<p id="rong">Chưa có nguồn.</p>':'<table><tr><th>Mã</th><th>Phiên bản</th><th>Quyền theo mục đích</th><th>Bài liên quan</th><th></th></tr>'+src.map(s=>`<tr><td>${s.id}</td><td>${s.v}</td><td>${s.quyen}</td><td>${s.bai.length}</td><td><button data-rev="${s.id}">Thu hồi (xem tác động)</button></td></tr>`).join('')+'</table><div id="impact"></div>'}
+if(S.tab==='noidung'){const k=S.k;h+=S.empty?'<p>Chưa có nội dung.</p>':`<div class="box"><b>${k.id}</b> nhóm ${k.nhom} · nhãn ${k.nhan} · <span id="st">${k.status}${k.status==='Nháp'?' – thiếu xác nhận chuyên môn':''}</span><br>Quyền đọc: ${k.quyenDoc?'có':'không'} · Quyền AI (độc lập): ${k.quyenAI?'có':'không'}<br>
+<button id="send">Gửi rà</button> <button id="approve">Duyệt</button> <button id="cfm">Ghi nhận xác nhận chuyên môn (Bình, v1)</button> <button id="to-A">Đổi nhóm B→A</button> <button id="prev">Xem trước</button><div id="msg" class="bad">${k.msg}</div><div id="preview"></div></div>`}
+if(S.tab==='cangxuly')h+='<ul><li>kb-003 nhóm B: chờ xác nhận chuyên môn</li><li>K-DEMO-001: nháp</li></ul>';
+if(S.tab==='gap')h+='<p>Nhập tay: loại, bộ môn (danh sách đóng), chủ đề ≤ 80 ký tự; không có ô nguyên văn hội thoại.</p>';
+p.innerHTML=h;
+document.querySelectorAll('[data-rev]').forEach(b=>b.onclick=()=>{const s=src.find(x=>x.id===b.dataset.rev);document.getElementById('impact').innerHTML=`<div class="box" id="impact-box">Tác động: ${s.bai.length} bài (${s.bai.join(', ')||'không'}). Cần lý do và xác nhận. <button id="confirm-rev">Xác nhận thu hồi</button></div>`;document.getElementById('confirm-rev').onclick=()=>{if(s.bai.includes('K-DEMO-001'))S.k.nguonRevoked=true;S.k.status=S.k.status==='Đã duyệt'?'Cần rà (nguồn thu hồi)':S.k.status;document.getElementById('impact').innerHTML='<div id="rev-done" class="ok">Đã thu hồi: chặn truy cập mới do CAT kiểm soát. Bài phụ thuộc chuyển về cần rà.</div>'}});
+const A=id=>document.getElementById(id);
+if(A('send'))A('send').onclick=()=>{S.k.msg=gate(S.k).length?'':'';render()};
+if(A('approve'))A('approve').onclick=()=>{const m=gate(S.k);if(S.other){S.k.msg='Xung đột: người khác đang sửa';}else if(m.length){S.k.msg='Không duyệt được: '+m.join('; ')}else{S.k.status='Đã duyệt';S.k.msg='Đã duyệt biên tập'}render()};
+if(A('cfm'))A('cfm').onclick=()=>{S.k.xn=true;S.k.msg='Ghi nhận xác nhận chuyên môn v1';render()};
+if(A('to-A'))A('to-A').onclick=()=>{S.k.msg='Đổi nhóm B→A cần người khác có thẩm quyền rà phân loại; chưa có người: giữ nháp';render()};
+if(A('prev'))A('prev').onclick=()=>{const m=gate(S.k);A('preview').innerHTML=`<div class="box" id="prev-box">Khách/người dùng thấy: ${m.length?'không (chưa công bố)':'bài + nhãn + tên người duyệt "An (duyệt biên tập)"'}; AI dùng: ${S.k.quyenAI&&!m.length?'có':'không'}. Xem trước không cấp quyền; kiểm lại lúc duyệt.</div>`};}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{S.tab=b.dataset.t;render()});
+const $=id=>document.getElementById(id);
+$('role').onchange=e=>{const ad=e.target.value==='admin';$('app').hidden=!ad;$('denied').hidden=ad};$('empty').onclick=()=>{S.empty=!S.empty;render()};$('other').onclick=()=>{S.other=!S.other;render()};render();
+</script></main></body></html>
